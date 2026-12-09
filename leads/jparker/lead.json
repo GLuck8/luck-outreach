@@ -1,0 +1,249 @@
+{
+ "slug": "jparker",
+ "name": "J. Parker Painting",
+ "legal": "J. Parker Painting",
+ "title": "J. Parker Painting: house painters in Preston and Melbourne's north",
+ "desc": "Award-winning house painters based in Preston, painting homes, heritage properties and businesses across Melbourne's inner north.",
+ "colors": {
+  "bg": "#f5f3ee",
+  "surface": "#e9e5dc",
+  "ink": "#1f2a24",
+  "muted": "#56605a",
+  "band": "#c9d6be",
+  "band_muted": "#46524a",
+  "accent": "#a8402c",
+  "action": "#a8402c",
+  "action_ink": "#fbf8f3"
+ },
+ "fonts_query": "family=Gloock&family=Figtree:wght@400..600",
+ "font_display": "\"Gloock\", Georgia, serif",
+ "font_text": "\"Figtree\", system-ui, sans-serif",
+ "logo_html": "<img src=\"img/logo.png\" alt=\"J. Parker Painting\" width=\"75\" height=\"56\">",
+ "logo_h": 56,
+ "favicon": "img/logo.png",
+ "quote_mark": "img/logo.png",
+ "phone": "0438 529 779",
+ "action": "Get a free quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Work",
+   "work"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Painting",
+ "menu_card": [
+  "Quotes from photos",
+  "Send pictures of the job"
+ ],
+ "nav_alt": "A restored heritage hallway with fretwork arch and polished boards",
+ "kicker": "Rated 5.0 from 65 Google reviews",
+ "h1": "House painters in Preston and the north",
+ "lead": "Jason and his team paint homes and businesses across Melbourne's inner north, from weatherboards to heritage restorations. Winner of a 2024 Quality Business Award.",
+ "hero_alt": "A freshly painted white weatherboard bungalow behind its garden",
+ "hero_pos": "50% 55%",
+ "float": [
+  "Mon to Sat",
+  "Fully insured",
+  "Winner, 2024 Quality Business Award"
+ ],
+ "svc_h2": "Painting for homes and business.",
+ "svc_p": "Interior and exterior work in premium paints, prepared properly and finished in detail.",
+ "services": [
+  [
+   "Interior painting",
+   "Walls, ceilings, doors and trims",
+   "Walls, ceilings and trims"
+  ],
+  [
+   "Exterior painting",
+   "Weatherboard and masonry, sanded back and repainted",
+   "Sand back and repaint"
+  ],
+  [
+   "Period and heritage restoration",
+   "Leadlight frames, fretwork and original details",
+   "Original details restored"
+  ],
+  [
+   "Commercial painting",
+   "Shops, offices and clinics",
+   "Shops, offices, clinics"
+  ],
+  [
+   "Colour consultations",
+   "Colours chosen with you, plus wallpaper options",
+   "Colours and wallpaper"
+  ]
+ ],
+ "svc_alt": "Restored leadlight bay windows on a period home, frames freshly painted",
+ "svc_pos": "50% 50%",
+ "beforeafter": {
+  "h2": "Before and after.",
+  "p": "A worn timber garage, sanded back, repaired and repainted.",
+  "before_alt": "A brick garage with weathered, peeling timber doors before painting",
+  "after_alt": "The same garage with its timber doors repaired and painted white"
+ },
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with photos of the job.</span>",
+ "steps": [
+  [
+   "camera",
+   "Send photos of the job",
+   "Snap the rooms or walls you want painted and add them to the quote form."
+  ],
+  [
+   "calendar-days",
+   "Pick a site visit time",
+   "Choose a time from Jason's calendar, and he comes to measure up."
+  ],
+  [
+   "file-text",
+   "Get a written quote",
+   "A clear, itemised price lands in your inbox, ready to approve."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "65 people have reviewed J. Parker Painting on Google, and the average sits at <strong>5.0 stars</strong>. A few of the things they say:",
+ "quotes": [
+  [
+   "Absolutely fantastic from quote to completion. Very high quality inside and out.",
+   "Chris K.",
+   "Preston"
+  ],
+  [
+   "Challenging 3-storey project, done on time and to perfection.",
+   "Katarina S.",
+   "Kew"
+  ],
+  [
+   "The best paintwork we've ever had. Thanks Jason and team.",
+   "Leigh D.",
+   "Ascot Vale"
+  ]
+ ],
+ "form_h2": "Quote requests to Jason's phone.",
+ "form_p": "Add photos and a few words about the job. It reaches Jason as a text, and you can pick a time for him to visit.",
+ "sms_aria": "A text on Jason's phone: a new quote request from Northcote with a photo of the house",
+ "sms": [
+  "J. Parker quotes",
+  "New quote request, Northcote",
+  "Exterior repaint: weatherboard front and verandah. 3 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0438529779\">0438 529 779</a>"
+  ],
+  [
+   "Hours",
+   "Mon to Fri 8 to 6, Sat 8 to 4"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Jason should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Jason can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "job",
+   "label": "What needs painting",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "Jason replies by text with times for a site visit.",
+ "close_h2": "Book Jason for your next repaint",
+ "close_p": "Based in Preston, painting across Melbourne's north.",
+ "close_alt": "A cream weatherboard bungalow with its bay windows freshly painted",
+ "close_pos": "50% 45%",
+ "footer_lede": "House painting across Melbourne's inner north.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Interior</a>",
+    "<a href=\"#svc-1\">Exterior</a>",
+    "<a href=\"#svc-2\">Heritage</a>"
+   ]
+  ],
+  [
+   "Work",
+   [
+    "<a href=\"#work\">Before and after</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0438529779\">0438 529 779</a>",
+    "Preston, Melbourne"
+   ]
+  ]
+ ],
+ "domain": "jparkerpainting.com.au",
+ "pdf": {
+  "sub": "Jason, a 2024 award winner with 65 five-star reviews should be getting quote requests at 10pm too. I mocked up a site that makes that easy.",
+  "today": [
+   "Both quote buttons on the homepage just dial your mobile, so after-hours visitors can't ask for a quote without ringing.",
+   "The only form is tucked away on the Contact page.",
+   "Your projects get a line each in a slider, so your best before-and-after work is easy to miss."
+  ],
+  "new": [
+   "A quote form on every page, with photo upload.",
+   "<b>You get a text the moment a quote comes in</b>, and the customer gets an instant reply with times for a site visit.",
+   "Before-and-after photos of your jobs front and centre.",
+   "Your Google reviews shown on the site and kept up to date automatically.",
+   "Fast on phones, and set up to be found on Google in Preston and the inner north."
+  ],
+  "price": "$1,650",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Google reviews</b> on the site",
+   "<b>Review requests</b> sent after each job",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/jparker-painting",
+  "domain": "jparkerpainting.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/jparker-painting.pdf"
+}

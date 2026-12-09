@@ -1,0 +1,226 @@
+{
+ "slug": "prestonosteo",
+ "name": "Preston Osteopathy",
+ "legal": "Preston Osteopathy",
+ "title": "Preston Osteopathy: osteopath in Preston, Dr Nathan Deery",
+ "desc": "Dr Nathan Deery treats back pain and sciatica, neck pain, headaches and sporting injuries at Preston Osteopathy, inside Balance North on Plenty Road.",
+ "colors": {
+  "bg": "#f6f3ee",
+  "surface": "#ebe6dc",
+  "ink": "#3a3536",
+  "muted": "#5c5657",
+  "band": "#dde2d3",
+  "band_muted": "#4c5244",
+  "accent": "#793a19",
+  "action": "#5f6b4c",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Bodoni+Moda:opsz,wght@6..96,400..500&family=Figtree:wght@400..600",
+ "font_display": "\"Bodoni Moda\", Georgia, serif",
+ "font_text": "\"Figtree\", system-ui, sans-serif",
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Preston Osteopathy\" width=\"144\" height=\"44\">",
+ "logo_h": 44,
+ "favicon": "img/fav.png",
+ "hero_style": "photo",
+ "lines": true,
+ "reviews_band": true,
+ "phone": "(03) 9088 7554",
+ "action": "Book now",
+ "form_id": "book",
+ "steps_id": "firstvisit",
+ "nav": [
+  [
+   "Conditions",
+   "services"
+  ],
+  [
+   "First visit",
+   "firstvisit"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Conditions Nathan treats",
+ "menu_card": [
+  "Meet Nathan",
+  "Osteopath and founder"
+ ],
+ "nav_alt": "Dr Nathan Deery sitting in the light-filled clinic",
+ "kicker": "Rated 5.0 from 57 Google reviews",
+ "h1": "Osteopath in Preston for back and neck pain",
+ "lead": "Dr Nathan Deery treats back pain and sciatica, neck pain, headaches and sporting injuries, with hands-on care and a plan to keep you moving.",
+ "hero_alt": "Dr Nathan Deery treating a patient lying on the treatment table",
+ "hero_pos": "30% 40%",
+ "float": [
+  "Tue, Thu, Fri",
+  "Level 1",
+  "353 Plenty Road, Preston"
+ ],
+ "svc_h2": "Conditions Nathan treats.",
+ "svc_p": "Each one gets its own page on the new site, with what to expect from treatment.",
+ "services": [
+  [
+   "Back pain and sciatica",
+   "Low back pain and pain down the leg",
+   "Low back and leg pain"
+  ],
+  [
+   "Neck pain",
+   "Stiffness, desk posture and wry neck",
+   "Stiffness and posture"
+  ],
+  [
+   "Headaches",
+   "Tension headaches linked to the neck",
+   "Tension headaches"
+  ],
+  [
+   "Sporting injuries",
+   "Strains, sprains and getting back to training",
+   "Strains and sprains"
+  ]
+ ],
+ "svc_alt": "Nathan talking with a patient on the bench in the clinic",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Your first visit in 3 steps.",
+ "steps": [
+  [
+   "calendar-days",
+   "Book online",
+   "Pick a Tuesday, Thursday or Friday time that suits you."
+  ],
+  [
+   "hand",
+   "Hands-on treatment",
+   "Nathan looks for the cause of your pain and treats it, not just the symptoms."
+  ],
+  [
+   "clipboard-list",
+   "A plan to keep you moving",
+   "Leave with exercises and advice tailored to your goals."
+  ]
+ ],
+ "reviews_label": "Google reviews",
+ "statement": "57 people have reviewed Preston Osteopathy on Google, with an average of <strong>5.0 stars</strong>. On the new site, the latest reviews show up here by themselves.",
+ "form_h2": "Book with Nathan online.",
+ "form_p": "Booking stays on Cliniko. Patients get a reminder text the day before, with the address and a link to reschedule.",
+ "sms_aria": "A text reminder for an osteopathy appointment with Nathan",
+ "sms": [
+  "Preston Osteopathy",
+  "Reminder: osteo with Nathan tomorrow, 10:30am",
+  "Level 1, 353 Plenty Road, Preston. Reply R to reschedule."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0390887554\">(03) 9088 7554</a>"
+  ],
+  [
+   "Hours",
+   "Tue and Thu 10 to 6, Fri 10 to 5"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your full name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile for your reminder text."
+  },
+  {
+   "id": "email",
+   "label": "Email",
+   "type": "email",
+   "err": "Write an email address with an @."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Tuesday",
+    "Thursday",
+    "Friday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "reason",
+   "label": "What brings you in",
+   "type": "textarea",
+   "err": "Write a line about what hurts."
+  }
+ ],
+ "form_note": "You get a confirmation by text and email.",
+ "close_h2": "Book your osteopathy appointment",
+ "close_p": "Inside Balance North Health and Wellbeing, 353 Plenty Road, Preston.",
+ "close_alt": "The Balance North reception with timber screens and terrazzo floor",
+ "close_pos": "50% 55%",
+ "footer_lede": "Osteopathy in the heart of Preston.",
+ "footer": [
+  [
+   "Conditions",
+   [
+    "<a href=\"#svc-0\">Back pain</a>",
+    "<a href=\"#svc-1\">Neck pain</a>",
+    "<a href=\"#svc-2\">Headaches</a>"
+   ]
+  ],
+  [
+   "Patients",
+   [
+    "<a href=\"#firstvisit\">First visit</a>",
+    "<a href=\"#book\">Book now</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0390887554\">(03) 9088 7554</a>",
+    "Level 1, 353 Plenty Road"
+   ]
+  ]
+ ],
+ "domain": "prestonosteopathy.com.au",
+ "pdf": {
+  "sub": "Nathan, your site is clean but quiet about how good you are. I mocked up a version that shows your 57 five-star reviews and helps new patients find you.",
+  "today": [
+   "None of your 57 five-star Google reviews appear on the site.",
+   "There are no fees or health-fund details, which new patients look for first.",
+   "Conditions get one short paragraph, so Google has little to show people searching for back pain or headaches in Preston."
+  ],
+  "new": [
+   "A page for each condition you treat, written so people searching in Preston find you.",
+   "Fees and health-fund rebates set out clearly.",
+   "<b>Your Google reviews shown on the site</b> and kept up to date automatically.",
+   "Your Cliniko booking kept, one tap away on every page.",
+   "Fast on phones, in a look that matches your clinic."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Condition pages</b> and fees",
+   "<b>Google reviews</b> on the site",
+   "<b>Cliniko booking</b> kept",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/preston-osteopathy",
+  "domain": "prestonosteopathy.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/preston-osteopathy.pdf"
+}

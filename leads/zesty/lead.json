@@ -1,0 +1,213 @@
+{
+ "slug": "zesty",
+ "name": "Zesty Landscaping",
+ "legal": "Zesty Landscaping",
+ "title": "Zesty Landscaping: garden design and build in Melbourne's inner north",
+ "desc": "Landscape design, build and garden maintenance for homes in Brunswick, Fitzroy, Carlton and beyond. Book a free consultation.",
+ "colors": {
+  "bg": "#f5f5f0",
+  "surface": "#e8e9e1",
+  "ink": "#141414",
+  "muted": "#555851",
+  "band": "#c9f27a",
+  "band_muted": "#3c4a24",
+  "accent": "#138a2e",
+  "action": "#141414",
+  "action_ink": "#f5f5f0"
+ },
+ "fonts_query": "family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Rethink+Sans:wght@400..600",
+ "font_display": "\"Bricolage Grotesque\", system-ui, sans-serif",
+ "font_text": "\"Rethink Sans\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.svg\" alt=\"Zesty Landscaping\" width=\"81\" height=\"44\">",
+ "logo_h": 44,
+ "favicon": "img/fav.png",
+ "phone": "0450 918 462",
+ "action": "Book a free consultation",
+ "form_id": "consult",
+ "steps_id": "process",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Process",
+   "process"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Landscaping",
+ "menu_card": [
+  "Free consultation",
+  "Stevie walks the space with you"
+ ],
+ "nav_alt": "Lush layered planting with large-leaved shrubs and ferns",
+ "kicker": "Rated 5.0 from 21 Google reviews",
+ "h1": "Garden design and build in Melbourne's north",
+ "lead": "Stevie and the Zesty team design, build and look after gardens in Brunswick, Fitzroy, Carlton and beyond, with energy, style and personality.",
+ "hero_alt": "A modern home at dusk with a lawn, garden lights and a large gum tree",
+ "hero_pos": "40% 60%",
+ "float": [
+  "Free consultation",
+  "Coburg",
+  "Design, build and maintenance"
+ ],
+ "svc_h2": "Gardens designed, built and looked after.",
+ "svc_p": "One team from the first sketch to the seasonal tidy-up.",
+ "services": [
+  [
+   "Landscape design",
+   "A plan for planting, paving and layout",
+   "Plans for your space"
+  ],
+  [
+   "Garden build",
+   "Your design built by the same team",
+   "Built by the same team"
+  ],
+  [
+   "Garden maintenance",
+   "Regular care to keep it looking its best",
+   "Regular care"
+  ]
+ ],
+ "svc_alt": "A gravel path winding through a shade garden of ferns and broad-leaved plants",
+ "svc_pos": "50% 60%",
+ "steps_h2": "From idea to garden in 3 steps.",
+ "steps": [
+  [
+   "calendar-days",
+   "Book a free consultation",
+   "Stevie visits to walk the space and hear what you want from it."
+  ],
+  [
+   "pencil-ruler",
+   "Get your design",
+   "A plan and a clear price, before anything is built."
+  ],
+  [
+   "shovel",
+   "Watch it come to life",
+   "The Zesty team builds it, then keeps it growing if you like."
+  ]
+ ],
+ "reviews_label": "Google reviews",
+ "statement": "21 people have reviewed Zesty Landscaping on Google, with an average of <strong>5.0 stars</strong>. On the new site, the latest reviews show up here by themselves.",
+ "form_h2": "Consultation requests to Stevie's phone.",
+ "form_p": "Tell us about your space and add a few photos. Stevie gets a text straight away and replies to book a time.",
+ "sms_aria": "A text on Stevie's phone: a new consultation request from Brunswick with a photo of the garden",
+ "sms": [
+  "Zesty consults",
+  "New consultation request, Brunswick",
+  "Backyard redesign: paving, planting and lighting. 4 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0450918462\">0450 918 462</a>"
+  ],
+  [
+   "Areas",
+   "Brunswick, Fitzroy, Carlton and beyond"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Stevie should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Stevie can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the garden is in."
+  },
+  {
+   "id": "garden",
+   "label": "Tell us about your garden",
+   "type": "textarea",
+   "err": "Write a line about the space."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the space (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "Stevie replies by text to book a time.",
+ "close_h2": "Book a free garden consultation",
+ "close_p": "Brunswick, Fitzroy, Carlton and beyond.",
+ "close_alt": "A planted garden bed of shrubs and flowers along a timber fence",
+ "close_pos": "50% 50%",
+ "footer_lede": "Landscape design, build and garden maintenance in Melbourne.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Design</a>",
+    "<a href=\"#svc-1\">Build</a>",
+    "<a href=\"#svc-2\">Maintenance</a>"
+   ]
+  ],
+  [
+   "Process",
+   [
+    "<a href=\"#process\">How it works</a>",
+    "<a href=\"#consult\">Free consultation</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0450918462\">0450 918 462</a>",
+    "Coburg, Melbourne"
+   ]
+  ]
+ ],
+ "credits": "Garden photographs via Wikimedia Commons",
+ "domain": "zestylandscaping.com.au",
+ "pdf": {
+  "sub": "Stevie, your 21 five-star reviews deserve more than a “coming soon” page. Here's an idea for the full site, in case you haven't locked one in yet.",
+  "today": [
+   "The site is a single page with a “New website coming soon” banner.",
+   "The first button goes nowhere, and there's no phone number, services or past projects.",
+   "The top section appears twice."
+  ],
+  "new": [
+   "Your finished gardens front and centre, project by project.",
+   "A consultation form with photo upload on every page.",
+   "<b>You get a text the moment a request comes in</b>, and the client gets an instant reply.",
+   "Your Google reviews shown on the site and kept up to date automatically.",
+   "Fast on phones, and set up to be found on Google in Brunswick, Coburg and the inner north."
+  ],
+  "price": "$1,650",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant request alerts</b> to your phone",
+   "<b>Google reviews</b> on the site",
+   "<b>Review requests</b> sent after each job",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/zesty-landscaping",
+  "domain": "zestylandscaping.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/zesty-landscaping.pdf"
+}

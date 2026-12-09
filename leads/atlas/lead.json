@@ -1,0 +1,237 @@
+{
+ "slug": "atlas",
+ "name": "Atlas Physio",
+ "legal": "Atlas Physio",
+ "title": "Atlas Physio: physiotherapy in Preston, open 7 days",
+ "desc": "Physiotherapy in Preston, open 7 days from 8am to 8pm, with bulk-billed physio and no-gap WorkCover and TAC treatment.",
+ "colors": {
+  "bg": "#f8f6f3",
+  "surface": "#e8e6e6",
+  "ink": "#1d1b1a",
+  "muted": "#57524f",
+  "band": "#e7cbb5",
+  "band_muted": "#5b4136",
+  "accent": "#8a3a1d",
+  "action": "#8a3a1d",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Red+Hat+Display:wght@400..600&family=Red+Hat+Text:wght@400..600",
+ "font_display": "\"Red Hat Display\", system-ui, sans-serif",
+ "font_text": "\"Red Hat Text\", system-ui, sans-serif",
+ "display_weight": 500,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"\" width=\"34\" height=\"34\"><span class=\"wm\">Atlas Physio</span>",
+ "logo_h": 34,
+ "favicon": "img/logo.png",
+ "phone": "(03) 9013 0453",
+ "action": "Book online",
+ "form_id": "book",
+ "steps_id": "firstvisit",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "First visit",
+   "firstvisit"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Physio and workplace health",
+ "menu_card": [
+  "Book in a minute",
+  "Seven days, 8am to 8pm"
+ ],
+ "nav_alt": "Hands treating a patient's back",
+ "kicker": "Rated 5.0 from 673 Google reviews",
+ "h1": "Physio in Preston, open 7 days until 8pm",
+ "lead": "Bulk-billed physio with a Medicare care plan, and no-gap WorkCover and TAC treatment. Book online in a minute, weekends and public holidays included.",
+ "hero_alt": "A treatment room at Atlas Physio with a padded table and towels",
+ "hero_pos": "45% 50%",
+ "float": [
+  "Mon to Sun",
+  "8am to 8pm",
+  "2 Bruce Street, Preston"
+ ],
+ "svc_h2": "Physio for every kind of injury.",
+ "svc_p": "Private treatment, care plans and claims, plus workplace ergonomics for businesses.",
+ "services": [
+  [
+   "Private physiotherapy",
+   "Back, neck, shoulder, knee and sports injuries",
+   "Pain and injuries"
+  ],
+  [
+   "Bulk-billed physio",
+   "With a valid Medicare, EPC or GP Management Plan",
+   "With a care plan"
+  ],
+  [
+   "WorkCover and TAC",
+   "No-gap treatment with an eligible claim",
+   "No-gap claims"
+  ],
+  [
+   "Home visits and telehealth",
+   "Care at home or by video",
+   "At home or by video"
+  ],
+  [
+   "DVA and veterans",
+   "Treatment for eligible veterans",
+   "For eligible veterans"
+  ],
+  [
+   "Workplace ergonomics",
+   "Risk assessments, OHS reviews and training",
+   "OHS for businesses"
+  ]
+ ],
+ "svc_alt": "A physiotherapist's hands working on a patient's lower back",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Your first visit in 3 steps. <span class=\"muted\">No phone call needed.</span>",
+ "steps": [
+  [
+   "calendar-check",
+   "Book online",
+   "Pick a time that suits, seven days a week, in under a minute."
+  ],
+  [
+   "clipboard-list",
+   "Fill in your form at home",
+   "Your new-patient form arrives by text, so your first session starts on time."
+  ],
+  [
+   "message-square-text",
+   "Get a reminder text",
+   "A text the day before, with the address and an easy way to reschedule."
+  ]
+ ],
+ "reviews_label": "Google reviews",
+ "statement": "673 people have reviewed Atlas Physio on Google, with an average of <strong>5.0 stars</strong>. On the new site, the latest reviews show up here by themselves.",
+ "form_h2": "Book online in a minute.",
+ "form_p": "Booking runs through Cliniko as it does now. New patients get their intake form and a reminder by text.",
+ "sms_aria": "A text reminder for a physio appointment at Atlas Physio",
+ "sms": [
+  "Atlas Physio",
+  "Reminder: physio tomorrow, 9:30am",
+  "2 Bruce Street, Preston. Reply C to confirm or R to reschedule."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0390130453\">(03) 9013 0453</a>"
+  ],
+  [
+   "Hours",
+   "7 days, 8am to 8pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your full name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile for your reminder text."
+  },
+  {
+   "id": "email",
+   "label": "Email",
+   "type": "email",
+   "err": "Write an email address with an @."
+  },
+  {
+   "id": "type",
+   "label": "Type of visit",
+   "type": "select",
+   "options": [
+    "Private",
+    "Bulk-billed (care plan)",
+    "WorkCover",
+    "TAC",
+    "Home visit",
+    "Telehealth"
+   ],
+   "err": "Choose the type of visit."
+  },
+  {
+   "id": "reason",
+   "label": "What brings you in",
+   "type": "textarea",
+   "err": "Write a line about what hurts."
+  }
+ ],
+ "form_note": "You get a confirmation and your intake form by text.",
+ "close_h2": "Book your physio appointment",
+ "close_p": "Open 7 days, 8am to 8pm, at 2 Bruce Street, Preston.",
+ "close_alt": "Rolled towels on the shelves of an Atlas Physio treatment room",
+ "close_pos": "50% 30%",
+ "footer_lede": "Physiotherapy, ergonomics and occupational health in Preston.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Private physio</a>",
+    "<a href=\"#svc-1\">Bulk billing</a>",
+    "<a href=\"#svc-2\">WorkCover and TAC</a>"
+   ]
+  ],
+  [
+   "Patients",
+   [
+    "<a href=\"#firstvisit\">First visit</a>",
+    "<a href=\"#book\">Book online</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0390130453\">(03) 9013 0453</a>",
+    "2 Bruce Street, Preston"
+   ]
+  ]
+ ],
+ "domain": "atlas-physio.com.au",
+ "pdf": {
+  "sub": "Alex, 673 five-star reviews is a lot of happy patients. I spotted a couple of things on your site that may be costing you calls, and mocked up a fix.",
+  "today": [
+   "The number shown on your site, (03) 9013 0453, isn't the one the call button dials (0400 174 015), and the email link opens a different Gmail address.",
+   "Your 673 five-star Google reviews don't appear anywhere on the site.",
+   "The footer still says © 2020, and a stray “Use tab to navigate” line shows on the page."
+  ],
+  "new": [
+   "<b>Every phone number and email checked and matching</b>, so calls and emails reach you.",
+   "Your Google reviews shown on the site and kept up to date automatically.",
+   "New-patient intake forms sent by text before the first visit.",
+   "Review requests sent after each visit, to keep the reviews coming.",
+   "Your Cliniko booking kept, and one tap away on every page."
+  ],
+  "price": "$1,650",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Contact details</b> fixed and checked",
+   "<b>Google reviews</b> on the site",
+   "<b>Intake forms</b> and review requests by text",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/atlas-physio",
+  "domain": "atlas-physio.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/atlas-physio.pdf"
+}

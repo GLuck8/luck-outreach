@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-AU" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J. Parker Painting: house painters in Preston and Melbourne&#x27;s north</title>
+<meta name="description" content="Award-winning house painters based in Preston, painting homes, heritage properties and businesses across Melbourne&#x27;s inner north.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="J. Parker Painting: house painters in Preston and Melbourne&#x27;s north">
+<meta property="og:description" content="Award-winning house painters based in Preston, painting homes, heritage properties and businesses across Melbourne&#x27;s inner north.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<meta name="theme-color" content="#f5f3ee">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f5f3ee; --p-surface: #e9e5dc; --p-ink: #1f2a24; --p-muted: #56605a; --band: #c9d6be; --band-muted: #46524a;
+  --p-accent: #a8402c; --p-accent-ink: #fbf8f3; --p-action: #a8402c; --p-action-ink: #fbf8f3;
+  --p-inv-bg: #1f2a24; --p-inv-surface: #1f2a24; --p-inv-ink: #f5f3ee; --p-inv-muted: #a3a8ad;
+  --p-inv-accent: #a8402c; --p-inv-accent-ink: #fbf8f3; --p-inv-action: #a8402c; --p-inv-action-ink: #fbf8f3;
+  --font-display: "Gloock", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.024em;
+  --ly-scale: 1;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  .nav__logo img { display: block; height: 56px; width: auto; }
+  .nav__logo .wm { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.01em; }
+  .nav__logo { display: flex; align-items: center; gap: 10px; }
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); margin-top: var(--s-1); }
+  .svc__photo { position: relative; overflow: hidden; border-radius: var(--r-lg); height: min(600px, var(--ly-fit)); }
+  .svc__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .ground-band { --bg: var(--band); --surface: var(--p-bg); --card: var(--p-bg); --ink: var(--p-ink); --muted: var(--band-muted); --line: color-mix(in oklab, var(--ink) 11%, transparent); --line-strong: color-mix(in oklab, var(--ink) 20%, transparent); background: var(--bg); color: var(--ink); }
+  .ground-band .ly-float { background: var(--p-bg); }
+  .steps .card { min-height: 420px; display: flex; flex-direction: column; }
+  .steps .step-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: auto; }
+  .steps .step-icon { color: var(--p-accent); }
+  .steps .card h3 { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(24px, 1.9vw, 28px); line-height: 1.12; margin-top: var(--s-6); }
+  .steps .card p { font-size: clamp(18px, 1.4vw, 20px); line-height: 1.5; color: var(--p-ink); }
+  .steps .step-num { background: var(--band); color: var(--p-ink); width: 40px; height: 40px; font-weight: 600; }
+  .reviews { margin-top: var(--s-9); }
+  .reviews .quote blockquote { font-size: var(--t-card); }
+  .reviews .person img { border-radius: 50%; object-fit: contain; background: var(--p-surface); }
+  .ba__frame { position: relative; margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
+  .ba__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .ba__tag { position: absolute; z-index: 1; left: var(--s-4); top: var(--s-4); background: var(--p-bg); color: var(--p-ink); font-size: var(--t-label); font-weight: 600; padding: 6px 12px; border-radius: 999px; }
+  #quote .form { background: var(--surface); padding: var(--s-7); border-radius: var(--r-lg); }
+  .sms { --p-h: 260px; display: grid; place-items: center; padding: var(--s-6); margin-block: var(--s-7) var(--s-6); }
+  .panel.sms:not([data-fx]) { background: var(--p-ink); }
+  .panel.sms::before { display: none; }
+  .sms__card { position: relative; z-index: 1; width: min(400px, 100%); background: var(--p-bg); color: var(--p-ink); border-radius: var(--r-md); padding: var(--s-4); display: grid; gap: var(--s-3); }
+  .sms__head { display: flex; align-items: center; gap: var(--s-2); font-size: var(--t-label); font-weight: 500; }
+  .sms__head img { border-radius: 50%; object-fit: contain; background: #fff; }
+  .sms__time { margin-left: auto; color: var(--p-muted); font-weight: 400; }
+  .sms__msg { display: grid; grid-template-columns: 1fr 88px; gap: var(--s-4); align-items: start; }
+  .sms__title { margin: 0; font-weight: 600; font-size: var(--t-body); }
+  .sms__body { margin: var(--s-1) 0 0; font-size: var(--t-small); line-height: 1.45; }
+  .sms__photo { width: 88px; height: 88px; object-fit: cover; border-radius: var(--r-sm); }
+  main > .hero.hero--full { position: relative; height: 100svh; padding: calc(var(--nav) + var(--s-8)) 0 var(--s-9); overflow: hidden; color: #fff; background: var(--p-ink); }
+  .hero-full__media { position: absolute; inset: 0; z-index: 0; }
+  .hero-full__media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.9) contrast(1.05) brightness(.97); }
+  .hero-full__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(28 30 24 / .74) 0%, rgb(28 30 24 / .42) 34%, rgb(28 30 24 / .06) 68%, rgb(28 30 24 / .12) 100%), rgb(129 141 110 / .14); }
+  main > .hero--full > .wrap.hero-full__wrap { position: relative; z-index: 2; height: 100%; display: flex; flex-direction: row; justify-content: space-between; align-items: flex-end; gap: var(--s-7); }
+  .hero-full__text { max-width: 820px; }
+  .hero--full h1 { color: #fff; font-size: clamp(42px, 5vw, 76px); line-height: 1.02; margin: var(--s-4) 0 var(--s-5); }
+  .hero--full .hero__lead { color: rgb(255 255 255 / .9); max-width: 46ch; font-size: var(--t-lead); }
+  .hero--full .hero__kicker { color: rgb(255 255 255 / .86); }
+  .hero--full .btn-row { margin-top: var(--s-6); }
+  .hero--full .btn--secondary { color: #fff; }
+  .hero-full__float { position: static; flex: none; }
+  .po-lines { position: absolute; pointer-events: none; background: currentColor; -webkit-mask: url(img/lines.png) center / contain no-repeat; mask: url(img/lines.png) center / contain no-repeat; aspect-ratio: 656 / 832; }
+  .po-lines--hero { z-index: 1; right: 4%; top: calc(var(--nav) + 6%); width: min(30vw, 380px); color: rgb(255 255 255 / .55); }
+  .po-lines--reviews { right: -40px; top: 50%; transform: translateY(-50%) rotate(-8deg); width: min(34vw, 460px); color: #fff; }
+  .po-lines--close { right: 6%; top: 50%; transform: translateY(-50%) rotate(90deg); width: 150px; color: rgb(255 255 255 / .8); }
+  #reviews { position: relative; overflow: hidden; }
+  #reviews .wrap { position: relative; z-index: 1; }
+  
+  @media (max-width: 1023px) { .svc__photo { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } .ba__frame { height: auto; aspect-ratio: 4 / 3; } }
+  @media (max-width: 639px) { main > .hero.hero--full { height: 100svh; display: block; padding-bottom: var(--s-8); } main > .hero--full > .wrap.hero-full__wrap { flex-direction: column; justify-content: flex-end; align-items: stretch; } .hero-full__float { display: none; } .po-lines--hero { width: 46vw; right: -6vw; } .po-lines--reviews { width: 70vw; opacity: .6; } .steps .card { min-height: 0; } .steps .step-icon { width: 44px; height: 44px; } .reviews { margin-top: var(--s-8); } #quote .form { padding: var(--s-5); } .sms { --p-h: 200px; padding: var(--s-4); margin-block: var(--s-6) var(--s-4); } }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top" aria-label="J. Parker Painting, home"><img src="img/logo.png" alt="J. Parker Painting" width="75" height="56"></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-6">
+              <p class="t-label">Painting</p>
+              <a href="#svc-0">Interior painting<span>Walls, ceilings and trims</span></a><a href="#svc-1">Exterior painting<span>Sand back and repaint</span></a><a href="#svc-2">Period and heritage restoration<span>Original details restored</span></a><a href="#svc-3">Commercial painting<span>Shops, offices, clinics</span></a><a href="#svc-4">Colour consultations<span>Colours and wallpaper</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#quotes">
+              <div class="panel"><img class="frame__img" src="img/nav-sm.webp" alt="A restored heritage hallway with fretwork arch and polished boards"></div>
+              <span class="t-card">Quotes from photos</span>
+              <span class="t-small muted">Send pictures of the job</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div><div class="nav__item"><a class="nav__link" href="#quotes">Quotes</a></div><div class="nav__item"><a class="nav__link" href="#reviews">Reviews</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="tel:0438529779">0438 529 779</a>
+      <a class="btn btn--primary" href="#quote">Get a free quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split ground-band" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Rated 5.0 from 65 Google reviews</p>
+        <h1 id="hero-h">House painters in Preston and the north</h1>
+        <p class="hero__lead">Jason and his team paint homes and businesses across Melbourne&#x27;s inner north, from weatherboards to heritage restorations. Winner of a 2024 Quality Business Award.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#quote">Get a free quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="tel:0438529779">Call 0438 529 779</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/hero.webp" srcset="img/hero-sm.webp 700w, img/hero.webp 1600w" sizes="(max-width: 1023px) 100vw, 60vw" alt="A freshly painted white weatherboard bungalow behind its garden" style="--ly-pos: 50% 55%" fetchpriority="high" decoding="async">
+        <div class="ly-float">
+          <div class="ly-float__row"><span>Mon to Sat</span><span>Fully insured</span></div>
+          <div class="ly-float__title">Winner, 2024 Quality Business Award</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap grid">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="services-h">Painting for homes and business.</h2>
+          <p>Interior and exterior work in premium paints, prepared properly and finished in detail.</p>
+        </div>
+        <ul class="rows"><li id="svc-0"><span class="rows__name">Interior painting<small>Walls, ceilings, doors and trims</small></span></li><li id="svc-1"><span class="rows__name">Exterior painting<small>Weatherboard and masonry, sanded back and repainted</small></span></li><li id="svc-2"><span class="rows__name">Period and heritage restoration<small>Leadlight frames, fretwork and original details</small></span></li><li id="svc-3"><span class="rows__name">Commercial painting<small>Shops, offices and clinics</small></span></li><li id="svc-4"><span class="rows__name">Colour consultations<small>Colours chosen with you, plus wallpaper options</small></span></li></ul>
+      </div>
+      <div class="span-6 start-7">
+        <div class="svc__photo"><img src="img/svc.webp" srcset="img/svc-sm.webp 700w, img/svc.webp 1600w" sizes="(max-width: 1023px) 100vw, 60vw" alt="Restored leadlight bay windows on a period home, frames freshly painted" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="work-h">Before and after.</h2><p>A worn timber garage, sanded back, repaired and repainted.</p></div>
+      <div class="grid ba">
+        <figure class="ba__frame span-6"><span class="ba__tag">Before</span><img src="img/before.webp" srcset="img/before-sm.webp 700w, img/before.webp 1600w" sizes="(max-width: 1023px) 100vw, 60vw" alt="A brick garage with weathered, peeling timber doors before painting" loading="lazy" decoding="async"></figure>
+        <figure class="ba__frame span-6"><span class="ba__tag">After</span><img src="img/after.webp" srcset="img/after-sm.webp 700w, img/after.webp 1600w" sizes="(max-width: 1023px) 100vw, 60vw" alt="The same garage with its timber doors repaired and painted white" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+  <section class="section steps" id="quotes" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="steps-h">Quotes in 3 steps. <span class="muted">Start with photos of the job.</span></h2></div>
+      <div class="grid">
+        <article class="card card--row span-4">
+          <div class="step-top"><span class="step-num">1</span><svg class="step-icon" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></svg></div>
+          <h3>Send photos of the job</h3>
+          <p>Snap the rooms or walls you want painted and add them to the quote form.</p>
+        </article>
+        <article class="card card--row span-4">
+          <div class="step-top"><span class="step-num">2</span><svg class="step-icon" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4m8-4v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg></div>
+          <h3>Pick a site visit time</h3>
+          <p>Choose a time from Jason&#x27;s calendar, and he comes to measure up.</p>
+        </article>
+        <article class="card card--row span-4">
+          <div class="step-top"><span class="step-num">3</span><svg class="step-icon" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10 9H8m8 4H8m8 4H8"/></svg></div>
+          <h3>Get a written quote</h3>
+          <p>A clear, itemised price lands in your inbox, ready to approve.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="reviews" data-moment="word-highlight" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <h2 class="t-label" id="reviews-h">Reviews</h2>
+      <p class="mo-wh__text">65 people have reviewed J. Parker Painting on Google, and the average sits at <strong>5.0 stars</strong>. A few of the things they say:</p>
+      <div class="reviews grid">
+        <figure class="quote span-4">
+          <blockquote>“Absolutely fantastic from quote to completion. Very high quality inside and out.”</blockquote>
+          <div class="person"><img src="img/logo.png" alt="" width="40" height="40"><span><span class="person__name">Chris K.</span><span class="person__role">Preston</span></span></div>
+        </figure>
+        <figure class="quote span-4">
+          <blockquote>“Challenging 3-storey project, done on time and to perfection.”</blockquote>
+          <div class="person"><img src="img/logo.png" alt="" width="40" height="40"><span><span class="person__name">Katarina S.</span><span class="person__role">Kew</span></span></div>
+        </figure>
+        <figure class="quote span-4">
+          <blockquote>“The best paintwork we&#x27;ve ever had. Thanks Jason and team.”</blockquote>
+          <div class="person"><img src="img/logo.png" alt="" width="40" height="40"><span><span class="person__name">Leigh D.</span><span class="person__role">Ascot Vale</span></span></div>
+        </figure>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="section" id="quote" aria-labelledby="form-h">
+    <div class="wrap grid">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="form-h">Quote requests to Jason&#x27;s phone.</h2>
+          <p>Add photos and a few words about the job. It reaches Jason as a text, and you can pick a time for him to visit.</p>
+        </div>
+        <div class="panel sms" role="img" aria-label="A text on Jason&#x27;s phone: a new quote request from Northcote with a photo of the house">
+          <div class="sms__card">
+            <div class="sms__head"><img src="img/logo.png" alt="" width="20" height="20"><span>J. Parker quotes</span><span class="sms__time">now</span></div>
+            <div class="sms__msg">
+              <div><p class="sms__title">New quote request, Northcote</p><p class="sms__body">Exterior repaint: weatherboard front and verandah. 3 photos attached.</p></div>
+              <img class="sms__photo" src="img/sms-sm.webp" alt="" width="88" height="88" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <ul class="rows"><li><span class="rows__name">Phone</span><span class="rows__value"><a class="link" href="tel:0438529779">0438 529 779</a></span></li><li><span class="rows__name">Hours</span><span class="rows__value">Mon to Fri 8 to 6, Sat 8 to 4</span></li></ul>
+      </div>
+      <div class="span-6 start-7">
+        <form class="form" action="mailto:hello@jparker.example" method="post" enctype="multipart/form-data" data-endpoint="" novalidate>
+          <div class="field"><label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Write the name Jason should ask for.</p></div>
+          <div class="field"><label for="f-mobile">Mobile</label>
+            <input id="f-mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-mobile-err">
+            <p class="field__error" id="f-mobile-err" hidden>Write a mobile Jason can text.</p></div>
+          <div class="field"><label for="f-suburb">Suburb</label>
+            <input id="f-suburb" name="suburb" type="text" autocomplete="address-level2" required aria-describedby="f-suburb-err">
+            <p class="field__error" id="f-suburb-err" hidden>Write the suburb the job is in.</p></div>
+          <div class="field field--full"><label for="f-job">What needs painting</label>
+            <textarea id="f-job" name="job" rows="3" required aria-describedby="f-job-err"></textarea>
+            <p class="field__error" id="f-job-err" hidden>Write a line about the job.</p></div>
+          <div class="field field--full"><label for="f-photos">Photos of the job (optional)</label>
+            <input id="f-photos" name="photos" type="file" accept="image/*" multiple></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Get a free quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted">Jason replies by text with times for a site visit.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Book Jason for your next repaint</h2><p class="t-lead">Based in Preston, painting across Melbourne&#x27;s north.</p></div>
+        <a class="btn btn--primary" href="#quote">Get a free quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="img/close.webp" srcset="img/close-sm.webp 700w, img/close.webp 1600w" sizes="(max-width: 639px) 180vw, 100vw" alt="A cream weatherboard bungalow with its bay windows freshly painted" style="--pos: 50% 45%" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top" aria-label="J. Parker Painting, back to top"><img src="img/logo.png" alt="J. Parker Painting" width="75" height="56"></a>
+          <p class="footer__lede">House painting across Melbourne&#x27;s inner north.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#svc-0">Interior</a></li><li><a href="#svc-1">Exterior</a></li><li><a href="#svc-2">Heritage</a></li></ul></div><div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Before and after</a></li></ul></div><div class="span-2 footer__col"><h3>Quotes</h3><ul><li><a href="#quotes">How it works</a></li><li><a href="#quote">Quote form</a></li></ul></div><div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="tel:0438529779">0438 529 779</a></li><li>Preston, Melbourne</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 J. Parker Painting</span>
+        <div class="socials"></div>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="#quote">Get a free quote</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
