@@ -1,0 +1,260 @@
+{
+ "slug": "suburban",
+ "name": "Suburban Towing 24/7",
+ "legal": "Suburban Towing 24/7",
+ "title": "Suburban Towing 24/7: towing and transport in Adelaide",
+ "desc": "24/7 towing and transport across Adelaide: cars, bikes, caravans, boats, machinery up to 6 tonnes and containers up to 20 feet.",
+ "colors": {
+  "bg": "#f4f2ec",
+  "surface": "#e9e4d8",
+  "ink": "#151515",
+  "muted": "#57534a",
+  "band": "#efe2bf",
+  "band_muted": "#5b4d27",
+  "accent": "#9a7616",
+  "action": "#151515",
+  "action_ink": "#f1cf6e"
+ },
+ "fonts_query": "family=Oswald:wght@500;600&family=Barlow:wght@400;500;600",
+ "font_display": "\"Oswald\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Barlow\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Suburban Towing 24/7\" width=\"76\" height=\"52\">",
+ "logo_h": 52,
+ "favicon": "img/fav.png",
+ "phone": "0400 230 093",
+ "action": "Get a tow quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we tow",
+ "menu_card": [
+  "Planned moves",
+  "Caravans, machinery, containers"
+ ],
+ "nav_alt": "A silver sports car strapped onto a Suburban Towing tray truck",
+ "kicker": "Rated 4.9 from 46 Google reviews",
+ "h1": "Towing and transport across Adelaide, 24/7",
+ "lead": "Shane and the team move cars, bikes, caravans, boats, machinery up to 6 tonnes and containers up to 20 feet, day or night, with more than 10 years in towing and transport.",
+ "hero_style": "photo",
+ "hero_alt": "A motorhome loaded on a Suburban Towing tray truck at dusk",
+ "hero_pos": "60% 60%",
+ "float": [
+  "24 hours",
+  "7 days",
+  "7.5 m trays for caravans and boats"
+ ],
+ "svc_h2": "If it has wheels, we can move it.",
+ "svc_p": "Emergency tows and planned transport, on tray trucks with room for long loads.",
+ "services": [
+  [
+   "Emergency towing",
+   "Breakdowns and accidents, any hour",
+   "24-hour callouts"
+  ],
+  [
+   "Cars and bikes",
+   "Everyday cars, classics and motorbikes",
+   "Cars, classics, bikes"
+  ],
+  [
+   "Caravans and boats",
+   "7.5 m trays for small to large vans and boats",
+   "Up to 7.5 m trays"
+  ],
+  [
+   "Machinery",
+   "Small to mid-size machines up to 6 tonnes",
+   "Up to 6 tonnes"
+  ],
+  [
+   "Containers",
+   "10 to 20 foot shipping containers",
+   "10 to 20 foot"
+  ],
+  [
+   "Trucks and motorhomes",
+   "Light trucks, vans and motorhomes",
+   "Trucks and motorhomes"
+  ]
+ ],
+ "svc_alt": "A compact roller tied down on a Suburban Towing tray truck on grass",
+ "svc_pos": "50% 60%",
+ "steps_h2": "A price in 3 steps. <span class=\"muted\">No phone tag for planned moves.</span>",
+ "steps": [
+  [
+   "truck",
+   "Tell us what's moving",
+   "Car, caravan, machine or container, plus its size and weight if you know it."
+  ],
+  [
+   "map-pin",
+   "Add pick-up and drop-off",
+   "Where it is, where it's going, and when you need it there."
+  ],
+  [
+   "phone",
+   "Get a price by text",
+   "Shane texts back a price and a time. Emergencies, call any hour."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "46 people have reviewed Suburban Towing on Google, with an average of <strong>4.9 stars</strong>.",
+ "quotes": [
+  [
+   "Great service and 100% professional.",
+   "Greg W.",
+   "Towing customer"
+  ],
+  [
+   "Very professional and prompt and went above and beyond to help me out after my car accident.",
+   "Shane C.",
+   "Accident tow"
+  ],
+  [
+   "Great service and really easy to deal with.",
+   "Heath L.",
+   "Tractor, Normanville to Eden Valley"
+  ]
+ ],
+ "form_h2": "Tow quotes straight to Shane's phone.",
+ "form_p": "For planned moves: tell us what it is and where it's going. It reaches Shane as a text, and he replies with a price.",
+ "sms_aria": "A text on Shane's phone: a new quote request to move a caravan, with a photo",
+ "sms": [
+  "Suburban quotes",
+  "New quote: caravan, Gawler to Mount Barker",
+  "6.8 m single-axle van. Wanted Saturday morning. Photo attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0400230093\">0400 230 093</a>"
+  ],
+  [
+   "Hours",
+   "24 hours, 7 days"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Shane should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Shane can text."
+  },
+  {
+   "id": "what",
+   "label": "What needs moving",
+   "type": "select",
+   "options": [
+    "Car or bike",
+    "Caravan or boat",
+    "Machinery",
+    "Container",
+    "Truck or motorhome",
+    "Something else"
+   ],
+   "err": "Choose what needs moving."
+  },
+  {
+   "id": "from",
+   "label": "Pick-up suburb",
+   "err": "Write where it's being picked up."
+  },
+  {
+   "id": "to",
+   "label": "Drop-off suburb",
+   "err": "Write where it's going."
+  },
+  {
+   "id": "details",
+   "label": "When, and anything we should know",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "Broken down right now? Call 0400 230 093, any hour.",
+ "close_h2": "Planning a move? Get a price tonight.",
+ "close_p": "Towing and transport across Adelaide, 24 hours a day.",
+ "close_alt": "A yellow classic sedan loaded on a Suburban Towing tray truck",
+ "close_pos": "50% 60%",
+ "footer_lede": "Towing and transport across Adelaide, 24/7.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Emergency towing</a>",
+    "<a href=\"#svc-2\">Caravans and boats</a>",
+    "<a href=\"#svc-3\">Machinery</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0400230093\">0400 230 093</a>",
+    "<a href=\"mailto:shane@suburbantowing247.com.au\">Email Shane</a>"
+   ]
+  ]
+ ],
+ "domain": "suburbantowing247.com.au",
+ "pdf": {
+  "sub": "Shane, people planning a caravan, machinery or container move usually shop around online first. I mocked up a site that lets them ask you for a price at any hour.",
+  "today": [
+   "Every button on the homepage dials your mobile, and so does Contact, so there's no way to ask for a quote for a planned move without ringing.",
+   "The Services menu and its links just reload the homepage.",
+   "None of your 46 Google reviews (4.9 stars) appear on the site."
+  ],
+  "new": [
+   "A quote form for planned moves: what it is, where from, where to, and when.",
+   "<b>You get a text the moment a quote comes in</b>, and the customer gets an instant reply saying you'll be in touch.",
+   "Your own truck photos and a page for each service: caravans, machinery, containers.",
+   "Your 4.9-star Google rating up front, where new customers see it first.",
+   "The 24/7 phone number still one tap away for emergencies."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Fast on phones</b>, set up for Google",
+   "<b>Your own photos</b>, no stock images",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/suburban-towing",
+  "domain": "suburbantowing247.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/suburban-towing.pdf",
+ "quote_mark": "img/fav.png"
+}

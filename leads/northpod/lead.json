@@ -1,0 +1,228 @@
+{
+ "slug": "northpod",
+ "name": "Northcote Podiatry",
+ "legal": "Northcote Podiatry",
+ "title": "Northcote Podiatry: family-friendly podiatrist in Northcote and Preston",
+ "desc": "David Usher, podiatrist in Northcote and Preston. Orthotics, children's feet, gait assessments, sports injuries, nail surgery and general foot care.",
+ "colors": {
+  "bg": "#f6f7f9",
+  "surface": "#e9edf3",
+  "ink": "#1e293b",
+  "muted": "#4b5768",
+  "band": "#e2e9f8",
+  "band_muted": "#334a7a",
+  "accent": "#1f4fd1",
+  "action": "#1f4fd1",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Tenor+Sans&family=Questrial",
+ "font_display": "\"Tenor Sans\", Georgia, sans-serif",
+ "font_text": "\"Questrial\", system-ui, sans-serif",
+ "display_weight": 400,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Northcote Podiatry\" width=\"143\" height=\"41\">",
+ "logo_h": 41,
+ "favicon": "img/fav.png",
+ "phone": "(03) 9481 1626",
+ "action": "Book online",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What David treats",
+ "menu_card": [
+  "Meet David",
+  "Podiatrist, B.Sc (HM) B.Pod."
+ ],
+ "nav_alt": "Portrait of podiatrist David Usher",
+ "kicker": "Rated 5.0 on Google",
+ "h1": "Podiatry in Northcote and Preston",
+ "lead": "David Usher helps adults, kids and athletes get back their strongest, healthiest feet, with a realistic plan that fits your lifestyle. Two clinics on High Street.",
+ "hero_alt": "A bright blue footprint painted on a whitewashed brick wall",
+ "hero_pos": "75% 50%",
+ "float": [
+  "Northcote",
+  "Preston",
+  "Inside Range, 18 and 489 High Street"
+ ],
+ "svc_h2": "Care for every kind of foot.",
+ "svc_p": "From first steps to marathon training, with a focus on biomechanics, children's feet and surgery.",
+ "services": [
+  [
+   "Orthotics",
+   "Custom orthotics for pain and alignment",
+   "Custom orthotics"
+  ],
+  [
+   "Children's podiatry",
+   "Knock knees, flat feet, knee and heel pain",
+   "Kids' feet and legs"
+  ],
+  [
+   "Gait assessments",
+   "Biomechanical and gait assessments",
+   "Biomechanics"
+  ],
+  [
+   "Sports medicine",
+   "Injuries and performance for active feet",
+   "Sports injuries"
+  ],
+  [
+   "Nail surgery",
+   "Ingrown toenails, treated properly",
+   "Ingrown toenails"
+  ],
+  [
+   "General foot care",
+   "Calluses, corns and infections",
+   "Corns and calluses"
+  ]
+ ],
+ "svc_alt": "Podiatrist David Usher",
+ "svc_pos": "50% 30%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">Any time, from your phone.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Pick a clinic and time",
+   "Northcote or Preston, at a time that suits you."
+  ],
+  [
+   "clipboard-list",
+   "Fill in your details once",
+   "Your forms are done before you arrive."
+  ],
+  [
+   "bell-ring",
+   "Get a reminder text",
+   "A text the day before, so the time doesn't slip by."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "Patients rate Northcote Podiatry <strong>5.0 stars</strong> on Google.",
+ "form_h2": "Book online, any time.",
+ "form_p": "Choose a clinic and a day. The booking reaches David as a text, and you get a confirmation straight away.",
+ "sms_aria": "A text on David's phone: a new booking at the Preston clinic",
+ "sms": [
+  "Northcote Podiatry",
+  "New booking: Preston, Thursday",
+  "New patient, heel pain when running. Forms completed."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Northcote",
+   "18 High Street, <a class=\"link\" href=\"tel:0394811626\">(03) 9481 1626</a>"
+  ],
+  [
+   "Preston",
+   "489 High Street, <a class=\"link\" href=\"tel:0390388111\">(03) 9038 8111</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your full name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile for your reminder text."
+  },
+  {
+   "id": "clinic",
+   "label": "Clinic",
+   "type": "select",
+   "options": [
+    "Northcote",
+    "Preston"
+   ],
+   "err": "Choose a clinic."
+  },
+  {
+   "id": "reason",
+   "label": "What's bothering you",
+   "type": "textarea",
+   "err": "Write a line about your feet."
+  }
+ ],
+ "form_note": "David confirms every booking.",
+ "close_h2": "Book in with David",
+ "close_p": "18 High Street, Northcote and 489 High Street, Preston.",
+ "close_alt": "A blue footprint on a whitewashed brick wall",
+ "close_pos": "70% 50%",
+ "footer_lede": "Family-friendly podiatry in Northcote and Preston.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Orthotics</a>",
+    "<a href=\"#svc-1\">Children</a>",
+    "<a href=\"#svc-3\">Sports</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book online</a>"
+   ]
+  ],
+  [
+   "Northcote",
+   [
+    "18 High Street",
+    "<a href=\"tel:0394811626\">(03) 9481 1626</a>"
+   ]
+  ],
+  [
+   "Preston",
+   [
+    "489 High Street",
+    "<a href=\"tel:0390388111\">(03) 9038 8111</a>"
+   ]
+  ]
+ ],
+ "domain": "northcotepodiatry.com.au",
+ "pdf": {
+  "sub": "David, your homepage invites people to book online, but there's nowhere to do it. I mocked up a site where they can, at either clinic.",
+  "today": [
+   "Both \"Book Now\" buttons just jump to another spot on the same page, and \"Book an appointment online\" is a heading with no link.",
+   "There are no opening hours, fees or health fund details.",
+   "Each service gets a single line, so people searching for things like orthotics or ingrown toenails have little to go on."
+  ],
+  "new": [
+   "<b>Real online booking</b> for Northcote and Preston, with a text to you for each new booking.",
+   "Reminder texts the day before, to cut no-shows.",
+   "A page for each service: orthotics, kids, sports, nail surgery.",
+   "Hours, fees and health fund details, easy to find.",
+   "Your blue footprint and logo, cleaner and fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online booking</b> with text alerts",
+   "<b>Reminder texts</b> to patients",
+   "<b>A page per service</b>",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/northcote-podiatry",
+  "domain": "northcotepodiatry.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/northcote-podiatry.pdf"
+}

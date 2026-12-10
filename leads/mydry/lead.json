@@ -1,0 +1,243 @@
+{
+ "slug": "mydry",
+ "name": "My Dry Cleaners",
+ "legal": "My Dry Cleaners, Sandgate",
+ "title": "My Dry Cleaners: organic dry cleaning in Sandgate, Brisbane",
+ "desc": "Organic Dry to Dry cleaning in Sandgate, Brisbane. No solvents or toxic chemicals. Drop off at the shop or a pickup point, or book a pickup.",
+ "colors": {
+  "bg": "#f5f6f1",
+  "surface": "#e8ece0",
+  "ink": "#17221a",
+  "muted": "#526056",
+  "band": "#e1ecd5",
+  "band_muted": "#3e5a3a",
+  "accent": "#3d7a33",
+  "action": "#26542e",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Fjalla+One&family=Lato:wght@400;700",
+ "font_display": "\"Fjalla One\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Lato\", system-ui, sans-serif",
+ "display_weight": 400,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"My Dry Cleaners\" width=\"70\" height=\"46\">",
+ "logo_h": 46,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "0466 040 041",
+ "action": "Book a pickup",
+ "form_id": "pickup",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Pickups",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we clean",
+ "menu_card": [
+  "Organic cleaning",
+  "No solvents, no toxic chemicals"
+ ],
+ "nav_alt": "Shirts on wooden hangers on a rail",
+ "kicker": "Rated 4.7 from 46 Google reviews",
+ "h1": "Organic dry cleaning in Sandgate",
+ "lead": "No solvents, no liquid silicone, no toxic chemicals. Drop off at our Brighton Road shop or a pickup point near you, or book a pickup and we'll bring it back clean.",
+ "hero_alt": "A row of suit jackets on hangers",
+ "hero_pos": "50% 50%",
+ "float": [
+  "Dry to Dry",
+  "Organic",
+  "121a Brighton Road, Sandgate"
+ ],
+ "svc_h2": "Gentle on clothes. Free of harsh chemicals.",
+ "svc_p": "Our Dry to Dry process uses natural, biodegradable cleaning agents, so garments come back clean, without shrinking, fading or a chemical smell.",
+ "services": [
+  [
+   "Suits and jackets",
+   "Cleaned and pressed, ready to wear",
+   "Cleaned and pressed"
+  ],
+  [
+   "Dresses",
+   "Including Dry clean only labels",
+   "Dry clean only labels"
+  ],
+  [
+   "Shirts and jeans",
+   "Everyday wear, turned around fast",
+   "Fast turnaround"
+  ],
+  [
+   "Pickup and delivery",
+   "Drop points around the city, or from your door",
+   "Drop points and pickups"
+  ]
+ ],
+ "svc_alt": "Suit jackets in blues and greys on a clothes rack",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Pickups in 3 steps. <span class=\"muted\">No need to call around.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Book a pickup",
+   "Choose a day, or find the drop point closest to you on the map."
+  ],
+  [
+   "truck",
+   "We collect",
+   "Leave your clothes out, and we take them back to Sandgate for cleaning."
+  ],
+  [
+   "bell-ring",
+   "Get a text when it's ready",
+   "We text you when it's clean and on its way back."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "46 people have reviewed My Dry Cleaners on Google, with an average of <strong>4.7 stars</strong>.",
+ "quotes": [
+  [
+   "Fast, efficient, reliable and friendly. I highly recommend.",
+   "Travis Goode",
+   "Jackets and suits"
+  ],
+  [
+   "Prompt, professional and friendly, on time and a great cost.",
+   "Chanee Wardlaw",
+   "Customer review"
+  ],
+  [
+   "Did a very good job of dry cleaning my jacket.",
+   "Tony Ng",
+   "Customer review"
+  ]
+ ],
+ "form_h2": "Book a pickup online.",
+ "form_p": "Tell us where and when. The booking reaches the shop as a text, and you get a confirmation straight back.",
+ "sms_aria": "A text at the shop: a new pickup booked in Shorncliffe for Tuesday",
+ "sms": [
+  "Pickup bookings",
+  "New pickup: Shorncliffe, Tuesday",
+  "1 suit and 4 shirts. Bag left at the front door."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0466040041\">0466 040 041</a>"
+  ],
+  [
+   "Shop",
+   "121a Brighton Road, Sandgate"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "address",
+   "label": "Pickup address",
+   "err": "Write the address to collect from."
+  },
+  {
+   "id": "items",
+   "label": "What's going in",
+   "type": "select",
+   "options": [
+    "Suits and jackets",
+    "Shirts",
+    "Dresses",
+    "A mix"
+   ],
+   "err": "Choose what's going in."
+  },
+  {
+   "id": "notes",
+   "label": "Day and anything we should know",
+   "type": "textarea",
+   "err": "Write a day that suits."
+  }
+ ],
+ "form_note": "We confirm every pickup by text.",
+ "close_h2": "Try organic dry cleaning",
+ "close_p": "121a Brighton Road, Sandgate, and pickup points across Brisbane.",
+ "close_alt": "Jackets on a rail under clear garment covers",
+ "close_pos": "50% 50%",
+ "footer_lede": "Organic dry cleaning in Sandgate, Brisbane.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Suits and jackets</a>",
+    "<a href=\"#svc-1\">Dresses</a>",
+    "<a href=\"#svc-3\">Pickups</a>"
+   ]
+  ],
+  [
+   "Pickups",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#pickup\">Book a pickup</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0466040041\">0466 040 041</a>",
+    "121a Brighton Road, Sandgate"
+   ]
+  ]
+ ],
+ "credits": "Stand-in photographs via Openverse",
+ "domain": "mydrycleaners.com.au",
+ "pdf": {
+  "sub": "Organic dry cleaning is a great point of difference. I mocked up a site that makes it just as easy to find a pickup point or book a pickup online.",
+  "today": [
+   "The site mentions pickup points around the city but never lists them. The FAQ asks people to call to find one.",
+   "There are no prices online, and the Prices link opens a copy of the homepage.",
+   "There's no way to book a pickup or delivery online, though your reviews show customers love that service."
+  ],
+  "new": [
+   "Your pickup points on a map, so people can find the nearest one.",
+   "<b>Pickups booked online</b>, with a text to the shop for each one and a confirmation to the customer.",
+   "A \"your order's ready\" text sent when you mark it done.",
+   "Your prices and your 4.7-star Google rating on the site.",
+   "Your green brand, the organic story up front, and fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online pickup bookings</b> with text alerts",
+   "<b>Pickup point map</b> and prices",
+   "<b>\"Ready\" texts</b> to customers",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/my-dry-cleaners",
+  "domain": "mydrycleaners.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/my-dry-cleaners.pdf"
+}

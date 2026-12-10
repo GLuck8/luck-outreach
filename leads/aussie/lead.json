@@ -1,0 +1,236 @@
+{
+ "slug": "aussie",
+ "name": "Aussie Electrical and Solar",
+ "legal": "Aussie Electrical and Solar",
+ "title": "Aussie Electrical and Solar: electricians in Melbourne's north",
+ "desc": "Electrical, solar and CCTV for homes and businesses across Melbourne's north, from Doreen to Brunswick. 24/7 emergency callouts. REC 20033.",
+ "colors": {
+  "bg": "#f5f7f2",
+  "surface": "#e8ede1",
+  "ink": "#16200f",
+  "muted": "#4f5b47",
+  "band": "#e5f2da",
+  "band_muted": "#3d5a2b",
+  "accent": "#2f8a1f",
+  "action": "#2a7d1b",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Raleway:wght@500;600;700;800",
+ "font_display": "\"Raleway\", system-ui, sans-serif",
+ "font_text": "\"Raleway\", system-ui, sans-serif",
+ "display_weight": 800,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Aussie Electrical and Solar\" width=\"52\" height=\"50\">",
+ "logo_h": 50,
+ "favicon": "img/fav.png",
+ "phone": "0433 529 893",
+ "action": "Get a free quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Electrical and solar",
+ "menu_card": [
+  "24/7 emergencies",
+  "Breakdowns, after hours, weekends"
+ ],
+ "nav_alt": "Solar panels on a flat city rooftop",
+ "kicker": "Rated 5.0 from 44 Google reviews",
+ "h1": "Electrical and solar in Melbourne's north",
+ "lead": "Tejash and the team look after home and business wiring, solar installation and repairs, and CCTV from Doreen to Brunswick, with 24/7 emergency callouts.",
+ "hero_alt": "Rows of solar panels on a tiled roof under a blue sky",
+ "hero_pos": "50% 50%",
+ "float": [
+  "24/7",
+  "REC 20033",
+  "Based in Doreen, working across the north"
+ ],
+ "svc_h2": "One call for power, solar and security.",
+ "svc_p": "Licensed electrical work for homes and businesses, done safely and on time.",
+ "services": [
+  [
+   "Residential electrical",
+   "Lights, power points, switchboards and faults",
+   "Homes"
+  ],
+  [
+   "Commercial electrical",
+   "Shops, offices and fit-outs",
+   "Businesses"
+  ],
+  [
+   "Solar installation",
+   "New systems, repairs and servicing",
+   "Install and repair"
+  ],
+  [
+   "CCTV",
+   "Security cameras installed",
+   "Security cameras"
+  ],
+  [
+   "24/7 emergencies",
+   "Breakdowns after hours and on weekends",
+   "After hours"
+  ]
+ ],
+ "svc_alt": "Blue solar panels on a shingled roof against a clear sky",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with a photo.</span>",
+ "steps": [
+  [
+   "camera",
+   "Send a photo of the job",
+   "The switchboard, the roof, or the spot where you want a light."
+  ],
+  [
+   "calendar-days",
+   "Pick a time",
+   "Choose a time for Tejash to come and take a look."
+  ],
+  [
+   "file-text",
+   "Get a written quote",
+   "A clear price lands in your inbox, ready to approve."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "44 people have reviewed Aussie Electrical and Solar on Google, with an average of <strong>5.0 stars</strong>.",
+ "form_h2": "Quote requests to Tejash's phone.",
+ "form_p": "Add a photo and a few words about the job. It reaches Tejash as a text, and you get a reply with times to visit.",
+ "sms_aria": "A text on Tejash's phone: a new quote request for a switchboard upgrade in Mill Park",
+ "sms": [
+  "AES quotes",
+  "New quote request, Mill Park",
+  "Switchboard upgrade, old fuses. 2 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0433529893\">0433 529 893</a>"
+  ],
+  [
+   "Hours",
+   "24/7 for emergencies"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Tejash should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Tejash can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "type",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Electrical",
+    "Solar",
+    "CCTV",
+    "Emergency"
+   ],
+   "err": "Choose a type of job."
+  },
+  {
+   "id": "job",
+   "label": "What needs doing",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "Power out right now? Call 0433 529 893, any hour.",
+ "close_h2": "Get Tejash on the job",
+ "close_p": "Electrical, solar and CCTV across Melbourne's north.",
+ "close_alt": "Dark solar panels along a tiled roof",
+ "close_pos": "50% 50%",
+ "footer_lede": "Electrical and solar across Melbourne's north.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Homes</a>",
+    "<a href=\"#svc-2\">Solar</a>",
+    "<a href=\"#svc-3\">CCTV</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Areas",
+   [
+    "Doreen, Epping, Reservoir",
+    "Preston, Coburg, Brunswick"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0433529893\">0433 529 893</a>",
+    "<a href=\"mailto:info@aeands.com.au\">info@aeands.com.au</a>"
+   ]
+  ]
+ ],
+ "credits": "Stand-in photographs via Openverse",
+ "domain": "aussieelectricalandsolar.com.au",
+ "pdf": {
+  "sub": "Tejash, 44 Google reviews averaging 5.0 is something to show off. I mocked up a site that does, and sends quote requests straight to your phone.",
+  "today": [
+   "The header badge says \"4.5 customer rating\", but Google shows 5.0 from 44 reviews.",
+   "It names four different home bases and two email addresses, a Gmail and info@aeands.com.au.",
+   "A few typos, like \"Electical\" and \"Victorias\", make it look less careful than your work is."
+  ],
+  "new": [
+   "Your 5.0 rating up front, and one clear service area.",
+   "A quote form with photo upload on every page.",
+   "<b>You get a text the moment a quote comes in</b>, and the customer gets an instant reply.",
+   "Clear pages for electrical, solar and CCTV.",
+   "One email address, one phone number, fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Photo upload</b> on quotes",
+   "<b>Fast on phones</b>, set up for Google",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/aussie-electrical",
+  "domain": "aussieelectricalandsolar.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/aussie-electrical.pdf"
+}

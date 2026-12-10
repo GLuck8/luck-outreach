@@ -79,8 +79,28 @@ def fetch(d, key, pid):
     print(f'{d}/img/{key}.webp from {ii["descriptionurl"]} ({lic})')
 
 
+def rsearch(term, n=12):
+    """Search via api.wikimedia.org (separate rate limit from commons.wikimedia.org) and make /tmp/commons-sheet.jpg."""
+    url = 'https://api.wikimedia.org/core/v1/commons/search/page?' + urllib.parse.urlencode({'q': term + ' filetype:bitmap', 'limit': n})
+    pages = json.loads(get(url)).get('pages', [])
+    sheet = Image.new('RGB', (6 * 300, ((len(pages) + 5) // 6) * 230), 'white')
+    for k, pg in enumerate(pages):
+        print(k, pg['id'], pg['title'][5:90])
+        th = (pg.get('thumbnail') or {}).get('url')
+        if th:
+            th = re.sub(r'/(\d+)px-', '/330px-', th.split('?')[0])
+            try:
+                get(th, '/tmp/rs.jpg'); im = Image.open('/tmp/rs.jpg').convert('RGB'); im.thumbnail((290, 220))
+                sheet.paste(im, ((k % 6) * 300, (k // 6) * 230))
+            except Exception as e:
+                print('  thumb failed', e)
+    sheet.save('/tmp/commons-sheet.jpg'); print('/tmp/commons-sheet.jpg')
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
+    if cmd == 'rsearch':
+        rsearch(sys.argv[2]); sys.exit()
     if cmd == 'search':
         minw = int(sys.argv[sys.argv.index('--min') + 1]) if '--min' in sys.argv else 1400
         search(sys.argv[2], minw)

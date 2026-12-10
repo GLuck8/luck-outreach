@@ -1,0 +1,248 @@
+{
+ "slug": "spark",
+ "name": "Spark Auto Mechanic",
+ "legal": "Spark Auto Mechanic",
+ "title": "Spark Auto Mechanic: car servicing in Salisbury North",
+ "desc": "Owner-operated mechanic in Salisbury North, open 7 days until 7pm. Logbook servicing, repairs, electrical, air con and mobile servicing.",
+ "colors": {
+  "bg": "#f6f5f1",
+  "surface": "#ecebe4",
+  "ink": "#121212",
+  "muted": "#55554f",
+  "band": "#fbefc2",
+  "band_muted": "#5c4f1f",
+  "accent": "#a67c00",
+  "action": "#121212",
+  "action_ink": "#ffc700"
+ },
+ "fonts_query": "family=Archivo+Black&family=Space+Grotesk:wght@400;500;600",
+ "font_display": "\"Archivo Black\", \"Arial Black\", sans-serif",
+ "font_text": "\"Space Grotesk\", system-ui, sans-serif",
+ "display_weight": 400,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Spark Auto Mechanic\" width=\"167\" height=\"36\">",
+ "logo_h": 36,
+ "favicon": "img/fav.png",
+ "phone": "0468 455 887",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What Bostan fixes",
+ "menu_card": [
+  "Mobile servicing",
+  "At your place or ours"
+ ],
+ "nav_alt": "A red tool tray full of spanners and sockets in the Spark Auto workshop",
+ "kicker": "Rated 4.8 from 47 Google reviews",
+ "h1": "Your local mechanic in Salisbury North",
+ "lead": "Bostan services and repairs cars himself, 7 days a week until 7pm. Drop off before work, pick up after, or have him come to you.",
+ "hero_style": "photo",
+ "hero_alt": "Bostan topping up the oil in a white van in the Spark Auto workshop",
+ "hero_pos": "30% 40%",
+ "float": [
+  "7 days",
+  "Until 7pm",
+  "Owner operated: you deal with Bostan"
+ ],
+ "svc_h2": "Servicing and repairs, done by the owner.",
+ "svc_p": "Every job handled personally from start to finish, at fair prices.",
+ "services": [
+  [
+   "Logbook servicing",
+   "Minor and major services to your logbook",
+   "Minor and major"
+  ],
+  [
+   "Mechanical repairs",
+   "Brakes, engine and drivetrain",
+   "Brakes and engine"
+  ],
+  [
+   "Electrical repairs",
+   "Faults, batteries and wiring",
+   "Faults and batteries"
+  ],
+  [
+   "Steering and suspension",
+   "Checks, repairs and parts",
+   "Checks and repairs"
+  ],
+  [
+   "Air conditioning",
+   "Service and repairs",
+   "Service and repairs"
+  ],
+  [
+   "Stereo and reverse cameras",
+   "Upgrades fitted",
+   "Upgrades fitted"
+  ]
+ ],
+ "svc_alt": "Bostan pouring oil into a van's engine, with a tool tray in front",
+ "svc_pos": "50% 40%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">Even while Bostan's under a car.</span>",
+ "steps": [
+  [
+   "car",
+   "Tell us about the car",
+   "Make, model and what it needs: a service, a noise, a warning light."
+  ],
+  [
+   "calendar-days",
+   "Pick a day and drop-off",
+   "Any day of the week, at the workshop or at your place."
+  ],
+  [
+   "smartphone",
+   "Get a text to confirm",
+   "Bostan confirms by text, and texts again when it's ready."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "47 people have reviewed Spark Auto Mechanic on Google, with an average of <strong>4.8 stars</strong>.",
+ "form_h2": "Bookings straight to Bostan's phone.",
+ "form_p": "Pick a day and tell us what the car needs. It reaches Bostan as a text, and he confirms the time with you.",
+ "sms_aria": "A text on Bostan's phone: a new booking for a logbook service on Saturday",
+ "sms": [
+  "Spark bookings",
+  "New booking: Sat, logbook service",
+  "2019 Hilux, 60,000 km service. Dropping off before work."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0468455887\">0468 455 887</a>"
+  ],
+  [
+   "Hours",
+   "7 days, 7am to 7pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Bostan should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Bostan can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "where",
+   "label": "Where",
+   "type": "select",
+   "options": [
+    "At the workshop",
+    "Mobile: come to me"
+   ],
+   "err": "Choose where."
+  },
+  {
+   "id": "job",
+   "label": "What does it need",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "Bostan confirms every booking by text.",
+ "close_h2": "Book your next service with Bostan",
+ "close_p": "82 Whites Road, Salisbury North. Open 7 days until 7pm.",
+ "close_alt": "Bostan under a car on the hoist, checking the underside",
+ "close_pos": "50% 40%",
+ "footer_lede": "Owner-operated mechanic in Salisbury North, open 7 days.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Logbook servicing</a>",
+    "<a href=\"#svc-1\">Repairs</a>",
+    "<a href=\"#svc-4\">Air con</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0468455887\">0468 455 887</a>",
+    "82 Whites Road, Salisbury North"
+   ]
+  ]
+ ],
+ "domain": "sparkautomechanic.com.au",
+ "pdf": {
+  "sub": "Bostan, you're open 7 days, but when you're under a car you can't answer the phone. I mocked up a site that takes bookings for you, any time.",
+  "today": [
+   "The big \"Book a service\" button just dials your mobile, so a booking only happens if you can pick up.",
+   "The Contact page shows two separate contact forms, one under the other.",
+   "None of your 47 Google reviews (4.8 stars) appear on the site."
+  ],
+  "new": [
+   "A booking form: the car, the day, workshop or mobile, and what it needs.",
+   "<b>You get a text the moment a booking comes in</b>, and the customer gets an instant reply.",
+   "An automatic \"your car's ready\" text when you mark the job done.",
+   "Your 4.8-star Google rating up front, where new customers see it first.",
+   "Your own photos and colours, fast on phones and set up for local Google searches."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Booking alerts</b> to your phone",
+   "<b>\"Car ready\" texts</b> to customers",
+   "<b>Your own photos</b>, no stock images",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/spark-auto",
+  "domain": "sparkautomechanic.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/spark-auto.pdf"
+}
