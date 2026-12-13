@@ -1,0 +1,249 @@
+{
+ "slug": "rossgos",
+ "name": "Rossgo's Electrical",
+ "legal": "Rossgo's Electrical",
+ "title": "Rossgo's Electrical: electricians in Cairns",
+ "desc": "Family-owned electricians in Cairns since 2007: power, lighting, solar, air con, smoke alarms, CCTV and data cabling for homes and businesses.",
+ "colors": {
+  "bg": "#f5f7f9",
+  "surface": "#e6ecf2",
+  "ink": "#14233a",
+  "muted": "#4b586a",
+  "band": "#d9e6f3",
+  "band_muted": "#34465c",
+  "accent": "#014e9c",
+  "action": "#014e9c",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Abel&family=Source+Sans+3:wght@400..600",
+ "font_display": "\"Abel\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Source Sans 3\", system-ui, sans-serif",
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Rossgo's Electrical\" width=\"73\" height=\"60\">",
+ "logo_h": 60,
+ "favicon": "img/fav.png",
+ "phone": "0437 650 754",
+ "action": "Get a quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Contact",
+   "contact"
+  ]
+ ],
+ "menu_label": "Electrical",
+ "menu_card": [
+  "Quotes from photos",
+  "Send a picture of the job"
+ ],
+ "nav_alt": "A dome security camera on a living-room ceiling",
+ "kicker": "Rated 4.9 from 112 Google reviews",
+ "h1": "Cairns electricians, family-owned since 2007",
+ "lead": "Master Electrician Ross Pyers started Rossgo's in 2007. The team handles power, lighting, solar, air con, smoke alarms, CCTV and data for homes and businesses across Cairns and the Far North.",
+ "hero_alt": "The Rossgo's Electrical team with their branded vans and ute",
+ "hero_pos": "52% 50%",
+ "float": [
+  "Since 2007",
+  "Family-owned",
+  "Gold member, Master Electricians Australia"
+ ],
+ "svc_h2": "Electrical work for homes and business.",
+ "svc_p": "Residential, commercial and industrial work across Cairns, with gear from LG, Clipsal, Hager and Schneider Electric.",
+ "services": [
+  [
+   "Electrical services",
+   "Power, lighting, switchboards, safety switches and hot water repairs",
+   "Power, lighting, repairs"
+  ],
+  [
+   "Solar",
+   "Solar systems installed, cleaned and maintained",
+   "Install and maintain"
+  ],
+  [
+   "Air conditioning",
+   "Air con systems installed and repaired",
+   "Installs and repairs"
+  ],
+  [
+   "Smoke alarms",
+   "Smoke detectors and alarms installed and maintained",
+   "Install and maintain"
+  ],
+  [
+   "Security and CCTV",
+   "CCTV designed and installed for homes and businesses",
+   "CCTV design"
+  ],
+  [
+   "Data cabling",
+   "Data cabling diagnostics, repairs and installations",
+   "Installs and repairs"
+  ]
+ ],
+ "svc_alt": "Solar panels on a tiled roof under a bright blue sky",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with a photo of the job.</span>",
+ "steps": [
+  [
+   "camera",
+   "Tell us about the job",
+   "Pick the type of work, add a line and a photo of the switchboard, roof or room."
+  ],
+  [
+   "calendar-days",
+   "Get a text back",
+   "The team gets your request as a text and replies to arrange a time."
+  ],
+  [
+   "file-text",
+   "Get a written quote",
+   "A clear price lands in your inbox, ready to approve."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "112 people have reviewed Rossgo's Electrical on Google, and the average sits at <strong>4.9 stars</strong>. On the new site, that rating sits beside every quote button.",
+ "form_h2": "Quote requests, texted to the team.",
+ "form_p": "Choose the job, add a photo if it helps, and it reaches Rossgo's as a text straight away. You get an instant reply so you know it landed.",
+ "sms_aria": "A text on the team's phone: a new quote request from Trinity Beach for smoke alarms",
+ "sms": [
+  "Rossgo's quotes",
+  "New quote request, Trinity Beach",
+  "Smoke alarm upgrade: 3-bedroom house, 4 alarms. 1 photo attached."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0437650754\">0437 650 754</a>"
+  ],
+  [
+   "Email",
+   "<a class=\"link\" href=\"mailto:rossgoelectrical@live.com.au\">rossgoelectrical@live.com.au</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "type",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Electrical",
+    "Solar",
+    "Air conditioning",
+    "Smoke alarms",
+    "Security and CCTV",
+    "Data cabling"
+   ],
+   "err": "Choose the type of job."
+  },
+  {
+   "id": "job",
+   "label": "About the job",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "You'll get a text back to arrange a time.",
+ "close_h2": "Book Rossgo's for your next job",
+ "close_p": "Family-owned, working across Cairns and Far North Queensland since 2007.",
+ "close_alt": "Blue network cables plugged into a data switch",
+ "close_pos": "50% 50%",
+ "footer_lede": "Electrical, solar, air con and data for homes and businesses across Cairns.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Electrical</a>",
+    "<a href=\"#svc-1\">Solar</a>",
+    "<a href=\"#svc-2\">Air conditioning</a>"
+   ]
+  ],
+  [
+   "More",
+   [
+    "<a href=\"#svc-3\">Smoke alarms</a>",
+    "<a href=\"#svc-4\">Security and CCTV</a>",
+    "<a href=\"#svc-5\">Data cabling</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0437650754\">0437 650 754</a>",
+    "Cairns QLD 4870",
+    "Contractor No. 69709"
+   ]
+  ]
+ ],
+ "domain": "rossgoselectrical.com.au",
+ "pdf": {
+  "sub": "Ross, 112 Google reviews at 4.9 stars deserve a website as tidy as your work. I mocked up one that turns visitors into quote requests.",
+  "today": [
+   "The Smoke Alarms card calls you “solar energy experts”.",
+   "Security and Air Conditioning repeat other services' text, and Gallery is a copy of the homepage.",
+   "No quote form on the homepage, only a basic form on Contact."
+  ],
+  "new": [
+   "A proper section for each service you offer.",
+   "<b>Quote requests texted to you the moment they come in</b>, with an instant reply to the customer.",
+   "A quote form on every page, with the type of job and photo upload.",
+   "Your 4.9-star Google rating beside every quote button.",
+   "Fast on phones, and set up to be found on Google across Cairns."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>A section for each service</b> you offer",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Auto-reply</b> to every customer",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/rossgos-electrical",
+  "domain": "rossgoselectrical.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/rossgos-electrical.pdf",
+ "display_weight": 400,
+ "extra_css": "@media (max-width: 639px) { .nav__logo img { height: 44px; } }"
+}

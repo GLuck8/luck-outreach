@@ -1,0 +1,265 @@
+{
+ "slug": "smithys",
+ "name": "Smithys Air & Electrical",
+ "legal": "Smithys Air & Electrical Pty Ltd",
+ "title": "Smithys Air & Electrical: electricians in Cairns and Gordonvale",
+ "desc": "Family-owned Master Electricians in Gordonvale, doing home, business and property-manager electrical work and split system air con from Innisfail to Palm Cove.",
+ "colors": {
+  "bg": "#f5f7f9",
+  "surface": "#e6edf2",
+  "ink": "#14222e",
+  "muted": "#51606c",
+  "band": "#d6e8f4",
+  "band_muted": "#3c4f5d",
+  "accent": "#0b75b3",
+  "action": "#163553",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Barlow+Condensed:wght@600;700&family=Jost:wght@400..600",
+ "font_display": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Jost\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Smithys Air & Electrical\" width=\"136\" height=\"52\">",
+ "logo_h": 52,
+ "favicon": "img/logo.png",
+ "quote_mark": "img/logo.png",
+ "phone": "0475 768 869",
+ "action": "Get a free quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Contact",
+   "quote"
+  ]
+ ],
+ "menu_label": "Electrical and air con",
+ "menu_card": [
+  "Quotes from photos",
+  "Send a picture of the job"
+ ],
+ "nav_alt": "A new switchboard installed in a meter box on a Cairns home",
+ "kicker": "Rated 5.0 from 132 Google reviews",
+ "h1": "Electricians in Cairns, from Innisfail to Palm Cove",
+ "lead": "A family-owned team of licensed Master Electricians, based in Gordonvale. Homes, businesses, rentals and split system air con, backed by a lifetime workmanship warranty.",
+ "hero_alt": "The Smithys team and their dog standing between their branded van and ute on a road through the cane fields",
+ "hero_pos": "50% 60%",
+ "float": [
+  "Master Electricians",
+  "ECN 90083",
+  "Lifetime workmanship warranty"
+ ],
+ "svc_h2": "Electrical and air con, done properly.",
+ "svc_p": "Licensed, accredited Master Electricians working across Cairns and the Tablelands for new builds and projects.",
+ "services": [
+  [
+   "Home electrical",
+   "Lighting, power points, fans and renovations",
+   "Lighting, power, fans"
+  ],
+  [
+   "Commercial electrical",
+   "Fast response to keep your doors open",
+   "Shops and businesses"
+  ],
+  [
+   "Property managers",
+   "Prompt maintenance and installs for rentals",
+   "Rentals and maintenance"
+  ],
+  [
+   "Split system air con",
+   "Installs and servicing for a Cairns summer",
+   "Installs and servicing"
+  ],
+  [
+   "Switchboard upgrades",
+   "Safer, modern boards for older homes",
+   "Safer, modern boards"
+  ],
+  [
+   "Generators and EV chargers",
+   "Changeover switches, EV chargers and smoke alarms",
+   "Changeovers, EV, alarms"
+  ]
+ ],
+ "svc_alt": "Black ceiling fans and downlights on a covered patio looking out to the hills",
+ "svc_pos": "50% 40%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with a photo of the job.</span>",
+ "steps": [
+  [
+   "camera",
+   "Send a photo of the job",
+   "Snap the switchboard, the room or the old air con and add it to the quote form."
+  ],
+  [
+   "message-square-text",
+   "We text you back",
+   "The team gets your request as a text, and you get an instant reply so you know it landed."
+  ],
+  [
+   "file-text",
+   "Get a clear quote",
+   "A written price lands in your inbox, ready to approve."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "132 people have reviewed Smithys Air & Electrical on Google, and the average sits at <strong>5.0 stars</strong>. A few of the things customers say:",
+ "quotes": [
+  [
+   "Faultless professional service. Highly efficient and effective in providing quality electrical service at a competitive price.",
+   "John E.",
+   "Customer review"
+  ],
+  [
+   "Great friendly service with even greater prices, would not use anyone else.",
+   "Richard C.",
+   "Customer review"
+  ],
+  [
+   "Excellent customer service and quality workmanship. Will definitely be using these guys again.",
+   "Sue B.",
+   "Customer review"
+  ]
+ ],
+ "form_h2": "Quote requests, straight to your phone.",
+ "form_p": "Add a photo and a few words about the job. It reaches the Smithys team as a text, and you get a reply to say it's in.",
+ "sms_aria": "A text on the team's phone: a new quote request from Edmonton with a photo of the job",
+ "sms": [
+  "Smithys quotes",
+  "New quote request, Edmonton",
+  "Split system install in the main bedroom, plus 2 extra power points. 1 photo attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0475768869\">0475 768 869</a>"
+  ],
+  [
+   "Email",
+   "<a class=\"link\" href=\"mailto:admin@snqelectrical.com.au\">admin@snqelectrical.com.au</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "type",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Home electrical",
+    "Commercial",
+    "Rental property",
+    "Split system air con",
+    "Switchboard upgrade",
+    "Generator or EV charger",
+    "Something else"
+   ],
+   "err": "Choose the type of job."
+  },
+  {
+   "id": "job",
+   "label": "What needs doing",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "The team replies by text, usually the same day.",
+ "close_h2": "Book Smithys for your next job",
+ "close_p": "Based in Gordonvale, working from Innisfail to Palm Cove.",
+ "close_alt": "Garden lighting glowing under pandanus palms beside a pool at dusk",
+ "close_pos": "50% 50%",
+ "footer_lede": "Electrical and air con from Innisfail to Palm Cove.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Home</a>",
+    "<a href=\"#svc-1\">Commercial</a>",
+    "<a href=\"#svc-3\">Air con</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">What customers say</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0475768869\">0475 768 869</a>",
+    "29 Buzacott Street, Gordonvale"
+   ]
+  ]
+ ],
+ "domain": "snqelectrical.com.au",
+ "pdf": {
+  "sub": "A 5.0 rating from 132 Google reviews says people love your work. I mocked up a site that lets them ask for a quote at 9pm, not just ring.",
+  "today": [
+   "Every homepage button just dials the mobile, and the Lets Talk page has no form at all.",
+   "After-hours visitors can't send you a job with a photo from the homepage or contact page.",
+   "Your 132 Google reviews don't show on the homepage, and two selling points have typos."
+  ],
+  "new": [
+   "A quote form on every page, with photo upload.",
+   "<b>You get a text the moment a quote comes in</b>, and the customer gets an instant reply.",
+   "Your 5.0 Google rating and real reviews up front.",
+   "Clear pages for home, commercial, rentals, air con and switchboards.",
+   "Fast on phones, and set up to be found from Innisfail to Palm Cove."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Quote form</b> with photo upload",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Auto-reply</b> to every customer",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/smithys-air-electrical",
+  "domain": "snqelectrical.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/smithys-air-electrical.pdf",
+ "extra_css": "@media (max-width: 639px) { .hero--split .ly-float { display: none; } }"
+}

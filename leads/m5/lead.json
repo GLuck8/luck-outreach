@@ -1,0 +1,262 @@
+{
+ "slug": "m5",
+ "name": "M5 Electrical",
+ "legal": "M5 Electrical Pty Ltd",
+ "title": "M5 Electrical: electricians in Devonport and the North West",
+ "desc": "Electrical contractors in Devonport for homes, farms, businesses and industry across Tasmania's North West Coast. Free, no-obligation quotes.",
+ "colors": {
+  "bg": "#f7f5f2",
+  "surface": "#ede8e2",
+  "ink": "#282828",
+  "muted": "#5c5650",
+  "band": "#fbe6d6",
+  "band_muted": "#6b4a36",
+  "accent": "#c2410c",
+  "action": "#c2410c",
+  "action_ink": "#fffaf6"
+ },
+ "fonts_query": "family=Outfit:wght@500..700&family=Public+Sans:wght@400..600",
+ "font_display": "\"Outfit\", system-ui, sans-serif",
+ "font_text": "\"Public Sans\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"M5 Electrical Pty Ltd\" width=\"185\" height=\"40\">",
+ "logo_h": 40,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "(03) 6423 3444",
+ "action": "Get a free quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Contact",
+   "quote"
+  ]
+ ],
+ "menu_label": "Electrical",
+ "menu_card": [
+  "Free quotes",
+  "No obligation"
+ ],
+ "nav_alt": "Bright round pendant lights over a grocer's shop floor in Devonport",
+ "kicker": "Rated 4.9 from 34 Google reviews",
+ "h1": "Electricians in Devonport and the North West",
+ "lead": "Homes, farms, shops and factories across Tasmania's North West Coast. Wiring, switchboards, data cabling and machinery work, from a Devonport team with decades of experience.",
+ "hero_alt": "The M5 Electrical ute, wrapped in orange, parked by the beach on the North West Coast",
+ "hero_pos": "40% 60%",
+ "float": [
+  "Mon to Fri",
+  "7:30 to 4:30",
+  "Licence 312850985"
+ ],
+ "svc_h2": "Electrical work for every kind of job.",
+ "svc_p": "From a switchboard upgrade at home to a hospital ward, a fish processing plant or the Cradle Mountain visitor centre.",
+ "services": [
+  [
+   "Homes and renovations",
+   "New-home wiring, renovations, extensions and switchboard upgrades",
+   "Wiring and switchboards"
+  ],
+  [
+   "Commercial",
+   "Design, installation and maintenance for shops, clinics and schools",
+   "Shops, clinics, schools"
+  ],
+  [
+   "Industrial",
+   "Machinery installation, maintenance and repairs, plus thermal imaging to find faults",
+   "Machinery and thermal imaging"
+  ],
+  [
+   "Data and communications",
+   "Network wiring, fibre optics, wireless access points and cable testing",
+   "Network and fibre"
+  ],
+  [
+   "Security and CCTV",
+   "CCTV, security devices, TV reception and phone cabling",
+   "CCTV and security"
+  ],
+  [
+   "Rural",
+   "Electrical work for farms and rural properties",
+   "Farms and rural"
+  ]
+ ],
+ "svc_alt": "An M5 Electrical truck and boom lift working inside a large industrial shed",
+ "svc_pos": "50% 55%",
+ "steps_h2": "Free quotes in 3 steps. <span class=\"muted\">Any time of day.</span>",
+ "steps": [
+  [
+   "camera",
+   "Tell us about the job",
+   "Describe the work and add a photo of the switchboard or room. It takes a minute."
+  ],
+  [
+   "calendar-days",
+   "We text you back",
+   "The office replies by text to arrange a time for an electrician to take a look."
+  ],
+  [
+   "file-text",
+   "Get a written quote",
+   "Quotes are free with no obligation, and land in your inbox ready to approve."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "34 people have reviewed M5 Electrical on Google, and the average sits at <strong>4.9 stars</strong>. A few things customers have told us:",
+ "quotes": [
+  [
+   "Could not be happier with the professional and courteous service, would highly recommend.",
+   "H. Rigby",
+   "June 2020"
+  ],
+  [
+   "Could not have been more polite and helpful, job well done. I would recommend them to all family & friends.",
+   "S. Carpenter",
+   "August 2020"
+  ],
+  [
+   "Fantastic work, super friendly and polite. Would definitely recommend and use again.",
+   "A. Wheeler",
+   "March 2019"
+  ]
+ ],
+ "form_h2": "Quote requests straight to the office.",
+ "form_p": "Add a few details and a photo if you have one. It reaches the office as a text, and you get an instant reply, even after hours.",
+ "sms_aria": "A text on the office phone: a new quote request for a switchboard upgrade in Latrobe",
+ "sms": [
+  "M5 quotes",
+  "New quote request, Latrobe",
+  "Switchboard upgrade and two extra power points in the kitchen of a 1970s house."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0364233444\">(03) 6423 3444</a>"
+  ],
+  [
+   "Hours",
+   "Mon to Fri 7:30am to 4:30pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "town",
+   "label": "Town or suburb",
+   "err": "Write where the job is."
+  },
+  {
+   "id": "type",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Home",
+    "Business",
+    "Industrial",
+    "Farm or rural",
+    "Data or CCTV"
+   ],
+   "err": "Choose a type of job."
+  },
+  {
+   "id": "job",
+   "label": "What needs doing",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "The office replies by text on the next business day, or sooner.",
+ "close_h2": "Get your next electrical job quoted",
+ "close_p": "Based at 5 Finlaysons Way, Devonport, working right across the North West Coast.",
+ "close_alt": "A lit timber boardwalk winding between cabins at a holiday retreat at dusk",
+ "close_pos": "50% 60%",
+ "footer_lede": "Electrical contractors for Tasmania's North West Coast.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Homes</a>",
+    "<a href=\"#svc-1\">Commercial</a>",
+    "<a href=\"#svc-2\">Industrial</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">What customers say</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0364233444\">(03) 6423 3444</a>",
+    "5 Finlaysons Way, Devonport TAS 7310"
+   ]
+  ]
+ ],
+ "domain": "m5electrical.com.au",
+ "pdf": {
+  "sub": "Your 34 Google reviews average 4.9, but the two big buttons on your homepage don't do anything. I mocked up a site where every button brings in work.",
+  "today": [
+   "Your homepage's \"Call us now\" and \"Get a free quote\" buttons have no link, so tapping them just reloads the page.",
+   "Your phone number isn't tap-to-call anywhere on the site.",
+   "Pages still use default addresses like /new-page-1, and none of your 34 Google reviews appear."
+  ],
+  "new": [
+   "A quote form on every page, with photo upload.",
+   "<b>The office gets a text the moment a quote request comes in</b>, and the customer gets an instant reply, even after hours.",
+   "Tap-to-call buttons that work, on every page.",
+   "A page for each kind of work, with your project list.",
+   "Your 4.9 Google rating on the page, and fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to the office",
+   "<b>Service pages</b> for each kind of work",
+   "<b>Tap-to-call</b> and quote buttons that work",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/m5-electrical",
+  "domain": "m5electrical.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/m5-electrical.pdf"
+}

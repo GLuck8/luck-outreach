@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIT = os.path.join(ROOT, 'kit')
-PORT = 5399
+PORT = int(os.environ.get("PDF_PORT", "5399"))  # set PDF_PORT to run several builds at once
 
 
 def serve():

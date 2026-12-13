@@ -1,0 +1,248 @@
+{
+ "slug": "ace",
+ "name": "Ace Industries",
+ "legal": "Ace Industries",
+ "title": "Ace Industries: mechanic and welding in Devonport",
+ "desc": "Welding and mechanical in Devonport, Tasmania. Logbook servicing, repairs, mobile mechanic, welding and custom-built trailers.",
+ "colors": {
+  "bg": "#f6f6f3",
+  "surface": "#ebebe6",
+  "ink": "#14162b",
+  "muted": "#565868",
+  "band": "#e2e5f3",
+  "band_muted": "#3f4466",
+  "accent": "#1d2387",
+  "action": "#161b6c",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Poppins:wght@600;700&family=Mulish:wght@400..700",
+ "font_display": "\"Poppins\", system-ui, sans-serif",
+ "font_text": "\"Mulish\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Ace Industries, welding and mechanical\" width=\"151\" height=\"52\" style=\"border-radius:6px\">",
+ "logo_h": 52,
+ "favicon": "img/fav.png",
+ "phone": "03 6424 9989",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Mechanical and welding",
+ "menu_card": [
+  "Mobile mechanic",
+  "We can come to you"
+ ],
+ "nav_alt": "An air impact wrench resting against a car tyre on the workshop floor",
+ "kicker": "Rated 4.9 from 50 Google reviews",
+ "h1": "Mechanic and welding in Devonport",
+ "lead": "Servicing and repairs for all makes and models, welding of every kind, and custom trailers designed with you and built to order. We can come to you, too.",
+ "hero_alt": "A cross wrench and wheel nuts on a concrete workshop floor",
+ "hero_pos": "50% 50%",
+ "float": [
+  "Mon to Fri",
+  "8am to 6pm",
+  "Saturdays by appointment"
+ ],
+ "svc_h2": "Cars, welding and trailers, under one roof.",
+ "svc_p": "We won't be beaten on price or quality.",
+ "services": [
+  [
+   "Logbook servicing",
+   "Servicing for all makes and models",
+   "All makes and models"
+  ],
+  [
+   "Brakes and clutch",
+   "Disc machining, clutch servicing and replacement",
+   "Repairs and replacement"
+  ],
+  [
+   "Diagnostics",
+   "Warning lights, noises and engine faults",
+   "Faults found fast"
+  ],
+  [
+   "Air conditioning",
+   "Servicing and repairs",
+   "Service and repairs"
+  ],
+  [
+   "Welding",
+   "Aluminium, MIG, TIG, arc and oxy cutting",
+   "Aluminium, MIG, TIG"
+  ],
+  [
+   "Custom trailers",
+   "Designed with you, built, repaired and parts supplied",
+   "Designed and built"
+  ]
+ ],
+ "svc_alt": "Sparks flying as a torch cuts through a steel tube",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">Even while we're under a car.</span>",
+ "steps": [
+  [
+   "car",
+   "Tell us about the car",
+   "Make, model and what it needs: a service, a noise, a warning light."
+  ],
+  [
+   "calendar-days",
+   "Pick a day",
+   "At the workshop, or ask for the mobile mechanic to come to you."
+  ],
+  [
+   "message-square-text",
+   "Get a text to confirm",
+   "We confirm by text, and send a reminder the day before."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "50 people have reviewed Ace Industries on Google, with an average of <strong>4.9 stars</strong>.",
+ "form_h2": "Bookings straight to the workshop phone.",
+ "form_p": "Tell us the car and what it needs. It reaches the workshop as a text, and we confirm the time with you.",
+ "sms_aria": "A text on the workshop phone: a new booking for a logbook service on Tuesday",
+ "sms": [
+  "Ace bookings",
+  "New booking: Tue, logbook service",
+  "2017 Ranger, 100,000 km service. Dropping off at 8am."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0364249989\">03 6424 9989</a>"
+  ],
+  [
+   "Hours",
+   "Mon to Fri 8am to 6pm, Saturdays by appointment"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday (by appointment)"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "where",
+   "label": "Where",
+   "type": "select",
+   "options": [
+    "At the workshop",
+    "Mobile: come to me"
+   ],
+   "err": "Choose where."
+  },
+  {
+   "id": "job",
+   "label": "What does it need",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "Building a trailer or need welding? Use the same form and tell us what you're after.",
+ "close_h2": "Book your next service with Ace",
+ "close_p": "Mechanical, welding and custom trailers in Devonport.",
+ "close_alt": "Gloved hands tightening wheel nuts with an air impact wrench",
+ "close_pos": "60% 50%",
+ "footer_lede": "Welding and mechanical in Devonport, Tasmania.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Logbook servicing</a>",
+    "<a href=\"#svc-4\">Welding</a>",
+    "<a href=\"#svc-5\">Custom trailers</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0364249989\">03 6424 9989</a>",
+    "<a href=\"tel:0457767457\">0457 767 457</a>",
+    "Devonport, Tasmania"
+   ]
+  ]
+ ],
+ "credits": "Stand-in photographs via Openverse",
+ "domain": "aceindustriestas.com.au",
+ "pdf": {
+  "sub": "You service cars, weld, build custom trailers and run a mobile mechanic. I mocked up a site that lets people book in or ask for a trailer quote at any hour.",
+  "today": [
+   "There's no way to book a service online: the site says to call or stop by, and the forms are a plain message box.",
+   "The photos are stock images, so there's none of your own trailers or workshop to show a buyer.",
+   "Menus use American spellings (\"Tire rotation\", \"Aluminum welding\") and the footer still says 2019."
+  ],
+  "new": [
+   "A booking form: the car, the day, workshop or mobile, and what it needs.",
+   "<b>You get a text the moment a booking comes in</b>, and the customer gets a confirmation and a reminder text.",
+   "Trailer and welding enquiries through the same form, with room for sizes and details.",
+   "Your 4.9-star Google rating up front, where new customers see it first.",
+   "Australian spelling, room for photos of your own trailers, and set up for local Google searches."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Booking alerts</b> to your phone",
+   "<b>Confirmation &amp; reminder texts</b> to customers",
+   "<b>Trailer &amp; welding enquiries</b> in one form",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/ace-industries",
+  "domain": "aceindustriestas.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/ace-industries.pdf"
+}

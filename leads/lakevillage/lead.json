@@ -1,0 +1,236 @@
+{
+ "slug": "lakevillage",
+ "name": "Lake Village Auto Port",
+ "legal": "Lake Village Auto Port",
+ "title": "Lake Village Auto Port: car servicing in Wagga Wagga",
+ "desc": "Car servicing, repairs, safety inspections and rego in Wagga Wagga for the last 30 years. European and Japanese car specialists.",
+ "colors": {
+  "bg": "#f7f5f0",
+  "surface": "#ece7dc",
+  "ink": "#1d1912",
+  "muted": "#5a5245",
+  "band": "#f4e9c9",
+  "band_muted": "#5b4a26",
+  "accent": "#7d5a2e",
+  "action": "#6f4f27",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Exo:wght@600;700&family=Mulish:wght@400..700",
+ "font_display": "\"Exo\", \"Trebuchet MS\", sans-serif",
+ "font_text": "\"Mulish\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Lake Village Auto Port: Your safety is our concern\" width=\"184\" height=\"44\">",
+ "logo_h": 44,
+ "favicon": "img/logo.png",
+ "phone": "02 6931 0674",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we service",
+ "menu_card": [
+  "European and Japanese",
+  "All makes and models"
+ ],
+ "nav_alt": "A car's engine bay under the bonnet, ready for a service",
+ "kicker": "Rated 4.7 from 62 Google reviews",
+ "h1": "Mechanics in Wagga Wagga for 30 years",
+ "lead": "Servicing, repairs, safety inspections and rego for just about every car on the road. European and Japanese specialists on Copland Street.",
+ "hero_alt": "A mechanic's hands working in a car's engine bay",
+ "hero_pos": "45% 50%",
+ "float": [
+  "Mon to Fri",
+  "8am to 5pm",
+  "Saturdays by appointment"
+ ],
+ "svc_h2": "Everything your car needs, under one roof.",
+ "svc_p": "From a regular service to diagnostics and suspension, using quality parts and backed by our standard warranty.",
+ "services": [
+  [
+   "Regular servicing",
+   "Regular car services for all makes and models",
+   "All makes and models"
+  ],
+  [
+   "Mechanical repairs",
+   "Mechanical, transmission and car systems work",
+   "Mechanical and transmission"
+  ],
+  [
+   "Computer diagnostics",
+   "Warning lights and onboard systems checked",
+   "Warning lights"
+  ],
+  [
+   "Safety inspections and rego",
+   "Inspections and registration services",
+   "Inspections and rego"
+  ],
+  [
+   "Brakes and suspension",
+   "Checks, repairs and parts",
+   "Checks and repairs"
+  ],
+  [
+   "Wheel alignment",
+   "Alignment to keep tyres wearing evenly",
+   "Even tyre wear"
+  ]
+ ],
+ "svc_alt": "Gloved hands checking the oil in a car's engine",
+ "svc_pos": "60% 45%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">Any time, not just business hours.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Pick a day",
+   "Choose a weekday, or ask for a Saturday appointment."
+  ],
+  [
+   "wrench",
+   "Tell us what it needs",
+   "Make, model and the job: a service, rego inspection, a noise or a warning light."
+  ],
+  [
+   "message-square-text",
+   "Get a text to confirm",
+   "The workshop confirms by text, and you get a reminder the day before."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "62 people have reviewed Lake Village Auto Port on Google, with an average of <strong>4.7 stars</strong>.",
+ "form_h2": "Bookings straight to the workshop's phone.",
+ "form_p": "Pick a day and tell us what the car needs. It reaches the workshop as a text, and we confirm the time with you.",
+ "sms_aria": "A text on the workshop phone: a new booking for a regular service on Tuesday",
+ "sms": [
+  "Lake Village bookings",
+  "New booking: Tue, regular service",
+  "2016 Corolla, regular service and rego inspection. Dropping off at 8am."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0269310674\">02 6931 0674</a>"
+  ],
+  [
+   "Hours",
+   "Mon to Fri 8am to 5pm, Saturday by appointment"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday (by appointment)"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "job",
+   "label": "What does it need",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "We confirm every booking by text.",
+ "close_h2": "Book your next service at Lake Village",
+ "close_p": "Unit 2/95 Copland Street, Wagga Wagga. Mon to Fri, 8am to 5pm.",
+ "close_alt": "Hands fitting a precision tool to a car part",
+ "close_pos": "50% 50%",
+ "footer_lede": "Auto services in Wagga Wagga for the last 30 years.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Servicing</a>",
+    "<a href=\"#svc-3\">Inspections and rego</a>",
+    "<a href=\"#svc-2\">Diagnostics</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0269310674\">02 6931 0674</a>",
+    "Unit 2/95 Copland Street, Wagga Wagga"
+   ]
+  ]
+ ],
+ "domain": "lakevillageauto.com.au",
+ "pdf": {
+  "sub": "Thirty years and 62 Google reviews say people trust you with their cars. I mocked up a site that lets them book a service any time, not only when they can ring.",
+  "today": [
+   "There's no way to book online: the site asks people to call in business hours or send a general message.",
+   "Two different numbers: the header says 0427 010 511, every other page says 02 6931 0674.",
+   "None of your 62 Google reviews (4.7 stars) appear on the site."
+  ],
+  "new": [
+   "A booking form: the car, the day (Saturdays by appointment) and what it needs.",
+   "<b>You get a text the moment a booking comes in</b>, and the customer gets an instant confirmation.",
+   "A reminder text the day before, so fewer people forget their booking.",
+   "One phone number everywhere, and your 4.7-star Google rating up front.",
+   "A page for each service, fast on phones and set up for Wagga Wagga searches."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Booking alerts</b> to your phone",
+   "<b>Confirmation and reminder texts</b> to customers",
+   "<b>Your Google rating</b> on the site",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/lake-village-auto",
+  "domain": "lakevillageauto.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/lake-village-auto.pdf"
+}
