@@ -1,0 +1,242 @@
+{
+ "slug": "bellevue",
+ "name": "Bellevue Dry Cleaners",
+ "legal": "Bellevue Dry Cleaners, Highton",
+ "title": "Bellevue Dry Cleaners: dry cleaning in Highton, Geelong",
+ "desc": "Family-owned dry cleaner in Highton, Geelong, for over 50 years. Wedding gowns, suits, school wear, doonas and alterations, all cleaned on site.",
+ "colors": {
+  "bg": "#f7f5f1",
+  "surface": "#ece7de",
+  "ink": "#1b1a18",
+  "muted": "#5c5750",
+  "band": "#eee8de",
+  "band_muted": "#5a5046",
+  "accent": "#86663a",
+  "action": "#1b1a18",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Abril+Fatface&family=Playfair+Display:wght@600;700&family=Mulish:wght@400;600;700",
+ "font_display": "\"Playfair Display\", Georgia, serif",
+ "font_text": "\"Mulish\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<span class=\"bv-logo\"><span class=\"bv-logo__box\">Bellevue Dry Cleaners</span><span class=\"bv-logo__tag\">Boutique Garment Care</span></span>",
+ "logo_h": 44,
+ "favicon": "img/fav.png",
+ "phone": "(03) 5243 0101",
+ "action": "Request a drop-off",
+ "form_id": "dropoff",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Drop-offs",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we clean",
+ "menu_card": [
+  "Boutique garment care",
+  "Cleaned on site in Highton"
+ ],
+ "nav_alt": "Wedding gowns on wooden hangers in the shop",
+ "kicker": "Rated 5.0 from 123 Google reviews",
+ "h1": "Dry cleaning in Highton, for over 50 years",
+ "lead": "Family-owned, and everything is cleaned here on site. Wedding gowns, suits, school wear, doonas and everyday shirts, plus alterations and shoe repairs. Tell us what's coming in and we'll be ready.",
+ "hero_alt": "A rail of cleaned wedding gowns on wooden hangers",
+ "hero_pos": "50% 50%",
+ "float": [
+  "Family-owned",
+  "50+ years",
+  "Shop 11, Bellevue Arcade, Highton"
+ ],
+ "svc_h2": "Everyday clothes through to treasured ones.",
+ "svc_p": "Every garment is cleaned here in Highton with modern equipment. Nothing is sent away, and if anything isn't right, we'll fix it.",
+ "services": [
+  [
+   "Wedding gowns",
+   "Cleaning, preservation and pre-wedding pressing",
+   "Cleaned and preserved"
+  ],
+  [
+   "Suits and business shirts",
+   "Cleaned and pressed, ready to wear",
+   "Cleaned and pressed"
+  ],
+  [
+   "School wear",
+   "Blazers and uniforms",
+   "Blazers and uniforms"
+  ],
+  [
+   "Doonas, blankets and curtains",
+   "The big things that won't fit your machine",
+   "The big things"
+  ],
+  [
+   "Alterations and shoe repairs",
+   "Hems and fixes, plus our new shoe repair service",
+   "Alterations and shoes"
+  ],
+  [
+   "Wash, fold and ironing",
+   "Everyday laundry, done for you",
+   "Wash and fold"
+  ]
+ ],
+ "svc_alt": "A lace wedding gown hanging in front of a gilded mirror",
+ "svc_pos": "50% 40%",
+ "steps_h2": "Drop-offs in 3 steps. <span class=\"muted\">No need to call ahead.</span>",
+ "steps": [
+  [
+   "camera",
+   "Tell us what's coming in",
+   "Choose the items and a day, and add a photo of any stain, or of a wedding gown."
+  ],
+  [
+   "message-square-text",
+   "We're ready for you",
+   "The shop gets a text with your request, and you get a confirmation straight back."
+  ],
+  [
+   "bell-ring",
+   "Get a text when it's ready",
+   "We text you when it's cleaned and pressed, ready to collect from the shop."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "123 people have reviewed Bellevue Dry Cleaners on Google, with an average of <strong>5.0 stars</strong>. Three Best Rated lists us as Geelong's number one dry cleaner.",
+ "form_h2": "Let us know what's coming.",
+ "form_p": "Tell us what's coming in and when. Your request reaches the shop as a text, and you get a confirmation straight back.",
+ "sms_aria": "A text at the shop: a new drop-off request for a wedding gown on Thursday",
+ "sms": [
+  "Drop-off requests",
+  "New drop-off: wedding gown, Thursday",
+  "Lace and tulle, mark on the hem. Photo attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0352430101\">(03) 5243 0101</a>"
+  ],
+  [
+   "Shop",
+   "Shop 11, Bellevue Arcade, Highton"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "items",
+   "label": "What's coming in",
+   "type": "select",
+   "options": [
+    "Wedding gown",
+    "Suits and shirts",
+    "School wear",
+    "Doonas and blankets",
+    "Alterations",
+    "A mix"
+   ],
+   "err": "Choose what's coming in."
+  },
+  {
+   "id": "day",
+   "label": "Day you'll drop in",
+   "err": "Write a day that suits."
+  },
+  {
+   "id": "photos",
+   "label": "Photos (optional)",
+   "type": "file"
+  },
+  {
+   "id": "notes",
+   "label": "Stains, fabric or anything we should know",
+   "type": "textarea",
+   "err": "Add a short note."
+  }
+ ],
+ "form_note": "We confirm every request by text.",
+ "close_h2": "Visit us in Bellevue Arcade",
+ "close_p": "Shop 11, Bellevue Arcade, Highton. Family-owned, for over 50 years.",
+ "close_alt": "The Bellevue Dry Cleaners shopfront in Bellevue Arcade",
+ "close_pos": "50% 50%",
+ "footer_lede": "Boutique garment care in Highton, Geelong.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Wedding gowns</a>",
+    "<a href=\"#svc-1\">Suits and shirts</a>",
+    "<a href=\"#svc-4\">Alterations</a>"
+   ]
+  ],
+  [
+   "Drop-offs",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#dropoff\">Request a drop-off</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0352430101\">(03) 5243 0101</a>",
+    "Shop 11, Bellevue Arcade, Highton"
+   ]
+  ]
+ ],
+ "domain": "bellevuedrycleaners.com.au",
+ "extra_css": ".bv-logo{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--ink);line-height:1}.bv-logo__box{font-family:'Abril Fatface',Georgia,serif;font-size:19px;letter-spacing:.01em;border:1.5px solid currentColor;padding:6px 10px 5px;white-space:nowrap}.bv-logo__tag{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:11px;letter-spacing:.06em}@media (max-width:420px){.bv-logo__box{font-size:16px;padding:5px 8px 4px}.bv-logo__tag{font-size:10px}}",
+ "pdf": {
+  "sub": "Fifty years of care and a 5-star Google rating are a great story. I mocked up a site that shows it off and lets customers arrange a drop-off online.",
+  "today": [
+   "It says you're the top-rated independent dry cleaner in Greater Geelong, but doesn't show your Google rating or a single review.",
+   "I couldn't find a price list, so people have to call or email to ask what a suit or a gown costs.",
+   "Online, there's just a general contact form, with nothing that asks what's coming in or when."
+  ],
+  "new": [
+   "Your 5.0 Google rating and 50+ years up front.",
+   "<b>Drop-off requests online</b>: customers say what's coming in and when, add a photo, and the shop gets a text.",
+   "A confirmation text to the customer, and a \"ready to collect\" text when it's done.",
+   "A clear price list, and a page for wedding gown cleaning and preservation.",
+   "Your shopfront's black-and-white boutique look, fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online drop-off requests</b> with text alerts",
+   "<b>Confirmation and ready texts</b> to customers",
+   "<b>Price list</b> and wedding gown page",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/bellevue-dry-cleaners",
+  "domain": "bellevuedrycleaners.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/bellevue-dry-cleaners.pdf"
+}

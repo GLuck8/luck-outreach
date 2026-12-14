@@ -1,0 +1,251 @@
+{
+ "slug": "ceylon",
+ "name": "Cafe & Ceylon Cuisine",
+ "legal": "Cafe & Ceylon Cuisine Pty Ltd",
+ "title": "Cafe & Ceylon Cuisine: Sri Lankan food in Launceston",
+ "desc": "Hoppers, string hoppers, kottu and rice and curry at 93 Tasman Highway, Waverley. Order online for pickup, or book a table.",
+ "colors": {
+  "bg": "#fbf7f1",
+  "surface": "#f3eadd",
+  "ink": "#221a15",
+  "muted": "#5f5349",
+  "band": "#fbe4cb",
+  "band_muted": "#6b4a2f",
+  "accent": "#c0501a",
+  "action": "#a8420f",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;500;600",
+ "font_display": "\"Fraunces\", Georgia, serif",
+ "font_text": "\"Figtree\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Cafe & Ceylon Cuisine\" width=\"157\" height=\"48\">",
+ "logo_h": 48,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "(03) 6339 1559",
+ "action": "Order for pickup",
+ "form_id": "order",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Menu",
+   "services"
+  ],
+  [
+   "How it works",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Find us",
+   "contact"
+  ]
+ ],
+ "menu_label": "Our menu",
+ "menu_card": [
+  "Fish cutlets",
+  "A starter, 4 pieces"
+ ],
+ "nav_alt": "A tray of golden fish cutlets",
+ "kicker": "Rated 4.9 from 175 Google reviews",
+ "h1": "Hoppers, kottu and curry in Waverley",
+ "lead": "Egg hoppers, string hoppers, kottu and rice and curry at 93 Tasman Highway. Order online and pick it up hot, or eat in, inside or outdoors.",
+ "hero_alt": "Fried rice topped with a fried egg and chilli flakes",
+ "hero_pos": "50% 40%",
+ "float": [
+  "Pickup",
+  "Tue to Sun",
+  "93 Tasman Highway, Waverley"
+ ],
+ "svc_h2": "A taste of Sri Lanka on the Tasman Highway.",
+ "svc_p": "Sri Lankan favourites, plus Indian dishes like butter chicken and biriyani. Eat in, take away, or order ahead for pickup.",
+ "services": [
+  [
+   "Hoppers",
+   "Plain, egg or cheese, or a hopper meal with curry",
+   "Plain, egg, cheese"
+  ],
+  [
+   "String hoppers",
+   "With dhal, coconut sambal and your choice of curry",
+   "With curries"
+  ],
+  [
+   "Kottu",
+   "Chicken, lamb, seafood, egg or vegetable",
+   "Chicken, lamb, seafood"
+  ],
+  [
+   "Rice and curry",
+   "Three vegetable curries with chicken, lamb, fish or veg",
+   "Three veg curries"
+  ],
+  [
+   "Fried rice and biriyani",
+   "Devilled chicken, seafood, mixed, and nasi goreng",
+   "Biriyani, nasi goreng"
+  ],
+  [
+   "Short eats and desserts",
+   "Fish cutlets, patties, watalappan and falooda",
+   "Cutlets, watalappan"
+  ]
+ ],
+ "svc_alt": "Devilled seafood with capsicum and onion in a serving tray",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Order ahead in 3 steps. <span class=\"muted\">No waiting on the phone.</span>",
+ "steps": [
+  [
+   "shopping-bag",
+   "Pick your dishes",
+   "Choose from the full menu online, then pick a time to collect."
+  ],
+  [
+   "bell-ring",
+   "The kitchen gets a text",
+   "Your order lands as a text at the restaurant, and you get a confirmation straight back."
+  ],
+  [
+   "utensils",
+   "Pick it up hot",
+   "Collect it at 93 Tasman Highway, ready when you walk in."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "175 people have reviewed Cafe & Ceylon Cuisine on Google, with an average of <strong>4.9 stars</strong>.",
+ "quotes": [
+  [
+   "Fantastic little hot spot, a wonderful introduction to Sri Lankan cuisine.",
+   "Michael Preddy",
+   "Customer review"
+  ],
+  [
+   "Small place with lots of flavour! It's the first Sri Lankan food we've had in Tasmania and we really enjoyed it.",
+   "Jennifer H",
+   "Customer review"
+  ],
+  [
+   "A delightful, cheery but rustic Sri Lankan restaurant. The food was amazing.",
+   "Tahra Rosengren",
+   "Customer review"
+  ]
+ ],
+ "form_h2": "Order for pickup.",
+ "form_p": "Tell us what you'd like and when you'll be in. Your order reaches the kitchen as a text, and you get a confirmation straight back.",
+ "sms_aria": "A text at the restaurant: a new pickup order for 6:15pm",
+ "sms": [
+  "Pickup orders",
+  "New order: pickup 6:15pm",
+  "Fish cutlets, 1 chicken kottu and 2 egg hoppers. For Sam."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0363391559\">(03) 6339 1559</a>"
+  ],
+  [
+   "Find us",
+   "93 Tasman Highway, Waverley TAS 7250"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "time",
+   "label": "Pickup time",
+   "type": "select",
+   "options": [
+    "As soon as it's ready",
+    "In 30 minutes",
+    "In an hour",
+    "Later tonight"
+   ],
+   "err": "Choose a pickup time."
+  },
+  {
+   "id": "dishes",
+   "label": "Your order",
+   "type": "textarea",
+   "err": "Write what you'd like."
+  }
+ ],
+ "form_note": "Every order is confirmed by text. Pickups Tuesday to Sunday.",
+ "close_h2": "Eat in, or order ahead",
+ "close_p": "93 Tasman Highway, Waverley. Open Tuesday to Sunday, closed Monday.",
+ "close_alt": "The outdoor dining area at night under festoon lights, with the Cafe & Ceylon Cuisine sign",
+ "close_pos": "50% 86%",
+ "footer_lede": "Sri Lankan food in Waverley, Launceston.",
+ "footer": [
+  [
+   "Menu",
+   [
+    "<a href=\"#svc-0\">Hoppers</a>",
+    "<a href=\"#svc-2\">Kottu</a>",
+    "<a href=\"#svc-3\">Rice and curry</a>"
+   ]
+  ],
+  [
+   "Order",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#order\">Order for pickup</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0363391559\">(03) 6339 1559</a>",
+    "93 Tasman Highway, Waverley"
+   ]
+  ]
+ ],
+ "domain": "ceyloncuisinecafe.com",
+ "pdf": {
+  "sub": "175 Google reviews average 4.9 stars. I mocked up a site that does your food justice and takes pickup orders while you cook.",
+  "today": [
+   "Template text the builder left in still shows: 'Top Stories', 'Submit a story', 'Contact GoodNews'.",
+   "Rice dishes all say 'Available 4.5', and prices clash with your menu page ($23 vs $18 for Chicken Biriyani).",
+   "No online ordering or bookings, and two pages give different opening hours."
+  ],
+  "new": [
+   "Your full menu as real text, with one set of prices Google can read.",
+   "<b>Pickup orders online</b>, with a text to the kitchen for each one and a confirmation to the customer.",
+   "A booking form for tables and functions, straight to your inbox.",
+   "Your 4.9-star Google rating and your customers' own words.",
+   "Your mask logo and colours, your own food photos, and fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online pickup ordering</b> with text alerts",
+   "<b>Menu, prices and hours</b> in one place",
+   "<b>Table and function</b> booking form",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/ceylon-cuisine",
+  "domain": "ceyloncuisinecafe.com"
+ },
+ "concept_url": "https://luckstudio.au/concepts/ceylon-cuisine.pdf"
+}

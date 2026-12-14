@@ -1,0 +1,257 @@
+{
+ "slug": "jemex",
+ "name": "Jemex Cleaning Services",
+ "legal": "Jemex Cleaning Services",
+ "title": "Jemex Cleaning Services: window cleaning in Bunbury",
+ "desc": "Window, gutter, pressure and floor cleaning for homes and businesses across Bunbury and the South West since 2004. Fully insured.",
+ "colors": {
+  "bg": "#f6f7f4",
+  "surface": "#e9eee9",
+  "ink": "#16241b",
+  "muted": "#55625a",
+  "band": "#ddeee2",
+  "band_muted": "#3d5446",
+  "accent": "#067a39",
+  "action": "#067a39",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Raleway:wght@400..800",
+ "font_display": "\"Raleway\", system-ui, sans-serif",
+ "font_text": "\"Raleway\", system-ui, sans-serif",
+ "display_weight": 800,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Jemex Cleaning Services\" width=\"133\" height=\"50\">",
+ "logo_h": 50,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "0413 993 754",
+ "action": "Get a quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Contact",
+   "quote"
+  ]
+ ],
+ "menu_label": "Cleaning",
+ "menu_card": [
+  "Quotes from photos",
+  "Send pictures of the job"
+ ],
+ "nav_alt": "Clean white French doors and windows on a verandah",
+ "kicker": "Rated 5.0 from 32 Google reviews",
+ "h1": "Window cleaning in Bunbury since 2004",
+ "lead": "Window, gutter, pressure and floor cleaning for homes and businesses across Bunbury, Eaton, Australind, Dalyellup and the South West. Fully insured, with pure-water cleaning for high glass.",
+ "hero_alt": "A shopfront's glass mid-clean, with a cleaning-in-progress sign, safety cones and a squeegee pole",
+ "hero_pos": "4% 50%",
+ "float": [
+  "Fully insured",
+  "EWP certified",
+  "Founded by Jan Castellari in 2004"
+ ],
+ "svc_h2": "Inside, outside and up high.",
+ "svc_p": "Homes, schools, wineries, car yards, offices, restaurants and service stations across the South West.",
+ "services": [
+  [
+   "Window cleaning",
+   "Homes, shops and offices, with frames, fly-screens and cobwebs done too",
+   "Frames and screens included"
+  ],
+  [
+   "High glass and multi-storey",
+   "Water fed poles and pure water for a spot-free finish",
+   "Pure water, spot-free"
+  ],
+  [
+   "Pressure cleaning",
+   "4000 PSI washdowns for driveways, car parks, patios and walls up to two storeys",
+   "Up to 2 storeys"
+  ],
+  [
+   "Gutter cleaning",
+   "Single-storey homes, gutters jet-washed and downpipes flushed, from $130 for a 3x1",
+   "From $130 for a 3x1"
+  ],
+  [
+   "Tile and floor cleaning",
+   "Machine-scrubbed tiles and grout for bathrooms, kitchens and outdoor areas",
+   "Tiles and grout"
+  ]
+ ],
+ "svc_alt": "A three-storey office building with green-tinted glass under a clear blue sky",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with a few photos.</span>",
+ "steps": [
+  [
+   "camera",
+   "Snap the job",
+   "Take a few photos of the windows, gutters or driveway and add them to the quote form."
+  ],
+  [
+   "message-square-text",
+   "Jan gets a text",
+   "Your request lands on Jan's phone straight away, photos and all, and you get an instant reply."
+  ],
+  [
+   "sparkles",
+   "Get your price",
+   "Jan looks over your photos, sends back a price and books in a time that suits you."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "32 people have reviewed Jemex Cleaning Services on Google, and the average sits at <strong>5.0 stars</strong>. A few of the things they say:",
+ "quotes": [
+  [
+   "Outstanding service on all levels... my windows and screens are spotless.",
+   "Leonie C.",
+   "Google review"
+  ],
+  [
+   "Jan did a great job on the gutters of our recently purchased property... I would not hesitate to recommend Jan.",
+   "Kayelene F.",
+   "Google review"
+  ],
+  [
+   "Great communication, attention to detail and before and after photos sent at the completion of work.",
+   "Shannon M.",
+   "Google review"
+  ]
+ ],
+ "form_h2": "Quote requests, straight to Jan's phone.",
+ "form_p": "Add a few photos and a line about the job. It reaches Jan as a text, and you get an instant reply.",
+ "sms_aria": "A text on Jan's phone: a new quote request from Eaton with a photo of the gutters",
+ "sms": [
+  "Jemex quotes",
+  "New quote request, Eaton",
+  "Gutter clean, single storey 3x2 home. 3 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Call or text",
+   "<a class=\"link\" href=\"tel:0413993754\">0413 993 754</a>"
+  ],
+  [
+   "Email",
+   "<a class=\"link\" href=\"mailto:jemexcleaning@hotmail.com\">jemexcleaning@hotmail.com</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name Jan should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile Jan can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "service",
+   "label": "What needs cleaning",
+   "type": "select",
+   "err": "Choose the closest match.",
+   "options": [
+    "Windows",
+    "Gutters",
+    "Pressure cleaning",
+    "Tiles and floors",
+    "Something else"
+   ]
+  },
+  {
+   "id": "job",
+   "label": "A few words about the job",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "Jan replies by text with a quote.",
+ "close_h2": "Book Jan for your next clean",
+ "close_p": "Bunbury, Eaton, Australind, Dalyellup, Donnybrook, Capel, Harvey and the South West.",
+ "close_alt": "Clean blue-tinted glass along a two-storey building",
+ "close_pos": "50% 55%",
+ "footer_lede": "Window, pressure and gutter cleaning across Bunbury and the South West since 2004.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Windows</a>",
+    "<a href=\"#svc-2\">Pressure cleaning</a>",
+    "<a href=\"#svc-3\">Gutters</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">What customers say</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0413993754\">0413 993 754</a>",
+    "Bunbury, WA"
+   ]
+  ]
+ ],
+ "domain": "jemexcleaningservices.com",
+ "pdf": {
+  "sub": "Jan, your customers already send photos to get a quote. I mocked up a site that turns that into one simple form, and shows off your 32 five-star reviews.",
+  "today": [
+   "There's no quote form: customers have to email photos to your Hotmail address or text you.",
+   "The “Press to text” buttons start a phone call, not a text message.",
+   "None of your 32 five-star Google reviews appear on the site, and the homepage opens with “Welcome to our web page”."
+  ],
+  "new": [
+   "A photo quote form on every page, for windows, gutters, pressure cleaning or floors.",
+   "<b>You get a text the moment a request comes in</b>, photos included, and the customer gets an instant reply.",
+   "Your 5.0 rating and real customer reviews on the homepage.",
+   "Your services and gutter price guide laid out clearly, with pure-water and high-glass work up front.",
+   "Fast on phones, and set up to be found on Google in Bunbury, Eaton, Australind and Dalyellup."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Photo quote form</b> on every page",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Auto-reply</b> to every customer",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/jemex-cleaning",
+  "domain": "jemexcleaningservices.com"
+ },
+ "concept_url": "https://luckstudio.au/concepts/jemex-cleaning.pdf"
+}

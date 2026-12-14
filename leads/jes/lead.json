@@ -1,0 +1,250 @@
+{
+ "slug": "jes",
+ "name": "JES Motorsports & Mechanical",
+ "legal": "JES Motorsports & Mechanical",
+ "title": "JES Motorsports: mechanic and ECU tuning in Gympie",
+ "desc": "Mechanical repairs, diagnostics, suspension, custom fabrication and Stage 1 and 2 ECU remaps for Toyota 4WDs in Gympie, QLD.",
+ "colors": {
+  "bg": "#f6f7f9",
+  "surface": "#eceff3",
+  "ink": "#111827",
+  "muted": "#4b5563",
+  "band": "#e4f1fb",
+  "band_muted": "#24476b",
+  "accent": "#2a63a8",
+  "action": "#2c4596",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600",
+ "font_display": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Barlow\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"JES Motorsport &amp; Mechanical\" width=\"145\" height=\"44\">",
+ "logo_h": 44,
+ "favicon": "img/fav.png",
+ "phone": "0418 757 479",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What the workshop does",
+ "menu_card": [
+  "ECU remaps",
+  "Stage 1 and 2 for Toyota 4WDs"
+ ],
+ "nav_alt": "The intercooler and aftermarket air intake in a Landcruiser engine bay",
+ "kicker": "Rated 4.7 from 113 Google reviews",
+ "h1": "Mechanical and ECU tuning in Gympie",
+ "lead": "Engine repairs, diagnostics, suspension and custom fabrication, plus Stage 1 and 2 remaps for Landcruisers and Hiluxes. Book online any time and we'll confirm by text.",
+ "hero_alt": "A Landcruiser engine bay with a top-mount intercooler and an aftermarket air intake",
+ "hero_pos": "50% 55%",
+ "float": [
+  "Mon to Fri",
+  "8am to 6pm",
+  "Stage 1 and 2 Toyota remaps"
+ ],
+ "svc_h2": "Repairs, tuning and fab work under one roof.",
+ "svc_p": "From a diagnostic test to a full remap or custom fabrication, with prices on the page.",
+ "services": [
+  [
+   "Mechanical repairs",
+   "Engine repairs and general mechanical work",
+   "Engine and general"
+  ],
+  [
+   "Diagnostics",
+   "Diagnostic test, from $85",
+   "From $85"
+  ],
+  [
+   "ECU remapping and calibration",
+   "Tuning for power, economy and throttle response, from $1,000",
+   "From $1,000"
+  ],
+  [
+   "Toyota remaps",
+   "Landcruiser 200, Prado, 79 Series and Hilux N70, Stage 1 and 2",
+   "$1,100 to $1,300"
+  ],
+  [
+   "Suspension",
+   "Suspension work and handling upgrades",
+   "Work and upgrades"
+  ],
+  [
+   "Custom fabrication",
+   "Custom automotive fabrication, from $140 an hour",
+   "From $140/hr"
+  ]
+ ],
+ "svc_alt": "Rows of spanners hanging on a blue workshop wall",
+ "svc_pos": "50% 40%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">Even when the workshop's flat out.</span>",
+ "steps": [
+  [
+   "car",
+   "Tell us about the vehicle",
+   "Make, model and what it needs: a service, a diagnostic, a remap or fab work."
+  ],
+  [
+   "calendar-days",
+   "Pick a weekday",
+   "Monday to Friday, 8am to 6pm, at the Gympie workshop."
+  ],
+  [
+   "smartphone",
+   "Get a text to confirm",
+   "The workshop confirms the time by text, and texts again when it's ready."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "113 people have reviewed JES Motorsports &amp; Mechanical on Google, with an average of <strong>4.7 stars</strong>.",
+ "form_h2": "Bookings straight to the workshop phone.",
+ "form_p": "Tell us about the vehicle and pick a weekday. It arrives as a text, and the workshop confirms the time with you.",
+ "sms_aria": "A text on the workshop phone: a new booking for a Stage 1 remap on a 79 Series on Tuesday",
+ "sms": [
+  "JES bookings",
+  "New booking: Tue, Stage 1 remap",
+  "2019 Landcruiser 79 Series. Wants better throttle response for towing."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0418757479\">0418 757 479</a>"
+  ],
+  [
+   "Hours",
+   "Monday to Friday, 8am to 6pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "job",
+   "label": "What's it for",
+   "type": "select",
+   "options": [
+    "Service or repair",
+    "Diagnostic test",
+    "ECU remap",
+    "Suspension",
+    "Custom fabrication"
+   ],
+   "err": "Choose the type of job."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "details",
+   "label": "Anything we should know",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "Every booking is confirmed by text.",
+ "close_h2": "Book your next job with JES",
+ "close_p": "Gympie, QLD. Open Monday to Friday, 8am to 6pm.",
+ "close_alt": "Screwdrivers hanging on a red rack on a workshop wall",
+ "close_pos": "50% 50%",
+ "footer_lede": "Mechanical repairs, ECU tuning and custom fabrication in Gympie.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Repairs</a>",
+    "<a href=\"#svc-2\">ECU remapping</a>",
+    "<a href=\"#svc-5\">Fabrication</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0418757479\">0418 757 479</a>",
+    "<a href=\"mailto:Jesmotorsportsmechanical@gmail.com\">Email us</a>",
+    "Gympie QLD 4570"
+   ]
+  ]
+ ],
+ "credits": "Workshop stand-in photos: credits",
+ "domain": "your-own-domain.com.au",
+ "pdf": {
+  "sub": "You've got 113 Google reviews and a following for your Toyota remaps, but the website is still a free Wix page with a Wix ad across the top. Here's an idea for a site that books work in for you.",
+  "today": [
+   "It's on a free wixsite.com address, with a Wix ad across the top.",
+   "The Get a Quote section still shows Wix's sample text, and there's no way to book a service.",
+   "Your number isn't tap-to-call, and none of your Google reviews are on the site."
+  ],
+  "new": [
+   "Your own domain name, no Wix ad, and your number one tap away.",
+   "A booking form: the vehicle, the job (service, remap or fab work) and a weekday.",
+   "<b>You get a text the moment a booking comes in</b>, and the customer gets an instant reply.",
+   "Your 4.7-star Google rating up front, with your remap prices on the page.",
+   "Fast on phones and set up for local Google searches around Gympie."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Booking alerts</b> to your phone",
+   "<b>Confirmation texts</b> to customers",
+   "<b>Help moving</b> to your own domain",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/jes-motorsports",
+  "domain": "your-own-domain.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/jes-motorsports.pdf"
+}

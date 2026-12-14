@@ -1,0 +1,248 @@
+{
+ "slug": "cabra",
+ "name": "Cabra Street Food & Burgers",
+ "legal": "Cabra Street Food & Burgers, Dubbo",
+ "title": "Cabra Street Food: burgers and loaded fries in Dubbo",
+ "desc": "Burgers, signature loaded fries, nachos and hot dogs from the Cabra food van at 154 Whylandra Street, Dubbo. Halal food available. Thu to Sat, 5 to 9pm.",
+ "colors": {
+  "bg": "#fbf7f3",
+  "surface": "#f4ebe4",
+  "ink": "#1d1e20",
+  "muted": "#5f5550",
+  "band": "#fbe7df",
+  "band_muted": "#6a3b2e",
+  "accent": "#c63112",
+  "action": "#c63112",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600",
+ "font_display": "\"Playfair Display\", Georgia, serif",
+ "font_text": "\"Poppins\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Cabra Street Foods\" width=\"52\" height=\"52\">",
+ "logo_h": 52,
+ "favicon": "img/fav.png",
+ "phone": "0425 533 719",
+ "action": "Order ahead",
+ "form_id": "order",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Menu",
+   "services"
+  ],
+  [
+   "How it works",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Find us",
+   "contact"
+  ]
+ ],
+ "menu_label": "On the menu",
+ "menu_card": [
+  "Order ahead",
+  "Thursday to Saturday, 5pm to 9pm"
+ ],
+ "nav_alt": "A tray of loaded nachos",
+ "kicker": "Rated 4.9 from 69 Google reviews",
+ "h1": "Food van burgers in Dubbo, halal available",
+ "lead": "Gourmet beef and chicken burgers, signature loaded fries, nachos and extra loaded hot dogs, from our van at 154 Whylandra Street. Order ahead online and pick it up hot.",
+ "hero_alt": "The red Cabra Street Foods van on the grass at Whylandra Street, Dubbo",
+ "hero_pos": "45% 50%",
+ "float": [
+  "Thu to Sat",
+  "5pm to 9pm",
+  "154 Whylandra Street, Dubbo"
+ ],
+ "svc_h2": "Burgers, loaded fries and more.",
+ "svc_p": "Made with fresh ingredients and our Cabra special sauce. Halal food available.",
+ "services": [
+  [
+   "Cabra Beef Burger",
+   "Gourmet beef patty, lettuce, tomato and Cabra special sauce",
+   "Beef patty, special sauce"
+  ],
+  [
+   "Cabra Deluxe Burger",
+   "Gourmet beef patty, beef rashers, crispy onion ring and BBQ sauce",
+   "Rashers and onion ring"
+  ],
+  [
+   "Cabra Chicken Burger",
+   "Chicken patty, lettuce, tomato, mayo and hot chilli sauce",
+   "With hot chilli sauce"
+  ],
+  [
+   "Signature loaded fries",
+   "Cheese, grilled chicken, beef rashers, Cabra special sauce and BBQ sauce",
+   "Chicken, rashers, two sauces"
+  ],
+  [
+   "Nachos",
+   "Corn chips with beef bolognese, cheese, crushed avocado, sour cream and salsa",
+   "Bolognese and avocado"
+  ],
+  [
+   "Hot dogs",
+   "Classic, or extra loaded",
+   "Classic or extra loaded"
+  ]
+ ],
+ "svc_alt": "Signature loaded fries with sauce in a paper tray",
+ "svc_pos": "50% 55%",
+ "steps_h2": "Order ahead in 3 steps. <span class=\"muted\">No waiting on the phone.</span>",
+ "steps": [
+  [
+   "shopping-bag",
+   "Choose your food",
+   "Pick from the menu on your phone and choose a pickup time, Thursday to Saturday nights."
+  ],
+  [
+   "bell-ring",
+   "The van gets a text",
+   "Your order lands at the van straight away, and you get a confirmation back."
+  ],
+  [
+   "utensils",
+   "Pick it up hot",
+   "We text you when it's ready, so you can walk up and collect it."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "69 people have reviewed Cabra Street Food &amp; Burgers on Google, with an average of <strong>4.9 stars</strong>.",
+ "form_h2": "Order ahead for pickup.",
+ "form_p": "Tell us what you're after and when. The order reaches the van as a text, and you get a confirmation straight back.",
+ "sms_aria": "A text at the van: a new order for 6:30pm pickup",
+ "sms": [
+  "Cabra orders",
+  "New order: 6:30pm pickup",
+  "2 Cabra Deluxe Burgers and 1 signature loaded fries."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0425533719\">0425 533 719</a>"
+  ],
+  [
+   "Hours",
+   "Thursday to Saturday, 5pm to 9pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "day",
+   "label": "Pickup day",
+   "type": "select",
+   "options": [
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "time",
+   "label": "Pickup time",
+   "type": "select",
+   "options": [
+    "5:00pm",
+    "5:30pm",
+    "6:00pm",
+    "6:30pm",
+    "7:00pm",
+    "7:30pm",
+    "8:00pm",
+    "8:30pm"
+   ],
+   "err": "Choose a time."
+  },
+  {
+   "id": "order",
+   "label": "Your order",
+   "type": "textarea",
+   "err": "Tell us what you'd like."
+  }
+ ],
+ "form_note": "We text you when your order is ready to collect.",
+ "close_h2": "Burgers tonight?",
+ "close_p": "Find the van at 154 Whylandra Street, Dubbo. Thursday to Saturday, 5pm to 9pm.",
+ "close_alt": "A Cabra chicken burger with melted cheese",
+ "close_pos": "50% 68%",
+ "footer_lede": "Burgers, loaded fries, nachos and hot dogs from our food van in Dubbo. Halal food available.",
+ "footer": [
+  [
+   "Menu",
+   [
+    "<a href=\"#svc-0\">Burgers</a>",
+    "<a href=\"#svc-3\">Loaded fries</a>",
+    "<a href=\"#svc-4\">Nachos</a>"
+   ]
+  ],
+  [
+   "Order",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#order\">Order ahead</a>"
+   ]
+  ],
+  [
+   "Events",
+   [
+    "<a href=\"mailto:storeomg1@gmail.com\">Event catering</a>"
+   ]
+  ],
+  [
+   "Find us",
+   [
+    "<a href=\"tel:0425533719\">0425 533 719</a>",
+    "154 Whylandra Street, Dubbo NSW 2830"
+   ]
+  ]
+ ],
+ "domain": "csfood.com.au",
+ "pdf": {
+  "sub": "Your burgers have a 4.9-star following in Dubbo. I mocked up a site that takes orders while you're busy at the grill, and shows customers your real reviews.",
+  "today": [
+   "The \"Order Now\" and \"Order\" buttons only dial your mobile, so every order is a phone call.",
+   "Your homepage reviews are template text the builder left in (\"John Doe\"), and your Google rating isn't shown.",
+   "The social icons go to Facebook's and Instagram's home pages, not yours."
+  ],
+  "new": [
+   "<b>Order ahead online</b> for pickup: each order lands at the van as a text, and the customer gets a confirmation.",
+   "A \"ready to collect\" text when you mark an order done.",
+   "Your menu, hours and location, easy to read on a phone.",
+   "Your real 4.9-star Google rating up front.",
+   "Your red and black brand and your own food photos."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online ordering</b> for pickup, with text alerts",
+   "<b>\"Ready\" texts</b> to customers",
+   "<b>Menu, hours</b> and Google rating",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/cabra-street-food",
+  "domain": "csfood.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/cabra-street-food.pdf"
+}
