@@ -1,0 +1,256 @@
+{
+ "slug": "affordable",
+ "name": "Affordable Towing",
+ "legal": "Affordable Towing, Mount Sheridan QLD",
+ "title": "Affordable Towing: towing and transport in Cairns",
+ "desc": "Family-owned towing in Cairns, 24/7. Accidents, breakdowns, caravans, boats, classic cars and machinery up to 5 tonnes, from Cooktown to Georgetown.",
+ "colors": {
+  "bg": "#f6f7f2",
+  "surface": "#e8eedd",
+  "ink": "#161a12",
+  "muted": "#525a47",
+  "band": "#e9f1da",
+  "band_muted": "#46532f",
+  "accent": "#3b7a1d",
+  "action": "#2d6a1b",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Luckiest+Guy&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600",
+ "font_display": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Barlow\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<span class=\"at-logo\">Affordable <span>Towing</span></span>",
+ "logo_h": 34,
+ "favicon": "img/fav.png",
+ "phone": "0412 235 518",
+ "action": "Get a tow quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we tow",
+ "menu_card": [
+  "Planned moves",
+  "Caravans, boats, machinery"
+ ],
+ "nav_alt": "A blue classic coupe on an Affordable Towing tilt tray under palm trees",
+ "kicker": "Rated 4.7 from 60 Google reviews",
+ "h1": "Towing in Cairns, 24/7, up to 5 tonnes",
+ "lead": "Family-owned and run by David and Vicki. Accidents and breakdowns any hour, plus caravans, boats, classic cars and machinery, from Cooktown to Georgetown.",
+ "hero_alt": "An Affordable Towing tilt tray carrying a red classic car",
+ "hero_pos": "50% 55%",
+ "float": [
+  "24 hours",
+  "7 days",
+  "5 m and 7 m tilt trays"
+ ],
+ "svc_h2": "Cars, caravans, boats and machines.",
+ "svc_p": "Emergency tows and planned transport around Cairns, on a 5 m tilt tray that carries up to 3 tonnes and a 7 m tray that carries up to 5.",
+ "services": [
+  [
+   "Accident towing",
+   "Any hour, and we deal directly with most major insurers",
+   "24/7, insurer friendly"
+  ],
+  [
+   "Breakdown towing",
+   "We come to you and get you somewhere safe",
+   "Any time, anywhere"
+  ],
+  [
+   "Caravans, boats and trailers",
+   "Caravans, camper trailers, boats, jet skis and horse floats",
+   "Vans, boats, floats"
+  ],
+  [
+   "Machinery",
+   "Bobcats, excavators, scissor lifts and farm gear",
+   "Up to 5 tonnes"
+  ],
+  [
+   "Classic cars and hot rods",
+   "Careful transport for cars that matter",
+   "Classics and hot rods"
+  ],
+  [
+   "Containers and removals",
+   "Containers, site sheds and unwanted vehicles",
+   "Containers, sheds, scrap"
+  ]
+ ],
+ "svc_alt": "A helicopter strapped onto an Affordable Towing tilt tray on grass",
+ "svc_pos": "50% 50%",
+ "steps_h2": "A price in 3 steps. <span class=\"muted\">No phone tag for planned moves.</span>",
+ "steps": [
+  [
+   "truck",
+   "Tell us what's moving",
+   "Car, caravan, boat or machine, and its size if you know it. Add a photo."
+  ],
+  [
+   "map-pin",
+   "Add pick-up and drop-off",
+   "Where it is, where it's going, and when it needs to be there."
+  ],
+  [
+   "message-square-text",
+   "Get a price by text",
+   "David gets your request as a text and replies with a price and a time."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "60 people have reviewed Affordable Towing on Google, with an average of <strong>4.7 stars</strong>. Two customers on Localsearch:",
+ "form_h2": "Tow quotes straight to David's phone.",
+ "form_p": "For planned moves: tell us what it is and where it's going. It reaches David as a text, and you get a reply straight back.",
+ "sms_aria": "A text on David's phone: a new quote request to move a vintage car, with a photo",
+ "sms": [
+  "Affordable quotes",
+  "New quote: vintage car, Edmonton to Port Douglas",
+  "Doesn't run, needs winching. Wanted next Friday. Photo attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0412235518\">0412 235 518</a>"
+  ],
+  [
+   "Hours",
+   "24 hours, 7 days"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name David should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile David can text."
+  },
+  {
+   "id": "what",
+   "label": "What needs moving",
+   "type": "select",
+   "options": [
+    "Car or ute",
+    "Caravan or camper trailer",
+    "Boat or jet ski",
+    "Machinery",
+    "Classic car",
+    "Container or site shed",
+    "Something else"
+   ],
+   "err": "Choose what needs moving."
+  },
+  {
+   "id": "from",
+   "label": "Pick-up suburb or town",
+   "err": "Write where it's being picked up."
+  },
+  {
+   "id": "to",
+   "label": "Drop-off suburb or town",
+   "err": "Write where it's going."
+  },
+  {
+   "id": "details",
+   "label": "When, and anything we should know",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "Accident or breakdown right now? Call 0412 235 518, any hour.",
+ "close_h2": "Planning a move? Get a price tonight.",
+ "close_p": "Family-owned towing across Cairns and the region, 24 hours a day.",
+ "close_alt": "A yellow hatchback on an Affordable Towing tilt tray beside rainforest",
+ "close_pos": "50% 60%",
+ "footer_lede": "Family-owned towing across Cairns and the region, 24/7.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Accident towing</a>",
+    "<a href=\"#svc-2\">Caravans and boats</a>",
+    "<a href=\"#svc-3\">Machinery</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0412235518\">0412 235 518</a>",
+    "<a href=\"mailto:dvmanly@aapt.net.au\">Email David</a>"
+   ]
+  ]
+ ],
+ "domain": "affordabletowing.com.au",
+ "extra_css": ".at-logo{font-family:'Luckiest Guy','Arial Black',sans-serif;font-size:24px;line-height:1;letter-spacing:.02em;color:#2d6a1b;white-space:nowrap;text-transform:uppercase}.at-logo span{color:var(--ink)}@media (max-width:420px){.at-logo{font-size:19px}}",
+ "pdf": {
+  "sub": "David, people planning a caravan, boat or machinery move usually shop around online first. I mocked up a site that lets them ask you for a price at any hour.",
+  "today": [
+   "Your homepage shows a Localsearch badge with 16 reviews, not your 60 Google reviews.",
+   "To ask for a price for a planned move, people have to ring or use a bare form on the contact page.",
+   "Your 5 m and 7 m trays, and what each can carry, are only on the Who We Are page."
+  ],
+  "new": [
+   "A quote form for planned moves: what, from, to, when, plus a photo.",
+   "<b>You get a text the moment a quote comes in</b>, and the customer gets an instant reply saying you'll be in touch.",
+   "Your own truck photos up front, with what each tray can carry.",
+   "Your 4.7-star Google rating where new customers see it first.",
+   "The 24/7 number still one tap away for accidents and breakdowns."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Fast on phones</b>, set up for Google",
+   "<b>Your own photos</b>, no stock images",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/affordable-towing",
+  "domain": "affordabletowing.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/affordable-towing.pdf",
+ "quotes": [
+  [
+   "The best Accident service loaded car and dropped me home thank you Affordable Towing",
+   "Sandra",
+   "Localsearch review"
+  ],
+  [
+   "always great service",
+   "Celestte Dawson",
+   "Localsearch review"
+  ]
+ ],
+ "quote_mark": "img/fav.png"
+}

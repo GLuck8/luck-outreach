@@ -1,0 +1,247 @@
+{
+ "slug": "browsbeauty",
+ "name": "Brows & Beauty Pro",
+ "legal": "Brows & Beauty Pro, Queanbeyan",
+ "title": "Brows & Beauty Pro: brows and lashes in Queanbeyan",
+ "desc": "Brow and lash studio on Crawford Street, Queanbeyan. Threading, tinting, henna, lamination, lash lifts and extensions, microblading and facials.",
+ "colors": {
+  "bg": "#faf7f8",
+  "surface": "#f1e9ed",
+  "ink": "#2a1822",
+  "muted": "#6a5661",
+  "band": "#f4e6ee",
+  "band_muted": "#6b4a5c",
+  "accent": "#a8336f",
+  "action": "#7b1952",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Brygada+1918:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600",
+ "font_display": "\"Brygada 1918\", Georgia, serif",
+ "font_text": "\"Jost\", system-ui, sans-serif",
+ "display_weight": 500,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Brows &amp; Beauty Pro\" width=\"129\" height=\"52\">",
+ "logo_h": 52,
+ "favicon": "img/fav.png",
+ "phone": "(02) 6182 1959",
+ "action": "Book online",
+ "form_id": "book",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Brows, lashes and skin",
+ "menu_card": [
+  "Brows & Beauty Pro",
+  "Opposite the newsagency, Crawford St"
+ ],
+ "nav_alt": "The Brows & Beauty Pro shopfront on Crawford Street",
+ "kicker": "Rated 4.9 from 261 Google reviews",
+ "h1": "Brows and lashes in Queanbeyan",
+ "lead": "Threading, tinting, henna and lamination, lash lifts and extensions, microblading and facials. Every service and price is up front, and you can book in a minute.",
+ "hero_alt": "The Brows & Beauty Pro reception desk with the salon's wreath logo",
+ "hero_pos": "50% 55%",
+ "float": [
+  "Mon to Sat",
+  "Opp. the newsagency",
+  "7/166 Crawford St, Queanbeyan"
+ ],
+ "svc_h2": "Brows, lashes and skin, priced up front.",
+ "svc_p": "Every service has its own page on the new site, with the price, how long it takes and a button to book it.",
+ "services": [
+  [
+   "Eyebrow threading",
+   "Precise shaping, from $27",
+   "Eyebrow $27"
+  ],
+  [
+   "Brow lamination",
+   "Fuller, sculpted brows, from $69",
+   "From $69"
+  ],
+  [
+   "Lash lift",
+   "$89, with a complimentary lash tint",
+   "$89"
+  ],
+  [
+   "Lash extensions",
+   "Classic, hybrid and volume, full sets from $149",
+   "From $149"
+  ],
+  [
+   "Microblading and ombre",
+   "$499, with a touch up at 6 weeks",
+   "$499"
+  ],
+  [
+   "Facials and peels",
+   "Peels from $99, Hydra facial $199",
+   "Peels from $99"
+  ]
+ ],
+ "svc_alt": "The treatment room with white workstations and mirrors",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Booking in 3 steps. <span class=\"muted\">Day or night.</span>",
+ "steps": [
+  [
+   "calendar-check",
+   "Pick a service and time",
+   "Choose from the full menu with prices, then a time that suits."
+  ],
+  [
+   "sparkles",
+   "The salon knows straight away",
+   "Brows & Beauty Pro gets a text with your booking, and you get a confirmation."
+  ],
+  [
+   "message-square-text",
+   "A reminder the day before",
+   "A text with your time and the address, with a link to change it."
+  ]
+ ],
+ "reviews_label": "Google reviews",
+ "statement": "261 people have reviewed Brows & Beauty Pro on Google, with an average of <strong>4.9 stars</strong>. On the new site, that rating sits right beside the booking button.",
+ "form_h2": "Book your appointment online.",
+ "form_p": "Pick a service and a time. The salon gets a text straight away, and you get a confirmation and a reminder the day before.",
+ "sms_aria": "A text reminder for a lash lift appointment at Brows & Beauty Pro",
+ "sms": [
+  "Brows & Beauty Pro",
+  "Reminder: lash lift tomorrow, 10:30am",
+  "7/166 Crawford St, opposite the newsagency. Reply R to reschedule."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0261821959\">(02) 6182 1959</a>"
+  ],
+  [
+   "Hours",
+   "Monday to Saturday, closed Sunday"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile for your confirmation text."
+  },
+  {
+   "id": "service",
+   "label": "Service",
+   "type": "select",
+   "options": [
+    "Eyebrow threading",
+    "Brow lamination",
+    "Brow tint or henna",
+    "Lash lift",
+    "Lash extensions or refill",
+    "Microblading or ombre",
+    "Facial or peel",
+    "Waxing"
+   ],
+   "err": "Choose a service."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "notes",
+   "label": "Anything we should know (optional)",
+   "type": "textarea"
+  }
+ ],
+ "form_note": "You get a confirmation by text, and a reminder the day before.",
+ "close_h2": "Book your brows or lashes",
+ "close_p": "7/166-168 Crawford Street, Queanbeyan, opposite the newsagency.",
+ "close_alt": "A soft makeup brush standing in a white pot by a window",
+ "close_pos": "50% 50%",
+ "footer_lede": "Brow, lash and beauty studio in Queanbeyan.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Threading</a>",
+    "<a href=\"#svc-2\">Lash lift</a>",
+    "<a href=\"#svc-3\">Lash extensions</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#book\">Book online</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0261821959\">(02) 6182 1959</a>",
+    "7/166-168 Crawford St, Queanbeyan"
+   ]
+  ]
+ ],
+ "credits": "Stand-in photograph via Openverse",
+ "domain": "browsandbeautypro.com",
+ "pdf": {
+  "sub": "261 Google reviews at 4.9 stars is a great reputation. I mocked up a site that shows it, lists your real prices and takes bookings that confirm by text.",
+  "today": [
+   "A stock hero photo under the line \"provides you wide range of services\".",
+   "The booking page lists four services, each \"0.00$\". Real prices are in a PDF.",
+   "No Google rating, Facebook icons go to facebook.com, and the address says \"NSQ 2620\"."
+  ],
+  "new": [
+   "Your 4.9 rating from 261 Google reviews up front, beside the booking button.",
+   "<b>Online booking for every service</b>, with real prices, that texts the salon straight away.",
+   "A confirmation text to the client, and a reminder the day before.",
+   "A page for each service, from threading to microblading and facials.",
+   "Your plum wordmark and soft salon look, fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online booking</b> with text alerts to the salon",
+   "<b>Confirmation and reminder texts</b> to clients",
+   "<b>Service pages</b> with your real prices",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/brows-beauty-pro",
+  "domain": "browsandbeautypro.com"
+ },
+ "concept_url": "https://luckstudio.au/concepts/brows-beauty-pro.pdf"
+}

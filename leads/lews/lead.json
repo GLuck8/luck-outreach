@@ -1,0 +1,249 @@
+{
+ "slug": "lews",
+ "name": "Lew's Auto Repairs",
+ "legal": "Lew's Auto Repairs, Bunbury",
+ "title": "Lew's Auto Repairs: mechanic in Bunbury, WA",
+ "desc": "Family owned mechanic in Bunbury since 1990. Repairs, log book servicing, safety checks, gas conversions, and Ford restorations and custom work.",
+ "colors": {
+  "bg": "#f6f6f3",
+  "surface": "#eaecef",
+  "ink": "#111418",
+  "muted": "#545a63",
+  "band": "#e7edf6",
+  "band_muted": "#3d4a5e",
+  "accent": "#0e3b80",
+  "action": "#0e3b80",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700",
+ "font_display": "\"Oswald\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Source Sans 3\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<span class=\"lw-logo\"><span class=\"lw-logo__mark\">L</span><span class=\"lw-logo__word\">Lew's Auto<small>Repairs · Bunbury</small></span></span>",
+ "logo_h": 40,
+ "favicon": "img/fav.png",
+ "phone": "08 9721 9488",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we work on",
+ "menu_card": [
+  "Older Fords a speciality",
+  "Restorations and custom work"
+ ],
+ "nav_alt": "A mechanic's hands working in an open engine bay",
+ "kicker": "Rated 4.7 from 63 Google reviews",
+ "h1": "Mechanic in Bunbury, family run since 1990",
+ "lead": "Repairs, log book servicing and safety checks on all makes, 4WDs and light trucks. We can service your car while you're at work, and we love an older Ford.",
+ "hero_alt": "A mechanic wiping down a clean engine with a white cloth",
+ "hero_pos": "40% 50%",
+ "float": [
+  "Mon to Fri",
+  "8am to 5pm",
+  "7 Zaknic Place, Bunbury"
+ ],
+ "svc_h2": "Old fashioned, honest service.",
+ "svc_p": "All makes and models, 4-wheel drives and light trucks. If we find something unexpected, we call you before going ahead.",
+ "services": [
+  [
+   "Mechanical repairs",
+   "Engines, transmissions, brakes, clutches, steering and suspension",
+   "Engines to brakes"
+  ],
+  [
+   "Log book servicing",
+   "To manufacturer's specs, without voiding your new car warranty",
+   "Keeps your warranty"
+  ],
+  [
+   "Vehicle safety checks",
+   "Plus a free driveway vital vehicle check",
+   "Inspections"
+  ],
+  [
+   "Gas conversions",
+   "Fitted and serviced",
+   "Fitted and serviced"
+  ],
+  [
+   "Restorations and custom work",
+   "Older vehicles, Fords a speciality",
+   "Fords a speciality"
+  ],
+  [
+   "Fleet servicing",
+   "Fleet discounts; SG Fleet preferred service centre",
+   "Fleet discounts"
+  ]
+ ],
+ "svc_alt": "A mechanic's hand checking an engine's oil filler",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">No need to catch us on the phone.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Pick a day",
+   "Choose a weekday and whether you'll wait, or drop it off on the way to work."
+  ],
+  [
+   "wrench",
+   "Tell us what it needs",
+   "A log book service, a noise, a safety check, or a project car."
+  ],
+  [
+   "message-square-text",
+   "Get a text to confirm",
+   "The workshop gets your booking as a text and confirms your time, with a reminder the day before."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "63 people have reviewed Lew's Auto Repairs on Google, with an average of <strong>4.7 stars</strong>.",
+ "form_h2": "Book your service online.",
+ "form_p": "Tell us the car and what it needs. Your booking reaches the workshop as a text, and we confirm the time with you.",
+ "sms_aria": "A text at the workshop: a new booking for a log book service on Tuesday",
+ "sms": [
+  "Lew's bookings",
+  "New booking: Tue, log book service",
+  "2018 Ranger, 100,000 km service. Dropping off before work."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0897219488\">08 9721 9488</a>"
+  ],
+  [
+   "Hours",
+   "Monday to Friday, 8am to 5pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "service",
+   "label": "What it needs",
+   "type": "select",
+   "options": [
+    "Log book service",
+    "Repair or noise",
+    "Safety check",
+    "Gas conversion",
+    "Restoration or custom work"
+   ],
+   "err": "Choose one."
+  },
+  {
+   "id": "job",
+   "label": "Anything we should know",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "We confirm every booking by text.",
+ "close_h2": "Book your next service at Lew's",
+ "close_p": "7 Zaknic Place, Bunbury. Monday to Friday, 8am to 5pm.",
+ "close_alt": "A mechanic's hands working under the bonnet of a white car",
+ "close_pos": "50% 50%",
+ "footer_lede": "Family owned and operated mechanic in Bunbury since 1990.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Repairs</a>",
+    "<a href=\"#svc-1\">Log book servicing</a>",
+    "<a href=\"#svc-4\">Restorations</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0897219488\">08 9721 9488</a>",
+    "7 Zaknic Place, Bunbury WA 6230"
+   ]
+  ]
+ ],
+ "domain": "lewsauto.com.au",
+ "extra_css": ".lw-logo{display:inline-flex;align-items:center;gap:10px;height:40px;color:var(--ink)} .lw-logo__mark{display:grid;place-items:center;width:38px;height:38px;border-radius:6px;background:#0e3b80;color:#fff;font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1} .lw-logo__word{display:flex;flex-direction:column;font-family:var(--font-display);font-weight:600;font-size:21px;line-height:1;letter-spacing:.01em;text-transform:uppercase} .lw-logo__word small{font-family:var(--font-text);font-weight:600;font-size:11px;letter-spacing:.08em;color:var(--muted);margin-top:3px}",
+ "pdf": {
+  "sub": "You've looked after Bunbury's cars since 1990, but your website can't take a booking. I mocked up one that does, and shows off the work you're known for.",
+  "today": [
+   "No way to book a service online, just a message form on the Contact page.",
+   "The heading says \"30 Years\", but you've been going since 1990: that's 36.",
+   "None of your 63 Google reviews (4.7 stars) and no photos of your Ford restorations."
+  ],
+  "new": [
+   "A booking form: the car, the day and what it needs.",
+   "<b>The workshop gets a text the moment a booking comes in</b>, and the customer gets a confirmation and a reminder.",
+   "Your 4.7-star Google rating up front.",
+   "A restorations section for your Ford and custom projects.",
+   "Fast on phones and set up for local Google searches."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online booking</b> with texts to the workshop",
+   "<b>Confirmation and reminder</b> texts to customers",
+   "<b>Restorations gallery</b> for your project cars",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/lews-auto",
+  "domain": "lewsauto.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/lews-auto.pdf"
+}

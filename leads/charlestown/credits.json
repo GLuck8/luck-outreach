@@ -1,0 +1,37 @@
+[
+ {
+  "key": "hero",
+  "author": "Unsplash photo used on your current website",
+  "licence": "Unsplash Licence",
+  "licence_url": "https://unsplash.com/license",
+  "page": "https://unsplash.com/photos/RFhq0SrrgEg"
+ },
+ {
+  "key": "svc",
+  "author": "Unsplash photo used on your current website",
+  "licence": "Unsplash Licence",
+  "licence_url": "https://unsplash.com/license",
+  "page": "https://unsplash.com/photos/TS--uNw-JqE"
+ },
+ {
+  "key": "nav",
+  "author": "Unknown",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://www.rawpixel.com/image/5928381/photo-image-public-domain-t-shirt-free"
+ },
+ {
+  "key": "sms",
+  "author": "Unknown",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://www.rawpixel.com/image/5928389/photo-image-public-domain-t-shirt-free"
+ },
+ {
+  "key": "close",
+  "author": "Unknown",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://www.rawpixel.com/image/3284269/free-photo-image-clothes-fashion-clothing"
+ }
+]
