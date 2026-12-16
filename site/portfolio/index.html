@@ -107,6 +107,8 @@ a{color:inherit}
 .case__frame{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--g,var(--paper-2));display:flex;align-items:center;justify-content:center}
 .case__frame img{width:100%;height:100%;object-fit:contain;transition:transform .9s var(--ease)}
 .case:hover .case__frame img{transform:scale(1.04)}
+.case__close{align-self:flex-end;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;margin-bottom:-6px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:500 14px/1 Archivo,system-ui,sans-serif;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s}
+.case__close:hover{background:var(--green);border-color:var(--green);color:var(--paper)}
 .case__meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px}
 .case__name{font-weight:700;font-size:clamp(19px,1.5vw,24px);letter-spacing:-.02em;white-space:nowrap}
 .case__tags{color:var(--dim);font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -194,7 +196,7 @@ a{color:inherit}
   .case__frame,.cases.is-feature .case:not(.is-active) .case__frame,.cases.is-feature .case.is-active .case__frame{aspect-ratio:4/3}
   .case .case__meta,.cases.is-feature .case.is-active .case__meta{display:none}
   .case .case__info{display:flex;margin-top:22px}
-  .cases__hint{display:none}
+  .cases__hint,.case__close{display:none}
   .exp__row{grid-template-columns:minmax(0,1fr)}
   .exp__when{padding-top:0}
   .exp__stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -268,6 +270,7 @@ a{color:inherit}
         <div class="case__frame" style="--g:#feacda"><img src="/img/w-merge.webp" alt="Merge booking platform promo" width="1400" height="1050"></div>
         <div class="case__meta"><span class="case__name">Merge</span><span class="case__tags label">client work · platform</span></div>
         <div class="case__info">
+          <button class="case__close" type="button" aria-label="Close and show all four case studies">All four <span aria-hidden="true">✕</span></button>
           <span class="case__kicker label">client work · unified music group</span>
           <h3 class="case__title">Merge</h3>
           <p class="case__lead">A self-service booking platform for private shows, designed, built and launched in two months.</p>
@@ -285,6 +288,7 @@ a{color:inherit}
         <div class="case__frame" style="--g:#f9f5f2"><img src="/img/w-ironbark.webp" alt="Ironbark Hall: enquiry to quote in 19 seconds" width="1400" height="1050" loading="lazy"></div>
         <div class="case__meta"><span class="case__name">Ironbark Hall</span><span class="case__tags label">demo · automation</span></div>
         <div class="case__info">
+          <button class="case__close" type="button" aria-label="Close and show all four case studies">All four <span aria-hidden="true">✕</span></button>
           <span class="case__kicker label">demo build · venue hire</span>
           <h3 class="case__title">Ironbark Hall</h3>
           <p class="case__lead">Turns a casual venue enquiry into a priced draft quote, then waits for the owner.</p>
@@ -302,6 +306,7 @@ a{color:inherit}
         <div class="case__frame" style="--g:#161616"><img src="/img/w-grayline.webp" alt="Grayline: tell it what to do, it asks before it acts" width="1400" height="1050" loading="lazy"></div>
         <div class="case__meta"><span class="case__name">Grayline</span><span class="case__tags label">demo · ai agent</span></div>
         <div class="case__info">
+          <button class="case__close" type="button" aria-label="Close and show all four case studies">All four <span aria-hidden="true">✕</span></button>
           <span class="case__kicker label">demo build · field services</span>
           <h3 class="case__title">Grayline Landscapes</h3>
           <p class="case__lead">A field management platform with an AI assistant that asks before it acts.</p>
@@ -318,6 +323,7 @@ a{color:inherit}
         <div class="case__frame" style="--g:#0e0803"><img src="/img/w-gloe.webp" alt="Gloë: snap a receipt, stock updated" width="1400" height="1050" loading="lazy"></div>
         <div class="case__meta"><span class="case__name">Glo&euml;</span><span class="case__tags label">in daily use · ai app</span></div>
         <div class="case__info">
+          <button class="case__close" type="button" aria-label="Close and show all four case studies">All four <span aria-hidden="true">✕</span></button>
           <span class="case__kicker label">in daily use · my household</span>
           <h3 class="case__title">Glo&euml;</h3>
           <p class="case__lead">A family home app with a Claude assistant and a receipt scanner. Snap a receipt, stock updated.</p>
@@ -330,7 +336,7 @@ a{color:inherit}
         </div>
       </article>
 
-      <p class="cases__hint label">hover a case to read it</p>
+      <p class="cases__hint label">click a case to read it, click the image again to open the demo</p>
     </div>
   </section>
 
@@ -389,7 +395,7 @@ a{color:inherit}
   </div>
 </footer>
 
-<div class="cursor" aria-hidden="true">Open</div>
+<div class="cursor" aria-hidden="true">View</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
@@ -402,46 +408,43 @@ const words=['Operations','Process improvement','Automation','AI workflows','Das
 const one=words.map(w=>`<span>${w}<i>✳</i></span>`).join('');
 document.querySelector('.ticker__track').innerHTML=one+one;
 
-/* Case studies: hover (or tap) a case to feature it; leave the grid to return to four even tiles */
+/* Case studies: click a case to feature it, click its image again to open the demo; close, Escape or a click elsewhere returns to four tiles */
 gsap.registerPlugin(Flip);
 const grid=document.getElementById('cases'),cases=[...grid.querySelectorAll('.case')];
-const wide=matchMedia('(min-width:761px)'),hover=matchMedia('(hover:hover) and (pointer:fine)');
-let active=null,busy=false,want=undefined,px=-1,py=-1;
+const wide=matchMedia('(min-width:761px)');
+let active=null,busy=false;
 function apply(next){
-  if(next===active)return;
-  if(busy){want=next;return}
+  if(next===active||busy)return;
   const from=grid.offsetHeight;
   const state=Flip.getState(cases.concat(cases.map(c=>c.querySelector('.case__frame'))));
   active=next;
+  document.querySelector('.cursor').classList.remove('on');
   grid.classList.toggle('is-feature',!!next);
   cases.forEach(c=>{const on=c===next;c.classList.toggle('is-active',on);c.setAttribute('aria-expanded',String(on))});
+  const top=grid.getBoundingClientRect().top;
+  if(next&&top<70)scrollTo({top:scrollY+top-96,behavior:reduce?'auto':'smooth'});
   if(reduce||!wide.matches)return;
   const to=grid.offsetHeight;busy=true;
   gsap.fromTo(grid,{height:from},{height:to,duration:.6,ease:'power3.inOut',clearProps:'height'});
-  Flip.from(state,{duration:.6,ease:'power3.inOut',scale:false,nested:true,absolute:false,onComplete:settle});
+  Flip.from(state,{duration:.6,ease:'power3.inOut',scale:false,nested:true,onComplete:()=>{busy=false}});
   if(next){const info=next.querySelector('.case__info');gsap.fromTo(info.children,{opacity:0,y:14},{opacity:1,y:0,duration:.5,ease:'power3.out',stagger:.05,delay:.22,clearProps:'all'})}
 }
-function settle(){busy=false;
-  // After the move, act on wherever the pointer is now
-  let next=want;want=undefined;
-  if(hover.matches&&px>=0){const el=document.elementFromPoint(px,py);const over=el&&el.closest('.case');if(!grid.contains(el))next=null;else if(over&&next===undefined&&over!==active)next=over}
-  if(next!==undefined&&next!==active)apply(next)}
-addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY},{passive:true});
+const openDemo=c=>window.open(c.dataset.href,'_blank','noopener');
 cases.forEach(c=>{
-  c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&wide.matches)apply(c)});
-  c.addEventListener('focus',()=>{if(wide.matches)apply(c)});
   c.addEventListener('click',e=>{
-    if(e.target.closest('a'))return;
-    if(!wide.matches)return;
-    if(c===active&&e.target.closest('.case__frame'))window.open(c.dataset.href,'_blank','noopener');
-    else if(c!==active)apply(c);
+    if(!wide.matches||e.target.closest('a'))return;
+    if(e.target.closest('.case__close')){apply(null);c.focus();return}
+    if(c!==active)apply(c);
+    else if(e.target.closest('.case__frame'))openDemo(c);
   });
-  c.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target===c&&c===active)window.open(c.dataset.href,'_blank','noopener')});
+  c.addEventListener('keydown',e=>{
+    if(e.target!==c||!wide.matches)return;
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();c===active?openDemo(c):apply(c)}
+  });
 });
-grid.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')apply(null)});
-grid.addEventListener('focusout',e=>{if(!grid.contains(e.relatedTarget)&&!grid.matches(':hover'))apply(null)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active)apply(null)});
-wide.addEventListener('change',()=>{busy=false;want=undefined;if(!wide.matches){active=null;grid.classList.remove('is-feature');cases.forEach(c=>c.classList.remove('is-active'))}});
+document.addEventListener('click',e=>{if(active&&!grid.contains(e.target))apply(null)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){const a=active;apply(null);a.focus()}});
+wide.addEventListener('change',()=>{busy=false;if(!wide.matches){active=null;grid.classList.remove('is-feature');cases.forEach(c=>c.classList.remove('is-active'))}});
 
 /* Strips: [file, caption, w, h, ground, pad, bare] */
 const A=[
@@ -495,9 +498,11 @@ state[1].x=-300;requestAnimationFrame(drift);
 const mark=document.querySelector('.intro__big mark');
 if(!reduce){mark.style.setProperty('--hl',0);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){mark.style.setProperty('--hl',1);o.disconnect()}},{threshold:.6}).observe(mark)}
 
-/* Open cursor over the featured image */
+/* Cursor: "View" over a closed case, "Open" over the featured image */
 const cur=document.querySelector('.cursor');let cx=-200,cy=-200,tx=-200,ty=-200;
-addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;const f=e.target.closest&&e.target.closest('.case.is-active .case__frame');cur.classList.toggle('on',!!f)});
+addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;
+  const el=e.target.closest?e.target:null,fr=el&&el.closest('.case__frame'),cs=fr&&fr.closest('.case');
+  const show=!!cs&&wide.matches;cur.classList.toggle('on',show);if(show)cur.textContent=cs.classList.contains('is-active')?'Open':'View'});
 (function follow(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(follow)})();
 
 /* Staggered menu */
