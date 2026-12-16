@@ -113,6 +113,8 @@ a{color:inherit}
 .case__name{font-weight:700;font-size:clamp(19px,1.5vw,24px);letter-spacing:-.02em;white-space:nowrap}
 .case__tags{color:var(--dim);font-size:13px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .case__info{display:none}
+.case__video{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.btn{border:0;cursor:pointer}
 .cases__hint{grid-column:1/-1;margin:4px 0 0;color:var(--dim)}
 
 /* Feature mode: the active case takes the top row, image left and story right; the others drop below, smaller */
@@ -120,6 +122,18 @@ a{color:inherit}
 .cases.is-feature .case:not(.is-active) .case__frame{aspect-ratio:16/9}
 .cases.is-feature .case.is-active{grid-column:1/-1;order:-1;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:0 clamp(24px,3vw,48px);cursor:default}
 .cases.is-feature .case.is-active .case__frame{aspect-ratio:4/3;cursor:pointer}
+.cases.is-feature .case.is-active[data-video] .case__frame{aspect-ratio:1280/632;cursor:default;background:#fff}
+.cases.is-feature .case.is-active[data-video] .case__video{display:block}
+.cases.is-feature .case.is-active[data-video] .case__frame img{display:none}
+/* The recording is wide, so it takes the full width and the story sits underneath in two columns */
+.cases.is-feature .case.is-active[data-video]{grid-template-columns:minmax(0,1fr)}
+.cases.is-feature .case.is-active[data-video] .case__info{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px clamp(24px,3vw,56px);margin-top:28px;align-items:start}
+.case.is-active[data-video] .case__kicker{grid-column:1;grid-row:1}
+.case.is-active[data-video] .case__close{grid-column:2;grid-row:1;justify-self:end;margin:0}
+.case.is-active[data-video] .case__title{grid-column:1;grid-row:2}
+.case.is-active[data-video] .case__lead{grid-column:1;grid-row:3}
+.case.is-active[data-video] .case__foot{grid-column:1;grid-row:4;justify-content:flex-start}
+.case.is-active[data-video] .case__facts{grid-column:2;grid-row:2/6;margin:0}
 .cases.is-feature .case.is-active .case__meta{display:none}
 .cases.is-feature .case.is-active .case__info{display:flex}
 .cases.is-feature .cases__hint{display:none}
@@ -196,6 +210,10 @@ a{color:inherit}
   .case__frame,.cases.is-feature .case:not(.is-active) .case__frame,.cases.is-feature .case.is-active .case__frame{aspect-ratio:4/3}
   .case .case__meta,.cases.is-feature .case.is-active .case__meta{display:none}
   .case .case__info{display:flex;margin-top:22px}
+  .case[data-video] .case__frame,.cases.is-feature .case.is-active[data-video] .case__frame{aspect-ratio:1280/632;background:#fff}
+  .case[data-video] .case__video{display:block}
+  .cases.is-feature .case.is-active[data-video] .case__info{display:flex;margin-top:22px}
+  .case[data-video] .case__frame img{display:none}
   .cases__hint,.case__close{display:none}
   .exp__row{grid-template-columns:minmax(0,1fr)}
   .exp__when{padding-top:0}
@@ -284,21 +302,20 @@ a{color:inherit}
         </div>
       </article>
 
-      <article class="case" data-href="https://ironbark-hall.netlify.app" tabindex="0" aria-label="Ironbark Hall case study">
-        <div class="case__frame" style="--g:#f9f5f2"><img src="/img/w-ironbark.webp" alt="Ironbark Hall: enquiry to quote in 19 seconds" width="1400" height="1050" loading="lazy"></div>
+      <article class="case" data-video tabindex="0" aria-label="Ironbark Hall case study">
+        <div class="case__frame" style="--g:#f9f5f2"><img src="/img/w-ironbark.webp" alt="Ironbark Hall: enquiry to quote in 19 seconds" width="1400" height="1050" loading="lazy"><video class="case__video" src="/portfolio/ironbark-run.mp4" poster="/portfolio/ironbark-run.jpg" muted playsinline loop controls preload="none" aria-label="Screen recording of a real Ironbark Hall run, from website enquiry to the owner's approval email to the sent quote"></video></div>
         <div class="case__meta"><span class="case__name">Ironbark Hall</span><span class="case__tags label">demo · automation</span></div>
         <div class="case__info">
-          <button class="case__close" type="button" aria-label="Close and show all four case studies">All four <span aria-hidden="true">✕</span></button>
           <span class="case__kicker label">demo build · venue hire</span>
           <h3 class="case__title">Ironbark Hall</h3>
-          <p class="case__lead">Turns a casual venue enquiry into a priced draft quote, then waits for the owner.</p>
+          <p class="case__lead">Turns a one-line venue enquiry into a priced, branded quote. The recording is a real run, start to finish.</p>
           <dl class="case__facts">
-            <div><dt>the problem</dt><dd>Enquiries arrive as casual emails with half the details missing, and quoting each one by hand is slow.</dd></div>
-            <div><dt>the build</dt><dd>An n8n workflow where Claude pulls out event type, date, guest numbers and budget, checks the venue calendar, offers nearby dates if the day is taken, and prices the event from a pricing table.</dd></div>
-            <div><dt>safeguards</dt><dd>Gaps stay blank rather than guessed. Nothing sends until the owner approves it by email, and one follow-up goes out if a lead goes quiet for three days.</dd></div>
-            <div><dt>the result</dt><dd>Enquiry to draft quote in 19 seconds.</dd></div>
+            <div><dt>the problem</dt><dd>Venues lose bookings when enquiries sit in an inbox. Each one means checking the calendar, working out a price and writing a reply.</dd></div>
+            <div><dt>the build</dt><dd>A 35-step n8n workflow in six stages: capture the enquiry, Claude pulls out the details, Google Calendar and the rates table check and price it, Claude drafts the reply, the owner approves, and a follow-up goes out after three days.</dd></div>
+            <div><dt>safeguards</dt><dd>If the date or guest count is missing, it asks rather than guesses. Nothing reaches a customer until the owner taps Approve in Gmail.</dd></div>
+            <div><dt>the result</dt><dd>In a live test, a one-line enquiry became a priced $14,900 quote in the customer's inbox 19 seconds after they pressed send, including the owner's approval.</dd></div>
           </dl>
-          <div class="case__foot"><span class="case__stack label">n8n · claude api · google calendar · gmail</span><a class="btn" href="https://ironbark-hall.netlify.app" target="_blank" rel="noopener">Visit the demo site <span aria-hidden="true">↗</span></a></div>
+          <div class="case__foot"><span class="case__stack label">n8n · claude api · google calendar · gmail</span><button class="btn case__full" type="button">Watch full screen <span aria-hidden="true">⤢</span></button></div>
         </div>
       </article>
 
@@ -420,7 +437,7 @@ function apply(next){
   active=next;
   document.querySelector('.cursor').classList.remove('on');
   grid.classList.toggle('is-feature',!!next);
-  cases.forEach(c=>{const on=c===next;c.classList.toggle('is-active',on);c.setAttribute('aria-expanded',String(on))});
+  cases.forEach(c=>{const on=c===next;c.classList.toggle('is-active',on);c.setAttribute('aria-expanded',String(on));const v=c.querySelector('video');if(v){if(on&&wide.matches&&!reduce){v.currentTime=0;v.play().catch(()=>{})}else v.pause()}});
   const top=grid.getBoundingClientRect().top;
   if(next&&top<70)scrollTo({top:scrollY+top-96,behavior:reduce?'auto':'smooth'});
   if(reduce||!wide.matches)return;
@@ -434,15 +451,17 @@ cases.forEach(c=>{
   c.addEventListener('click',e=>{
     if(!wide.matches||e.target.closest('a'))return;
     if(e.target.closest('.case__close')){apply(null);c.focus();return}
+    if(e.target.closest('.case__full')){const v=c.querySelector('video');v.play().catch(()=>{});(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v);return}
     if(c!==active)apply(c);
-    else if(e.target.closest('.case__frame'))openDemo(c);
+    else if(e.target.closest('.case__frame')&&c.dataset.href)openDemo(c);
   });
   c.addEventListener('keydown',e=>{
     if(e.target!==c||!wide.matches)return;
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();c===active?openDemo(c):apply(c)}
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();if(c!==active)apply(c);else if(c.dataset.href)openDemo(c)}
   });
 });
 document.addEventListener('click',e=>{if(active&&!grid.contains(e.target))apply(null)});
+grid.querySelectorAll('.case__full').forEach(bn=>bn.addEventListener('click',e=>{if(wide.matches)return;const v=bn.closest('.case').querySelector('video');v.play().catch(()=>{});(v.requestFullscreen||v.webkitEnterFullscreen||(()=>{})).call(v)}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){const a=active;apply(null);a.focus()}});
 wide.addEventListener('change',()=>{busy=false;if(!wide.matches){active=null;grid.classList.remove('is-feature');cases.forEach(c=>c.classList.remove('is-active'))}});
 
@@ -502,7 +521,7 @@ if(!reduce){mark.style.setProperty('--hl',0);new IntersectionObserver((e,o)=>{if
 const cur=document.querySelector('.cursor');let cx=-200,cy=-200,tx=-200,ty=-200;
 addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;
   const el=e.target.closest?e.target:null,fr=el&&el.closest('.case__frame'),cs=fr&&fr.closest('.case');
-  const show=!!cs&&wide.matches;cur.classList.toggle('on',show);if(show)cur.textContent=cs.classList.contains('is-active')?'Open':'View'});
+  const show=!!cs&&wide.matches&&!(cs.classList.contains('is-active')&&cs.hasAttribute('data-video'));cur.classList.toggle('on',show);if(show)cur.textContent=cs.classList.contains('is-active')?'Open':'View'});
 (function follow(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(follow)})();
 
 /* Staggered menu */
