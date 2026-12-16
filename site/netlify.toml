@@ -20,6 +20,13 @@
   status = 301
   force = true
 
+# Glenn's name address is for employers: its homepage opens the portfolio (luckstudio.au is unaffected)
+[[redirects]]
+  from = "https://glennluck.netlify.app/"
+  to = "https://glennluck.netlify.app/portfolio/"
+  status = 302
+  force = true
+
 # Old CV link (glennluck.netlify.app/ai) goes to the portfolio
 [[redirects]]
   from = "/ai"
