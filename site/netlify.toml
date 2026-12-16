@@ -7,6 +7,32 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# Employer portfolio lives at glennluck.netlify.app/portfolio, never under the studio domain
+[[redirects]]
+  from = "https://luckstudio.au/portfolio/*"
+  to = "https://glennluck.netlify.app/portfolio/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.luckstudio.au/portfolio/*"
+  to = "https://glennluck.netlify.app/portfolio/"
+  status = 301
+  force = true
+
+# Old CV link (glennluck.netlify.app/ai) goes to the portfolio
+[[redirects]]
+  from = "/ai"
+  to = "https://glennluck.netlify.app/portfolio/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ai/*"
+  to = "https://glennluck.netlify.app/portfolio/"
+  status = 301
+  force = true
+
 # Personal links for outreach (luckstudio.au/p/business-name) show the homepage
 [[redirects]]
   from = "/p/*"
