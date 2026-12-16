@@ -1,0 +1,249 @@
+{
+ "slug": "sahaira",
+ "name": "SaHaira Studio",
+ "legal": "SaHaira Studio, Geraldton",
+ "title": "SaHaira Studio: boutique hair salon in Geraldton",
+ "desc": "One-on-one hair salon at 153 Marine Terrace, Geraldton. Cuts for women, men and children, colour, foils, balayage, perms, styling and treatments.",
+ "colors": {
+  "bg": "#faf9f7",
+  "surface": "#eef3f6",
+  "ink": "#25292d",
+  "muted": "#5b6469",
+  "band": "#e6f2f9",
+  "band_muted": "#3e5a6a",
+  "accent": "#006fa8",
+  "action": "#00689c",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600",
+ "font_display": "\"Cormorant Garamond\", Georgia, serif",
+ "font_text": "\"Poppins\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"SaHaira Studio\" width=\"138\" height=\"60\">",
+ "logo_h": 60,
+ "favicon": "img/fav.png",
+ "phone": "(08) 9921 2254",
+ "action": "Book online",
+ "form_id": "book",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Cuts, colour and styling",
+ "menu_card": [
+  "One-on-one appointments",
+  "One stylist from start to finish"
+ ],
+ "nav_alt": "Pump thickening shampoo, conditioner and mask sold in the salon",
+ "kicker": "Rated 4.7 from 24 Google reviews",
+ "h1": "Hair salon in Geraldton, one-on-one",
+ "lead": "Cuts for women, men and children, colour, foils and balayage, perms, styling and treatments. One stylist looks after you from start to finish, and you can book online in a minute.",
+ "hero_alt": "The SaHaira Studio shopfront with its swirl logo sign and product shelves",
+ "hero_pos": "50% 40%",
+ "float": [
+  "Tue to Sat",
+  "Free parking at rear",
+  "153 Marine Terrace, Geraldton"
+ ],
+ "svc_h2": "Cuts, colour and styling, one on one.",
+ "svc_p": "Every service has its own page on the new site, with what's included and a button to book it.",
+ "services": [
+  [
+   "Haircuts",
+   "Cuts and trims for women, men and children, plus beard trims",
+   "Women, men, kids"
+  ],
+  [
+   "Colour and foils",
+   "Full colour, quarter to full head foils, and toners",
+   "Colour and foils"
+  ],
+  [
+   "Balayage and lightening",
+   "Balayage, on-scalp lightening and tipping caps",
+   "Balayage"
+  ],
+  [
+   "Perms",
+   "Top or full perms, for curls with staying power",
+   "Top or full perm"
+  ],
+  [
+   "Styling and upstyles",
+   "Blow-dries, straightening, curls, braids and hair up",
+   "Blow-dry to upstyle"
+  ],
+  [
+   "Treatments",
+   "Specialised treatments to keep your hair healthy",
+   "Treatments"
+  ]
+ ],
+ "svc_alt": "Inside the salon: the reception desk, styling chairs and a chandelier",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Booking in 3 steps. <span class=\"muted\">Day or night.</span>",
+ "steps": [
+  [
+   "calendar-check",
+   "Pick a service and time",
+   "Choose from the full menu, then a day and time that suit you."
+  ],
+  [
+   "scissors",
+   "The salon knows straight away",
+   "SaHaira Studio gets a text with your booking, and you get a confirmation by text."
+  ],
+  [
+   "message-square-text",
+   "A reminder the day before",
+   "A text with your time and the address, with a link to change it."
+  ]
+ ],
+ "reviews_label": "Google reviews",
+ "statement": "24 people have reviewed SaHaira Studio on Google, with an average of <strong>4.7 stars</strong>. On the new site, that rating sits right beside the booking button.",
+ "form_h2": "Book your appointment online.",
+ "form_p": "Pick a service and a time. The salon gets a text straight away, and you get a confirmation and a reminder the day before.",
+ "sms_aria": "A text reminder for a haircut appointment at SaHaira Studio",
+ "sms": [
+  "SaHaira Studio",
+  "Reminder: haircut tomorrow, 10:30am",
+  "153 Marine Terrace, free parking at the rear. Reply R to reschedule."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0899212254\">(08) 9921 2254</a>"
+  ],
+  [
+   "Hours",
+   "Tue to Fri 9am to 5pm, Sat 8:30am to 1pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile for your confirmation text."
+  },
+  {
+   "id": "service",
+   "label": "Service",
+   "type": "select",
+   "options": [
+    "Ladies cut or trim",
+    "Mens cut or trim",
+    "Childrens cut or trim",
+    "Beard trim",
+    "Full colour",
+    "Foils",
+    "Balayage",
+    "Perm",
+    "Blow-dry or styling",
+    "Hair up or braid",
+    "Treatment"
+   ],
+   "err": "Choose a service."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "notes",
+   "label": "Anything we should know (optional)",
+   "type": "textarea"
+  }
+ ],
+ "form_note": "You get a confirmation by text, and a reminder the day before.",
+ "close_h2": "Book your next cut or colour",
+ "close_p": "153 Marine Terrace, Geraldton, with free parking at the rear.",
+ "close_alt": "The salon's wash basins and styling stations under a chandelier",
+ "close_pos": "50% 50%",
+ "footer_lede": "Boutique, one-on-one hair salon in Geraldton.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Haircuts</a>",
+    "<a href=\"#svc-1\">Colour and foils</a>",
+    "<a href=\"#svc-4\">Styling</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#book\">Book online</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0899212254\">(08) 9921 2254</a>",
+    "<a href=\"mailto:153sahaira@gmail.com\">153sahaira@gmail.com</a>",
+    "153 Marine Terrace, Geraldton"
+   ]
+  ]
+ ],
+ "domain": "sahairastudio.com.au",
+ "pdf": {
+  "sub": "4.7 stars from 24 Google reviews is a lovely reputation. I mocked up a clean, secure site that shows it, lists your services and takes bookings that confirm by text.",
+  "today": [
+   "Your homepage news feed shows online casino posts in Czech and German, the latest dated 17 Nov 2026.",
+   "Template leftovers: a \"Hello world!\" post, raw code where reviews should be, and \"SaHaira Sudio\" in the footer.",
+   "Bookings say times \"would be confirmed by us via Call\", so clients wait for a call back."
+  ],
+  "new": [
+   "Your 4.7 rating from 24 Google reviews up front, beside the booking button.",
+   "<b>Online booking for every service</b> that texts the salon straight away.",
+   "A confirmation text to the client, and a reminder the day before.",
+   "A clean, secure build with no old blog or template pages left to misuse.",
+   "Your blue swirl logo, one-on-one story and free parking, fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Online booking</b> with text alerts to the salon",
+   "<b>Confirmation and reminder texts</b> to clients",
+   "<b>Service pages</b> for cuts, colour and styling",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/sahaira-studio",
+  "domain": "sahairastudio.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/sahaira-studio.pdf"
+}

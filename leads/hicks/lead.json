@@ -1,0 +1,244 @@
+{
+ "slug": "hicks",
+ "name": "Hicks Plumbing Townsville",
+ "legal": "Hicks Plumbing Townsville · ABN 42 334 087 159 · QBCC 15123227",
+ "title": "Hicks Plumbing Townsville: plumbers in Townsville, QLD",
+ "desc": "QBCC licensed plumbers in Townsville for repairs, installations and maintenance. Send a photo of the job and get a quote. Rated 4.8 on Google.",
+ "colors": {
+  "bg": "#f6f5f1",
+  "surface": "#eae9e3",
+  "ink": "#182145",
+  "muted": "#525a6e",
+  "band": "#dfe4ee",
+  "band_muted": "#3d4763",
+  "accent": "#2b4f9c",
+  "action": "#182145",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Montserrat:wght@600;700&family=Figtree:wght@400..600",
+ "font_display": "\"Montserrat\", system-ui, sans-serif",
+ "font_text": "\"Figtree\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<span class=\"hp-logo\"><img src=\"img/mark.png\" alt=\"\" width=\"40\" height=\"40\"><span class=\"hp-logo__name\">Hicks Plumbing<span>Townsville</span></span></span>",
+ "logo_h": 40,
+ "favicon": "img/fav.png",
+ "phone": "0447 079 774",
+ "action": "Get a quote",
+ "form_id": "quote",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ],
+  [
+   "Contact",
+   "contact"
+  ]
+ ],
+ "menu_label": "Plumbing",
+ "menu_card": [
+  "Quotes from photos",
+  "Send a picture of the job"
+ ],
+ "nav_alt": "A chrome mixer tap over a stainless steel sink",
+ "kicker": "Rated 4.8 from 52 Google reviews",
+ "h1": "Plumbers in Townsville, QBCC licensed",
+ "lead": "From a simple repair to a major installation, plus maintenance, by a team of experienced and qualified plumbers. Send a photo of the job and get a quote.",
+ "hero_alt": "Copper pipes curving out of a row of brass fittings",
+ "hero_pos": "40% 50%",
+ "float": [
+  "QBCC 15123227",
+  "Townsville",
+  "Plumbing problems? We've got you covered!"
+ ],
+ "svc_h2": "Repairs, installations and maintenance.",
+ "svc_p": "We know plumbing problems can be stressful, so we work quickly and efficiently to diagnose and fix the issue, and get the job done right.",
+ "services": [
+  [
+   "Plumbing repairs",
+   "Problems diagnosed and fixed, quickly and efficiently",
+   "Diagnose and fix"
+  ],
+  [
+   "Installations",
+   "From simple jobs to major installations",
+   "Big and small"
+  ],
+  [
+   "Maintenance",
+   "High-quality maintenance services",
+   "Keep things running"
+  ]
+ ],
+ "svc_alt": "Three well-used pipe wrenches on a concrete floor",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">Start with a photo.</span>",
+ "steps": [
+  [
+   "camera",
+   "Send a photo of the job",
+   "Snap the leak, tap or fitting, choose the type of job and add your suburb."
+  ],
+  [
+   "calendar-days",
+   "Say when suits you",
+   "Pick a preferred time in the form, so the visit can be planned around you."
+  ],
+  [
+   "file-text",
+   "Get your quote",
+   "Your request reaches us as a text straight away, you get an instant reply, and we come back to you with a price."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "52 people have reviewed Hicks Plumbing Townsville on Google, and the average sits at <strong>4.8 stars</strong>.",
+ "form_h2": "Quote requests, straight to our phone.",
+ "form_p": "Choose the type of job, add your suburb and a photo or two. It reaches Hicks Plumbing as a text, and you get a reply to say it's arrived.",
+ "sms_aria": "A text on the plumber's phone: a new quote request from Townsville with a photo of a dripping tap",
+ "sms": [
+  "Hicks quotes",
+  "New quote request, Townsville",
+  "Repair: kitchen tap dripping. 2 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0447079774\">0447 079 774</a>"
+  ],
+  [
+   "Email",
+   "<a class=\"link\" href=\"mailto:hicksplumbingtownsville@gmail.com\">hicksplumbingtownsville@gmail.com</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "job",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Repair",
+    "Installation",
+    "Maintenance",
+    "Not sure"
+   ],
+   "err": "Choose the type of job."
+  },
+  {
+   "id": "when",
+   "label": "When suits you",
+   "type": "select",
+   "options": [
+    "As soon as possible",
+    "This week",
+    "Next week or later"
+   ],
+   "err": "Choose when suits you."
+  },
+  {
+   "id": "details",
+   "label": "Tell us about the job",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "You get a text straight away to say your request has arrived.",
+ "close_h2": "Plumbing problems? We've got you covered.",
+ "close_p": "Call 0447 079 774, or send a quote request with a photo of the job.",
+ "close_alt": "Copper water pipes running along a timber ceiling",
+ "close_pos": "50% 50%",
+ "footer_lede": "Plumbing repairs, installations and maintenance in Townsville.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Repairs</a>",
+    "<a href=\"#svc-1\">Installations</a>",
+    "<a href=\"#svc-2\">Maintenance</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>",
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Licences",
+   [
+    "QBCC 15123227",
+    "ABN 42 334 087 159"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0447079774\">0447 079 774</a>",
+    "<a href=\"mailto:hicksplumbingtownsville@gmail.com\">Email us</a>",
+    "Townsville, QLD"
+   ]
+  ]
+ ],
+ "credits": "Photograph credits",
+ "domain": "hicksplumbingtownsville.com.au",
+ "extra_css": ".hp-logo{display:flex;align-items:center;gap:10px;color:var(--p-ink)}.hp-logo img{height:40px;width:40px}.hp-logo__name{display:flex;flex-direction:column;font-family:'Montserrat',system-ui,sans-serif;font-weight:700;font-size:17px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}.hp-logo__name span{font-size:17px}@media (max-width:420px){.hp-logo img{height:34px;width:34px}.hp-logo__name,.hp-logo__name span{font-size:14px}}@media (min-width:1024px){#hero-h{font-size:clamp(44px,4.3vw,62px)}}",
+ "pdf": {
+  "sub": "A 4.8-star rating from 52 Google reviews deserves a site that shows it off. I mocked up one that lists what you do and takes quote requests with photos.",
+  "today": [
+   "Your footer still says \"© 2023 by Company Name. Proudly created with Wix.com\", and the Facebook and Instagram icons open Wix's own pages.",
+   "No list of services or job photos, and your 4.8 Google rating isn't on the site.",
+   "The quote form has no phone, job type, suburb or photo fields, and your number isn't tap-to-call."
+  ],
+  "new": [
+   "Your services, QBCC licence and 4.8 rating up front, with tap-to-call.",
+   "<b>You get a text the moment a quote request comes in</b>, with the job type, suburb and photos.",
+   "An instant reply to the customer, so they know it's arrived.",
+   "Every link working, and no template leftovers.",
+   "Your logo and navy, fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Instant quote alerts</b> to your phone",
+   "<b>Auto-reply</b> to every customer",
+   "<b>Services, licence and rating</b> up front",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/hicks-plumbing",
+  "domain": "hicksplumbingtownsville.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/hicks-plumbing.pdf"
+}

@@ -1,0 +1,266 @@
+{
+ "slug": "diamonddogs",
+ "name": "Diamond Dogs Mobile Grooming",
+ "legal": "Diamond Dogs Mobile Grooming, Mount Barker SA",
+ "title": "Diamond Dogs: mobile dog grooming in Mount Barker",
+ "desc": "Mobile dog grooming at your front door in Mount Barker and the surrounding areas. Wash, clip and groom in a purpose-built grooming trailer.",
+ "colors": {
+  "bg": "#f6f8fb",
+  "surface": "#eaf0f6",
+  "ink": "#0f1a30",
+  "muted": "#4d5a6e",
+  "band": "#deecf8",
+  "band_muted": "#3d5370",
+  "accent": "#0a6f92",
+  "action": "#2b6ca3",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Raleway:wght@600;700&family=Open+Sans:wght@400;600;700",
+ "font_display": "\"Raleway\", system-ui, sans-serif",
+ "font_text": "\"Open Sans\", system-ui, sans-serif",
+ "display_weight": 700,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Diamond Dogs Mobile Grooming\" width=\"137\" height=\"58\">",
+ "logo_h": 58,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "0415 043 020",
+ "action": "Book a groom",
+ "form_id": "book",
+ "steps_id": "how",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "how"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Wash, clip, groom",
+ "menu_card": [
+  "A purpose-built trailer",
+  "Safe, hygienic and stress-free"
+ ],
+ "nav_alt": "A fluffy white bichon, freshly groomed, standing on the grooming table",
+ "kicker": "Rated 5.0 from 29 Google reviews",
+ "h1": "Dog grooming at your door in Mount Barker",
+ "lead": "Wash, clip and groom in our purpose-built grooming trailer, parked at your front door, with a caring, calm approach. Send a booking request from your phone and know straight away it's arrived.",
+ "hero_alt": "The Diamond Dogs grooming trailer, painted with a surfing dog on a wave, parked by the beach",
+ "hero_pos": "50% 50%",
+ "float": [
+  "First hour $80",
+  "Mon, Tue, Thu, Fri",
+  "Mount Barker and surrounds"
+ ],
+ "svc_h2": "Wash, clip, groom. At your front door.",
+ "svc_p": "Our trailer is designed for the sole purpose of dog grooming, so it's safe, hygienic and stress-free for your dog, no matter what the weather. First hour $80, then $15 per 15 minutes.",
+ "services": [
+  [
+   "Wash",
+   "A wash in the grooming trailer, right outside your house",
+   "At your front door"
+  ],
+  [
+   "Clip",
+   "Clipped the way you want it, to your requirements",
+   "To your requirements"
+  ],
+  [
+   "Groom",
+   "A full groom with a caring, calm approach, for anxious dogs too",
+   "Caring and calm"
+  ],
+  [
+   "Matted coats",
+   "Surcharges apply for dogs with extensive matting",
+   "Surcharge applies"
+  ],
+  [
+   "Pay by card",
+   "Square card payments: Visa, Mastercard and American Express",
+   "Square accepted"
+  ]
+ ],
+ "svc_alt": "A shih tzu cross with a fresh clip, smiling on the table inside the grooming trailer",
+ "svc_pos": "50% 45%",
+ "steps_h2": "Booking in 3 steps. <span class=\"muted\">No waiting to hear back.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Send a booking request",
+   "Your name, your dog's name and breed, your location and the service you need, all in one go, from any phone."
+  ],
+  [
+   "paw-print",
+   "We get a text, you get a reply",
+   "Your request reaches us as a text straight away, and you get an instant reply saying it's in."
+  ],
+  [
+   "bell-ring",
+   "Booked in, with a reminder",
+   "Once we confirm a time, a reminder text goes out before each visit, so the trailer and your dog are both ready."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "29 people have reviewed Diamond Dogs on Google, with an average of <strong>5.0 stars</strong>. A few of the things they say:",
+ "quotes": [
+  [
+   "Noel is wonderful with both our dogs. Fig is a bit anxious and Noel is so gentle with her. We are so happy with the service he provides",
+   "Linda Wild",
+   "Google review"
+  ],
+  [
+   "Punctual. Does a great job! Love knowing appointment times weeks/months in advance. Highly recommend!",
+   "Jan Porter",
+   "Google review"
+  ],
+  [
+   "Always does a great job with our Mack! Easy to communicate with, reminder messages are a life saver and always on time! Highly recommend!!",
+   "Genevieve Bradshaw",
+   "Google review"
+  ]
+ ],
+ "form_h2": "Book a groom.",
+ "form_p": "Tell us about your dog and where you are. Your request reaches us as a text, and you'll get a reply straight away saying it's arrived.",
+ "sms_aria": "A text to Diamond Dogs: a new booking request for Bella the groodle, wash and clip in Mount Barker, Tuesday or Thursday",
+ "sms": [
+  "Booking requests",
+  "New request: Bella, groodle",
+  "Wash and clip in Mount Barker. Tue or Thu suits."
+ ],
+ "sms_photo": false,
+ "info": [
+  [
+   "Text or call",
+   "<a class=\"link\" href=\"tel:0415043020\">0415 043 020</a>"
+  ],
+  [
+   "Hours",
+   "8:30am to 6pm, Mon, Tue, Thu and Fri"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your full name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "dog",
+   "label": "Dog's name and breed",
+   "err": "Write your dog's name and breed."
+  },
+  {
+   "id": "location",
+   "label": "Your address",
+   "err": "Write where the trailer should park."
+  },
+  {
+   "id": "service",
+   "label": "Service",
+   "type": "select",
+   "options": [
+    "Wash",
+    "Clip",
+    "Groom",
+    "Not sure yet"
+   ],
+   "err": "Choose a service."
+  },
+  {
+   "id": "days",
+   "label": "Days that suit",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Thursday",
+    "Friday",
+    "Any of those days"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "notes",
+   "label": "Coat, matting or anything we should know",
+   "type": "textarea",
+   "err": "Add a short note."
+  }
+ ],
+ "form_note": "Regular clients can still text 0415 043 020.",
+ "close_h2": "Grooming at your front door",
+ "close_p": "Mount Barker and the surrounding areas. 8:30am to 6pm, Monday, Tuesday, Thursday and Friday.",
+ "close_alt": "The Diamond Dogs grooming trailer with its phone number and \"Wash, Clip, Groom\" painted on the side",
+ "close_pos": "50% 44%",
+ "footer_lede": "Mobile dog grooming for Mount Barker and the surrounding areas.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Wash</a>",
+    "<a href=\"#svc-1\">Clip</a>",
+    "<a href=\"#svc-2\">Groom</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#how\">How it works</a>",
+    "<a href=\"#book\">Book a groom</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0415043020\">0415 043 020</a>",
+    "<a href=\"mailto:info@diamonddogs.com.au\">info@diamonddogs.com.au</a>"
+   ]
+  ]
+ ],
+ "domain": "diamonddogs.com.au",
+ "extra_css": ".nav__logo img{filter:drop-shadow(0 1px 1px rgb(15 26 48 / .18))}@media (max-width:420px){.nav__logo img{height:42px}}",
+ "pdf": {
+  "sub": "Your 5.0 rating and front-door service deserve a booking path that's just as easy. I mocked up a site where owners can book a groom from their phone.",
+  "today": [
+   "There's no booking form: owners text 0415 043 020 with their name, dog's name and breed, location and service.",
+   "Then they wait. The site says you'll endeavour to reply by the end of the day.",
+   "The footer still reads \"All Rights Received 2018\"."
+  ],
+  "new": [
+   "Your 5.0 Google rating and front-door service up front.",
+   "<b>Online booking requests</b>: name, dog, breed, location and service in one go.",
+   "Each request texts you straight away, and the owner gets an instant reply.",
+   "A reminder text before each visit, sent for you.",
+   "Your own trailer and dog photos, with your prices."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built, mobile first",
+   "<b>Online booking requests</b> with text alerts",
+   "<b>Instant replies and reminder texts</b> to owners",
+   "<b>Services and prices</b> with your photos",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/diamond-dogs",
+  "domain": "diamonddogs.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/diamond-dogs.pdf"
+}

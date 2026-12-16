@@ -1,0 +1,268 @@
+{
+ "slug": "orangeauto",
+ "name": "Orange Auto Repairs",
+ "legal": "Orange Auto Repairs, Orange NSW",
+ "title": "Orange Auto Repairs: mechanic in Orange, NSW",
+ "desc": "Mechanics and auto electricians at 149 Dalton Street, Orange. Servicing, engine repairs, pink and blue slips, pre-purchase inspections. Book online.",
+ "colors": {
+  "bg": "#f6f6f3",
+  "surface": "#eceae6",
+  "ink": "#15171a",
+  "muted": "#55595f",
+  "band": "#e6edf6",
+  "band_muted": "#34465e",
+  "accent": "#8f161d",
+  "action": "#8f161d",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700",
+ "font_display": "\"Oswald\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Source Sans 3\", system-ui, sans-serif",
+ "display_weight": 600,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Orange Auto Repairs\" width=\"109\" height=\"56\">",
+ "logo_h": 56,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "(02) 6362 5964",
+ "action": "Book a service",
+ "form_id": "book",
+ "steps_id": "booking",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Booking",
+   "booking"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "What we work on",
+ "menu_card": [
+  "Pink and blue slips",
+  "Fully authorised for inspections"
+ ],
+ "nav_alt": "A gold Holden Kingswood parked in front of a bluestone wall",
+ "kicker": "Rated 4.8 from 63 Google reviews",
+ "h1": "Mechanics in Orange for more than 40 years",
+ "lead": "Servicing, engine repairs, auto electrical and rego inspections for all makes and models. Every one of our mechanics is also a qualified auto electrician.",
+ "hero_alt": "A Penrite-liveried Mustang parked outside the Orange Auto Repairs workshop on Dalton Street",
+ "hero_pos": "50% 60%",
+ "float": [
+  "Mon to Fri",
+  "From 8am",
+  "149 Dalton Street, Orange"
+ ],
+ "svc_h2": "The same team, the same service.",
+ "svc_p": "We work on all makes and models, with fast turnaround times and reasonable rates. If you're buying a car or need a pink slip, we're fully authorised for your inspections.",
+ "services": [
+  [
+   "Servicing and maintenance",
+   "Minor and major services for all types of vehicles",
+   "Minor and major"
+  ],
+  [
+   "Engine repairs",
+   "Minor and major motor repairs and diagnostics, all makes and models",
+   "All makes and models"
+  ],
+  [
+   "Auto electrical",
+   "Every mechanic here is dual qualified as an auto electrician",
+   "Dual qualified team"
+  ],
+  [
+   "Pink slip inspections",
+   "RMS safety checks for your car, motorcycle, trailer or caravan",
+   "Rego safety checks"
+  ],
+  [
+   "Blue slips and defect clearances",
+   "Unregistered vehicles, interstate transfers and defect clearance inspections",
+   "Identification checks"
+  ],
+  [
+   "Pre-purchase inspections",
+   "An 88 point check before you hand over your hard earned money",
+   "88 point check"
+  ]
+ ],
+ "svc_alt": "A classic blue Mini in the workshop, with a smiling driver at the wheel",
+ "svc_pos": "50% 50%",
+ "steps_h2": "Book in 3 steps. <span class=\"muted\">No need to catch us on the phone.</span>",
+ "steps": [
+  [
+   "calendar-days",
+   "Pick a day",
+   "Choose a weekday that suits. We're open Monday to Friday from 8am."
+  ],
+  [
+   "wrench",
+   "Tell us what it needs",
+   "A service, a pink slip, a pre-purchase check, or a noise that's worrying you."
+  ],
+  [
+   "message-square-text",
+   "Get a text to confirm",
+   "The workshop gets your booking as a text and confirms your time. When your next service is due, we'll text a reminder."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "63 people have reviewed Orange Auto Repairs on Google, with an average of <strong>4.8 stars</strong>. A few things customers have told us:",
+ "quotes": [
+  [
+   "Exceptional service, reasonably priced, excellent communication from staff, no hidden costs. Trustworthy and reliable",
+   "Mimi 21",
+   "5-star review"
+  ],
+  [
+   "I have a number of cars serviced there for over 10 years. Excellent job, very fair price and customer service of high order",
+   "Satendra Kumar",
+   "5-star review"
+  ],
+  [
+   "Talby is epic. Love his work, they're all very professional!",
+   "Simone Pieta",
+   "5-star review"
+  ]
+ ],
+ "form_h2": "Book your service online.",
+ "form_p": "Tell us the car and what it needs. Your booking reaches the workshop as a text, and we confirm the time with you.",
+ "sms_aria": "A text at the workshop: a new booking for a pink slip and service on Tuesday",
+ "sms": [
+  "OAR bookings",
+  "New booking: Tue, service + pink slip",
+  "2016 Hilux, rego due this month. Can drop it off at 8am."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0263625964\">(02) 6362 5964</a>"
+  ],
+  [
+   "Hours",
+   "Mon to Thu 8am to 5pm, Fri 8am to 4.30pm"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write your name."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "car",
+   "label": "Make, model and year",
+   "err": "Write the make and model."
+  },
+  {
+   "id": "day",
+   "label": "Preferred day",
+   "type": "select",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "err": "Choose a day."
+  },
+  {
+   "id": "service",
+   "label": "What it needs",
+   "type": "select",
+   "options": [
+    "Service",
+    "Repair or noise",
+    "Pink slip",
+    "Blue slip or defect clearance",
+    "Pre-purchase inspection",
+    "Auto electrical"
+   ],
+   "err": "Choose one."
+  },
+  {
+   "id": "job",
+   "label": "Anything we should know",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  }
+ ],
+ "form_note": "We confirm every booking by text.",
+ "close_h2": "Book your next service with the team",
+ "close_p": "149 Dalton Street, Orange, on the corner of Leeds Parade. Monday to Friday from 8am.",
+ "close_alt": "Four of the Orange Auto Repairs team standing in front of the workshop wall",
+ "close_pos": "50% 58%",
+ "footer_lede": "Mechanics and auto electricians in Orange, now at 149 Dalton Street.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Servicing</a>",
+    "<a href=\"#svc-1\">Engine repairs</a>",
+    "<a href=\"#svc-3\">Pink slips</a>"
+   ]
+  ],
+  [
+   "Booking",
+   [
+    "<a href=\"#booking\">How it works</a>",
+    "<a href=\"#book\">Book a service</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0263625964\">(02) 6362 5964</a>",
+    "<a href=\"mailto:orangeautorepairs@gmail.com\">orangeautorepairs@gmail.com</a>",
+    "149 Dalton Street, Orange NSW 2800"
+   ]
+  ]
+ ],
+ "domain": "orangeautorepairs.com.au",
+ "pdf": {
+  "sub": "You've looked after Orange's cars for more than 40 years, but your website still carries the old name and can't take a booking. I mocked up one that fixes both.",
+  "today": [
+   "Your page titles and Google descriptions still say \"Don Ball Mechanical Repairs\", not Orange Auto Repairs.",
+   "The Contact page says to \"use the contact form on this page\", but there's no form on it.",
+   "No way to book a service online: customers have to call in work hours or send an email."
+  ],
+  "new": [
+   "Orange Auto Repairs in every page title and Google listing.",
+   "A \"Book a service\" form: the car, the day and what it needs.",
+   "<b>The workshop gets a text the moment a booking comes in</b>, and the customer gets a confirmation.",
+   "A reminder text when each customer's next service is due.",
+   "Your 4.8-star Google rating up front, and fast on phones."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built, under your name",
+   "<b>Online booking</b> with texts to the workshop",
+   "<b>Confirmation texts</b> to customers",
+   "<b>Service-due reminder</b> texts",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/orange-auto-repairs",
+  "domain": "orangeautorepairs.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/orange-auto-repairs.pdf"
+}

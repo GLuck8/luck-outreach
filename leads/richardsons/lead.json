@@ -1,0 +1,260 @@
+{
+ "slug": "richardsons",
+ "name": "Richardson's Electrical Service",
+ "legal": "Richardson's Electrical Service, Bungalow (Cairns)",
+ "title": "Richardson's Electrical Service: electricians in Cairns",
+ "desc": "Cairns electricians since 1966. Residential, commercial and industrial electrical work, solar systems, C-Bus home automation and rental property safety.",
+ "colors": {
+  "bg": "#f5f7f9",
+  "surface": "#e8edf2",
+  "ink": "#1b2142",
+  "muted": "#4f5872",
+  "band": "#dde9f3",
+  "band_muted": "#3b4a66",
+  "accent": "#0b6fa4",
+  "action": "#0b6fa4",
+  "action_ink": "#ffffff"
+ },
+ "fonts_query": "family=Archivo:ital,wght@0,600;0,700;0,800;1,800&family=Open+Sans:wght@400;600;700",
+ "font_display": "\"Archivo\", \"Arial Narrow\", sans-serif",
+ "font_text": "\"Open Sans\", system-ui, sans-serif",
+ "display_weight": 800,
+ "logo_html": "<img src=\"img/logo.png\" alt=\"Richardson's Electrical Service\" width=\"256\" height=\"47\">",
+ "logo_h": 47,
+ "favicon": "img/fav.png",
+ "quote_mark": "img/fav.png",
+ "phone": "(07) 4051 7711",
+ "action": "Get a quote",
+ "form_id": "quote",
+ "steps_id": "quotes",
+ "nav": [
+  [
+   "Services",
+   "services"
+  ],
+  [
+   "Quotes",
+   "quotes"
+  ],
+  [
+   "Reviews",
+   "reviews"
+  ]
+ ],
+ "menu_label": "Electrical",
+ "menu_card": [
+  "Solar systems",
+  "Installed by our own solar division"
+ ],
+ "nav_alt": "Solar panels on a terracotta tile roof under a blue sky",
+ "kicker": "Rated 4.6 from 32 Google reviews",
+ "h1": "Electricians in Cairns, since 1966",
+ "lead": "Residential, commercial and industrial electrical work from Gordonvale to Ellis Beach, with our own solar division and C-Bus home automation. Local tradesmen, from quotation to certification.",
+ "hero_alt": "A Richardson's electrician beside the company van, with a teammate unloading behind",
+ "hero_pos": "62% 50%",
+ "float": [
+  "Licence 65218",
+  "Master Electricians members",
+  "Gordonvale to Ellis Beach"
+ ],
+ "svc_h2": "All aspects electrical.",
+ "svc_p": "New installations, repairs and maintenance for homes, businesses and industry, plus solar for power and hot water. No job is too big or too small.",
+ "services": [
+  [
+   "Residential electrical",
+   "New homes, rewires, switchboards, lights, fans and power points",
+   "Homes, new and existing"
+  ],
+  [
+   "Commercial and industrial",
+   "Supply, installation and completion, maintenance and breakdown repairs",
+   "Supply to completion"
+  ],
+  [
+   "Solar systems",
+   "Solar PV for homes and businesses, matched to your own requirements",
+   "Solar PV installs"
+  ],
+  [
+   "C-Bus and smart homes",
+   "Lights, cooling and blinds programmed to work in unison",
+   "Home automation"
+  ],
+  [
+   "Rental properties",
+   "Smoke alarms, safety switches and property condition reports",
+   "For landlords and agents"
+  ],
+  [
+   "Air conditioning",
+   "Split system and ducted installation and maintenance",
+   "Split and ducted"
+  ]
+ ],
+ "svc_alt": "A Richardson's electrician testing the wiring on a piece of industrial machinery",
+ "svc_pos": "45% 45%",
+ "steps_h2": "Quotes in 3 steps. <span class=\"muted\">No need to catch us on the phone.</span>",
+ "steps": [
+  [
+   "camera",
+   "Send photos of the job",
+   "Pick residential, commercial or solar, then add photos of the switchboard, roof or room."
+  ],
+  [
+   "calendar-days",
+   "Choose a time to look",
+   "The office texts back with times for an electrician to come and see the job."
+  ],
+  [
+   "file-text",
+   "Get a written quote",
+   "A clear quote lands in your inbox, and we take it from quotation to certification."
+  ]
+ ],
+ "reviews_label": "Reviews",
+ "statement": "32 people have reviewed Richardson's Electrical Service on Google, with an average of <strong>4.6 stars</strong>. A few of the things they say:",
+ "quotes": [
+  [
+   "Good efficient work and on time",
+   "Graham Brewer",
+   "Google, July 2026"
+  ],
+  [
+   "Thanks to Ethan and Josh for doing such a good job on our under work bench lighting.",
+   "Barbara Bossingham",
+   "Google, May 2026"
+  ],
+  [
+   "This is a very well run operation. Very prompt service; friendly staff, make every effort to minimise delays and solve problems, punctual and clean up after themselves! Highly recommend.",
+   "Shona Paterson",
+   "Google, April 2026"
+  ]
+ ],
+ "form_h2": "Quote requests, straight to the office.",
+ "form_p": "Tell us what kind of job it is and add a few photos. It reaches the office as a text, sorted as residential, commercial or solar, and you get a reply right away.",
+ "sms_aria": "A text at the Richardson's office: a new solar quote request from Gordonvale with a photo",
+ "sms": [
+  "Richardson's quotes",
+  "New quote request: Solar, Gordonvale",
+  "Solar for a family home, tin roof facing north. 2 photos attached."
+ ],
+ "sms_photo": true,
+ "info": [
+  [
+   "Phone",
+   "<a class=\"link\" href=\"tel:0740517711\">(07) 4051 7711</a>"
+  ],
+  [
+   "Email",
+   "<a class=\"link\" href=\"mailto:admin@richardsonselectricalservice.com.au\">admin@richardsonselectricalservice.com.au</a>"
+  ]
+ ],
+ "fields": [
+  {
+   "id": "name",
+   "label": "Your name",
+   "err": "Write the name we should ask for."
+  },
+  {
+   "id": "mobile",
+   "label": "Mobile",
+   "type": "tel",
+   "err": "Write a mobile we can text."
+  },
+  {
+   "id": "suburb",
+   "label": "Suburb",
+   "err": "Write the suburb the job is in."
+  },
+  {
+   "id": "type",
+   "label": "Type of job",
+   "type": "select",
+   "options": [
+    "Residential",
+    "Commercial or industrial",
+    "Solar",
+    "C-Bus or smart home",
+    "Rental property",
+    "Air conditioning"
+   ],
+   "err": "Choose the type of job."
+  },
+  {
+   "id": "job",
+   "label": "What needs doing",
+   "type": "textarea",
+   "err": "Write a line about the job."
+  },
+  {
+   "id": "photos",
+   "label": "Photos of the job (optional)",
+   "type": "file"
+  }
+ ],
+ "form_note": "The office replies by text with times to see the job.",
+ "close_h2": "Get a quote from Richardson's",
+ "close_p": "1 Rodda Street, Bungalow. Looking after Cairns from Gordonvale to Ellis Beach.",
+ "close_alt": "Two Richardson's electricians inside the timber frame of a building under construction",
+ "close_pos": "50% 45%",
+ "footer_lede": "Residential, commercial and industrial electricians in Cairns since 1966.",
+ "footer": [
+  [
+   "Services",
+   [
+    "<a href=\"#svc-0\">Residential</a>",
+    "<a href=\"#svc-1\">Commercial</a>",
+    "<a href=\"#svc-2\">Solar</a>"
+   ]
+  ],
+  [
+   "Quotes",
+   [
+    "<a href=\"#quotes\">How it works</a>",
+    "<a href=\"#quote\">Quote form</a>"
+   ]
+  ],
+  [
+   "Reviews",
+   [
+    "<a href=\"#reviews\">Google reviews</a>"
+   ]
+  ],
+  [
+   "Contact",
+   [
+    "<a href=\"tel:0740517711\">(07) 4051 7711</a>",
+    "1 Rodda Street, Bungalow QLD 4870"
+   ]
+  ]
+ ],
+ "domain": "richardsonselectricalservice.com.au",
+ "extra_css": "@media (max-width: 639px) { .hero--split .ly-float { display: none; } }",
+ "pdf": {
+  "sub": "You've looked after Cairns' electrical work since 1966, but your website can't take a quote request. I mocked up one that can, and sends each one straight to the office.",
+  "today": [
+   "No quote or enquiry form anywhere, even on the Contact page: just a phone number and an email address.",
+   "The homepage quote line has a small typo: \"Contact us today to recieve your quote!\"",
+   "The footer still says 2019, and none of your 32 Google reviews (4.6 stars) are on the site."
+  ],
+  "new": [
+   "A quote form on every page, with photo upload.",
+   "<b>The office gets a text the moment a quote request comes in</b>, marked residential, commercial or solar, and the customer gets an instant reply.",
+   "Your 4.6-star Google rating and real customer reviews up front.",
+   "Your own team photos, and every service from solar to C-Bus laid out clearly.",
+   "Fast on phones and set up for local Google searches around Cairns."
+  ],
+  "price": "$1,150",
+  "price_note": "Then $49 a month for hosting, updates and support (12-month minimum). Just the website on its own: $750. Live in about two weeks.",
+  "includes": [
+   "<b>Website</b> designed and built",
+   "<b>Quote form</b> sorted by job type",
+   "<b>Instant quote alerts</b> to the office",
+   "<b>Instant reply</b> to each customer",
+   "<b>Hosting &amp; care</b>, $49/month"
+  ],
+  "link": "luckstudio.au/p/richardsons-electrical",
+  "domain": "richardsonselectricalservice.com.au"
+ },
+ "concept_url": "https://luckstudio.au/concepts/richardsons-electrical.pdf"
+}
